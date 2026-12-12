@@ -1,0 +1,16 @@
+{
+  "_note": "Visual signature particles for figure cards. Explicit ids win; otherwise the category default applies.",
+  "defaults": {"brahman": "gold", "grantha": "gold", "deva": "rays", "devi": "petals", "avatara": "conch", "asura": "smoke", "rishi": "embers", "acharya": "lamps", "raja": "stars", "divya": "feathers"},
+  "auras": {
+    "fire": ["agni", "draupadi", "dhrishtadyumna", "sati", "kali", "chamunda", "virabhadra", "bhairava", "narasimha", "parashurama", "kalki", "kartikeya"],
+    "wind": ["vayu", "hanuman", "bhima", "madhva", "garuda", "aruna", "jatayu", "sampati"],
+    "water": ["ganga", "yamuna", "varuna", "matsya", "kurma", "varaha", "manu", "bhagiratha", "shesha", "vasuki", "kaliya", "ulupi", "takshaka", "bhishma"],
+    "petals": ["lakshmi", "saraswati", "brahma", "radha", "sita", "rukmini", "kamadeva", "rati", "menaka", "urvashi", "rambha", "mirabai", "andal", "jayadeva"],
+    "ash": ["shiva", "markandeya", "matsyendra", "gorakhnath", "abhinavagupta", "basava", "akka", "manikkavasagar", "ramana", "dadhichi", "durvasa"],
+    "feather": ["krishna", "balarama", "nanda", "yashoda", "sudama", "uddhava", "akrura", "chaitanya", "surdas", "vallabha", "mayura", "satyabhama"],
+    "rays": ["surya", "karna", "sugriva", "yama", "shani", "ushas", "ashvins", "vishvamitra", "savitri"],
+    "lightning": ["indra", "arjuna", "vritra", "shachi", "airavata", "indrajit", "abhimanyu"],
+    "moon": ["chandra", "pururavas", "nahusha", "yayati", "daksha"],
+    "conch": ["vishnu", "rama", "vamana", "mohini", "dattatreya", "kapila", "dhanvantari", "lakshmana", "nammalvar", "ramanuja"]
+  }
+}

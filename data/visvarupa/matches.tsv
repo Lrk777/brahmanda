@@ -1,0 +1,254 @@
+our_id	our_name	visvarupa_id	visvarupa_label	type
+brahma	Brahmā	mbh:person/brahma	Brahmā	entity
+vishnu	Viṣṇu	canon:person/vishnu	Viṣṇu	hub
+shiva	Śiva	canon:person/shiva	Śiva	hub
+indra	Indra	canon:person/indra	Indra	hub
+agni	Agni	canon:person/agni	Agni	hub
+vayu	Vāyu	canon:person/vayu	Vāyu	hub
+varuna	Varuṇa	mbh:person/varuna	Varuṇa	entity
+surya	Sūrya	canon:person/surya	Sūrya	hub
+yama	Yama	mbh:person/yama	Yama	entity
+kubera	Kubera	canon:person/kubera	Kubera	hub
+kartikeya	Kārttikeya	mbh:person/karttikeya	Kārttikeya	entity
+ashvins	Aśvins	mbh:person/ashvins	Aśvins	entity
+brihaspati	Bṛhaspati	mbh:person/brihaspati	Bṛhaspati	entity
+vishvakarma	Viśvakarmā	veda:person/vishvakarma	Viśvakarmā	entity
+lakshmi	Lakṣmī	devi:concept/lakshmi	Lakṣmī	entity
+saraswati	Sarasvatī	veda:person/sarasvati	Sarasvatī	entity
+parvati	Pārvatī	canon:person/parvati	Pārvatī	hub
+kali	Kālī	devi:person/kali	Kālī	entity
+kaushiki	Kauśikī	devi:person/kaushiki	Kauśikī	entity
+ganga	Gaṅgā	mbh:person/ganga	Gaṅgā	entity
+sita	Sītā	canon:person/sita	Sītā	hub
+rukmini	Rukmiṇī	mbh:person/rukmini	Rukmiṇī	entity
+ushas	Uṣas	veda:person/ushas	Uṣas	entity
+shachi	Śacī	canon:person/shachi	Śacī	hub
+aditi	Aditi	canon:person/aditi	Aditi	hub
+kurma	Kūrma	veda:person/kurma	Kūrma	entity
+varaha	Varāha	devi:person/varaha	Varāha	entity
+vamana	Vāmana	mbh:person/vamana	Vāmana	entity
+parashurama	Paraśurāma	canon:person/parashurama	Paraśurāma	hub
+rama	Rāma	canon:person/rama	Rāma	hub
+krishna	Kṛṣṇa	canon:person/krishna	Kṛṣṇa	hub
+balarama	Balarāma	mbh:person/balarama	Balarāma	entity
+dattatreya	Dattātreya	mbh:person/dattatreya	Dattātreya	entity
+kapila	Kapila	canon:person/kapila	Kapila	hub
+ravana	Rāvaṇa	canon:person/ravana	Rāvaṇa	hub
+kumbhakarna	Kumbhakarṇa	canon:person/kumbhakarna	Kumbhakarṇa	hub
+indrajit	Indrajit	canon:person/indrajit	Indrajit	hub
+vibhishana	Vibhīṣaṇa	canon:person/vibhishana	Vibhīṣaṇa	hub
+mandodari	Mandodarī	canon:person/mandodari	Mandodarī	hub
+surpanakha	Śūrpaṇakhā	canon:person/shurpanakha	Śūrpaṇakhā	hub
+maricha	Mārīca	canon:person/maricha	Mārīca	hub
+tataka	Tāṭakā	ram:person/tataka	Tāṭakā	entity
+mahishasura	Mahiṣāsura	devi:person/mahishasura	Mahiṣāsura	entity
+shumbha	Śumbha	devi:person/shumbha	śumbha	entity
+nishumbha	Niśumbha	devi:person/nishumbha	Niśumbha	entity
+raktabija	Raktabīja	devi:person/raktabija	Raktabīja	entity
+chanda	Caṇḍa	devi:person/chanda	Caṇḍa	entity
+munda	Muṇḍa	devi:person/munda	Muṇḍa	entity
+madhu	Madhu	devi:person/madhu	Madhu	entity
+kaitabha	Kaiṭabha	canon:person/kaitabha	Kaiṭabha	hub
+hiranyakashipu	Hiraṇyakaśipu	mbh:person/hiranyakashipu	Hiraṇyakaśipu	entity
+hiranyaksha	Hiraṇyākṣa	mbh:person/hiranyaksha	Hiraṇyākṣa	entity
+prahlada	Prahlāda	mbh:person/prahlada	Prahlāda	entity
+vritra	Vṛtra	canon:person/vritra	Vṛtra	hub
+kamsa	Kaṃsa	mbh:person/kamsa	Kaṃsa	entity
+putana	Pūtanā	mbh:person/putana	Pūtanā	entity
+shishupala	Śiśupāla	mbh:person/shishupala	Śiśupāla	entity
+andhaka	Andhaka	mbh:group/andhakas	Andhaka	entity
+rahu	Rāhu	mbh:person/rahu	Rāhu	entity
+diti	Diti	canon:person/diti	Diti	hub
+vyasa	Vyāsa	canon:person/vyasa	Vyāsa	hub
+valmiki	Vālmīki	canon:person/valmiki	Vālmīki	hub
+vasishtha	Vasiṣṭha	canon:person/vasishtha	Vasiṣṭha	hub
+vishvamitra	Viśvāmitra	canon:person/vishvamitra	Viśvāmitra	hub
+agastya	Agastya	mbh:person/agastya	Agastya	entity
+lopamudra	Lopāmudrā	mbh:person/lopamudra	Lopāmudrā	entity
+atri	Atri	mbh:person/atri	Atri	entity
+anasuya	Anasūyā	ram:person/anasuya	Anasūyā	entity
+bhrigu	Bhṛgu	veda:person/bhrigu	Bhṛgu	entity
+gautama	Gautama	canon:person/gautama	Gautama	hub
+ahalya	Ahalyā	canon:person/ahalya	Ahalyā	hub
+yajnavalkya	Yājñavalkya	canon:person/yajnavalkya	Yājñavalkya	hub
+maitreyi	Maitreyī	upan:person/maitreyi	Maitreyī	entity
+nachiketa	Naciketā	canon:person/nachiketa	Nāciketa	hub
+uddalaka	Uddālaka Āruṇi	upan:person/uddalaka	Uddālaka Āruṇi	entity
+shvetaketu	Śvetaketu	canon:person/shvetaketu	Śvetaketu	hub
+satyakama	Satyakāma Jābāla	upan:person/satyakama	Satyakāma Jābāla	entity
+ashtavakra	Aṣṭāvakra	canon:person/ashtavakra	Aṣṭāvakra	hub
+markandeya	Mārkaṇḍeya	canon:person/markandeya	Mārkaṇḍeya	hub
+parashara	Parāśara	canon:person/parashara	Parāśara	hub
+narada	Nārada	canon:person/narada	Nārada	hub
+jamadagni	Jamadagni	mbh:person/jamadagni	Jamadagni	entity
+renuka	Reṇukā	mbh:person/renuka	Reṇukā	entity
+kanva	Kaṇva	mbh:person/kanva	Kaṇva	entity
+rishyashringa	Ṛṣyaśṛṅga	ram:person/rishyashringa	Ṛśyaśṛṅga	entity
+kashyapa	Kaśyapa	veda:person/kashyapa	Kaśyapa	entity
+daksha	Dakṣa	canon:person/daksha	Dakṣa	hub
+shabari	Śabarī	ram:person/shabari	Śabarī	entity
+abhinavagupta	Abhinavagupta	trika:person/abhinavagupta	Abhinavagupta	entity
+dasharatha	Daśaratha	canon:person/dasharatha	Daśaratha	hub
+kaushalya	Kausalyā	canon:person/kausalya	Kausalyā	hub
+kaikeyi	Kaikeyī	canon:person/kaikeyi	Kaikeyī	hub
+sumitra	Sumitrā	canon:person/sumitra	Sumitrā	hub
+lakshmana	Lakṣmaṇa	canon:person/lakshmana	Lakṣmaṇa	hub
+bharata	Bharata	ram:person/bharata	Bharata	entity
+shatrughna	Śatrughna	canon:person/shatrughna	Śatrughna	hub
+janaka	Janaka	canon:person/janaka	Janaka	hub
+urmila	Ūrmilā	ram:person/urmila	Ūrmilā	entity
+lava	Lava	ram:person/lava	Lava	entity
+kusha	Kuśa	ram:person/kusha	Kuśa	entity
+hanuman	Hanumān	canon:person/hanuman	Hanumān	hub
+sugriva	Sugrīva	canon:person/sugriva	Sugrīva	hub
+vali	Vālī	canon:person/valin	Vālin	hub
+angada	Aṅgada	canon:person/angada	Aṅgada	hub
+jambavan	Jāmbavān	canon:person/jambavan	Jāmbavān	hub
+arjuna	Arjuna	canon:person/arjuna	Arjuna	hub
+yudhishthira	Yudhiṣṭhira	canon:person/yudhishthira	Yudhiṣṭhira	hub
+bhima	Bhīma	canon:person/bhima	Bhīma	hub
+nakula	Nakula	mbh:person/nakula	Nakula	entity
+sahadeva	Sahadeva	canon:person/sahadeva	Sahadeva	hub
+draupadi	Draupadī	mbh:person/draupadi	Draupadī	entity
+kunti	Kuntī	mbh:person/kunti	Kuntī	entity
+madri	Mādrī	mbh:person/madri	Mādrī	entity
+pandu	Pāṇḍu	mbh:person/pandu	Pāṇḍu	entity
+dhritarashtra	Dhṛtarāṣṭra	canon:person/dhritarashtra	Dhṛtarāṣṭra	hub
+gandhari	Gāndhārī	mbh:person/gandhari	Gāndhārī	entity
+bhishma	Bhīṣma	canon:person/bhishma	Bhīṣma	hub
+karna	Karṇa	canon:person/karna	Karṇa	hub
+drona	Droṇa	canon:person/drona	Droṇa	hub
+ashvatthama	Aśvatthāmā	mbh:person/ashvatthaman	Aśvatthāman	entity
+kripa	Kṛpa	mbh:person/kripa	Kṛpa	entity
+vidura	Vidura	mbh:person/vidura	Vidura	entity
+abhimanyu	Abhimanyu	canon:person/abhimanyu	Abhimanyu	hub
+ghatotkacha	Ghaṭotkaca	mbh:person/ghatotkacha	Ghaṭotkaca	entity
+hidimbi	Hiḍimbā	mbh:person/hidimba	Hiḍimbā	entity
+shikhandi	Śikhaṇḍī	mbh:person/shikhandin	Śikhaṇḍin	entity
+amba	Ambā	mbh:person/amba	Ambā	entity
+satyavati	Satyavatī	mbh:person/satyavati	Satyavatī	entity
+shantanu	Śantanu	mbh:person/shamtanu	Śaṃtanu	entity
+ekalavya	Ekalavya	mbh:person/ekalavya	Ekalavya	entity
+sanjaya	Sañjaya	canon:person/sanjaya	Sañjaya	hub
+subhadra	Subhadrā	mbh:person/subhadra	Subhadrā	entity
+drupada	Drupada	canon:person/drupada	Drupada	hub
+dhrishtadyumna	Dhṛṣṭadyumna	mbh:person/dhrishtadyumna	Dhṛṣṭadyumna	entity
+duryodhana	Duryodhana	canon:person/duryodhana	Duryodhana	hub
+shakuni	Śakuni	mbh:person/shakuni	Śakuni	entity
+harishchandra	Hariścandra	mbh:person/harishchamdra	Hariścaṃdra	entity
+bhagiratha	Bhagīratha	canon:person/bhagiratha	Bhagīratha	hub
+sagara	Sagara	ram:person/sagara	Sagara	entity
+nala	Nala	mbh:person/nala	Nala	entity
+damayanti	Damayantī	mbh:person/damayanti	Damayantī	entity
+savitri	Sāvitrī	mbh:person/savitri	Sāvitrī	entity
+satyavan	Satyavān	mbh:person/satyavan	Satyavāñ	entity
+dhruva	Dhruva	veda:person/dhruva	Dhruva	entity
+yayati	Yayāti	mbh:person/yayati	Yayāti	entity
+shakuntala	Śakuntalā	mbh:person/shakuntala	Śakuntalā	entity
+pururavas	Purūravas	canon:person/pururavas	Purūravas	hub
+raghu	Raghu	mbh:person/raghu	Raghu	entity
+ikshvaku	Ikṣvāku	canon:person/ikshvaku	Ikṣvāku	hub
+nahusha	Nahuṣa	canon:person/nahusha	Nahuṣa	hub
+shibi	Śibi	mbh:person/shibi	Śibi	entity
+manu	Manu	mbh:person/manu-vaivasvata	Manu	entity
+devaki	Devakī	mbh:person/devaki	Devakī	entity
+yashoda	Yaśodā	devi:person/yashoda	Yaśodā	entity
+uddhava	Uddhava	mbh:person/uddhava	Uddhava	entity
+akrura	Akrūra	mbh:person/akrura	Akrūra	entity
+satyabhama	Satyabhāmā	mbh:person/satyabhama	Satyabhāmā	entity
+pradyumna	Pradyumna	mbh:person/pradyumna	Pradyumna	entity
+aniruddha	Aniruddha	mbh:person/aniruddha	Aniruddha	entity
+garuda	Garuḍa	canon:person/garuda	Garuḍa	hub
+nandi	Nandī	mbh:person/namdi	Naṃdī	entity
+shesha	Śeṣa	canon:person/shesha	Śeṣa	hub
+vasuki	Vāsuki	mbh:person/vasuki	Vāsuki	entity
+takshaka	Takṣaka	mbh:person/takshaka	Takṣaka	entity
+airavata	Airāvata	devi:person/airavata	Airāvata	entity
+chitraratha	Citraratha	mbh:person/chitraratha	Citraratha	entity
+tumburu	Tumburu	mbh:person/tumburu	Tuṃburu	entity
+urvashi	Urvaśī	mbh:person/urvashi	Urvaśī	entity
+menaka	Menakā	mbh:person/menaka	Menakā	entity
+rambha	Rambhā	canon:person/rambha	Rambhā	hub
+jatayu	Jaṭāyu	mbh:person/jatayu	Jaṭāyu	entity
+sampati	Sampāti	canon:person/sampati	Saṃpāti	hub
+aruna	Aruṇa	canon:person/aruna	Aruṇa	hub
+ulupi	Ulūpī	mbh:person/ulupi	Ulūpī	entity
+chandra				unmatched
+ganesha				unmatched
+kamadeva				unmatched
+shani				unmatched
+bhairava				unmatched
+virabhadra				unmatched
+dhanvantari				unmatched
+durga				unmatched
+chamunda				unmatched
+sati				unmatched
+yamuna				unmatched
+radha				unmatched
+bhumi				unmatched
+rati				unmatched
+annapurna				unmatched
+matsya				unmatched
+narasimha				unmatched
+kalki				unmatched
+mohini				unmatched
+bali				unmatched
+tarakasura				unmatched
+jarasandha				unmatched
+bhasmasura				unmatched
+narakasura				unmatched
+banasura				unmatched
+kali_demon				unmatched
+ketu				unmatched
+maya				unmatched
+durvasa				unmatched
+gargi				unmatched
+dadhichi				unmatched
+patanjali				unmatched
+shuka				unmatched
+sandipani				unmatched
+sanatkumaras				unmatched
+shankara				unmatched
+gaudapada				unmatched
+govinda				unmatched
+mandana				unmatched
+ramanuja				unmatched
+yamunacharya				unmatched
+madhva				unmatched
+vallabha				unmatched
+chaitanya				unmatched
+ramananda				unmatched
+tulsidas				unmatched
+surdas				unmatched
+mirabai				unmatched
+kabir				unmatched
+tukaram				unmatched
+namdev				unmatched
+jnaneshwar				unmatched
+andal				unmatched
+nammalvar				unmatched
+manikkavasagar				unmatched
+basava				unmatched
+akka				unmatched
+matsyendra				unmatched
+gorakhnath				unmatched
+jayadeva				unmatched
+purandara				unmatched
+tyagaraja				unmatched
+ramakrishna				unmatched
+sarada				unmatched
+vivekananda				unmatched
+ramana				unmatched
+parikshit				unmatched
+dushyanta				unmatched
+bharata_d				unmatched
+vasudeva				unmatched
+nanda				unmatched
+sudama				unmatched
+uchchaihshravas				unmatched
+kamadhenu				unmatched
+mushika				unmatched
+mayura				unmatched
+kaliya				unmatched
+jayavijaya				unmatched
+shukra				unmatched

@@ -1,0 +1,404 @@
+{
+ "_note": "AI-generated digital art from Pixabay, used and adapted under the Pixabay Content License. Credits name the contributor's Pixabay handle.",
+ "tones": {
+  "vishnu": [
+   "#060c3a",
+   "#2236b8",
+   "#6f7cff",
+   "#d8e4ff"
+  ],
+  "shiva": [
+   "#03141f",
+   "#16566f",
+   "#5cc8e4",
+   "#eafcff"
+  ],
+  "brahma": [
+   "#1c0b02",
+   "#8a3d0a",
+   "#f2a93b",
+   "#fff2cc"
+  ],
+  "devi": [
+   "#22041b",
+   "#8e1f5e",
+   "#ff7ab3",
+   "#ffe6f2"
+  ],
+  "durga": [
+   "#220306",
+   "#9c1222",
+   "#ff5a3c",
+   "#ffe2c8"
+  ],
+  "kali": [
+   "#0c0416",
+   "#3b1170",
+   "#c0225c",
+   "#ffd3e3"
+  ],
+  "sarasvati": [
+   "#071827",
+   "#3a78b8",
+   "#cde9ff",
+   "#ffffff"
+  ],
+  "fire": [
+   "#1e0700",
+   "#a2370a",
+   "#ff9a2e",
+   "#fff0c2"
+  ],
+  "saffron": [
+   "#240a02",
+   "#8a3306",
+   "#ff8a1f",
+   "#ffd27a"
+  ],
+  "lotus": [
+   "#260818",
+   "#8a2a5e",
+   "#ff7eb6",
+   "#ffe3f0"
+  ],
+  "sun": [
+   "#261202",
+   "#9a5806",
+   "#ffb84a",
+   "#fff0c0"
+  ],
+  "storm": [
+   "#06122a",
+   "#1e4a8a",
+   "#7ab8ff",
+   "#e6f2ff"
+  ]
+ },
+ "images": {
+  "brahma-lotus": {
+   "mode": "cut",
+   "title": "Brahma seated on a lotus",
+   "user": "anjalidesai",
+   "page": "https://pixabay.com/illustrations/brahma-god-hindu-lotus-creator-10045814/",
+   "licence": "Pixabay Content License",
+   "tone": "brahma"
+  },
+  "brahma-faces": {
+   "mode": "cut",
+   "title": "Brahma, Hindu creator god",
+   "user": "swaminarayan",
+   "page": "https://pixabay.com/illustrations/brahmaji-bhrahm-dev-dev-brahma-ji-9676338/",
+   "licence": "Pixabay Content License",
+   "tone": "brahma"
+  },
+  "shiva-cosmic": {
+   "mode": "dark",
+   "title": "Cosmic portrait of Lord Shiva",
+   "user": "astralember",
+   "page": "https://pixabay.com/illustrations/ai-generated-lord-shiva-shiva-hindu-8918723/",
+   "licence": "Pixabay Content License",
+   "tone": "shiva"
+  },
+  "shiva-dance": {
+   "mode": "dark",
+   "title": "Shiva cosmic dance",
+   "user": "godsfavoritearts",
+   "page": "https://pixabay.com/illustrations/ai-generated-shiva-lord-shiva-hindu-8888608/",
+   "licence": "Pixabay Content License",
+   "tone": "shiva"
+  },
+  "vishnu": {
+   "mode": "light",
+   "title": "Hindu god Vishnu among clouds and lotuses",
+   "user": "godsfavoritearts",
+   "page": "https://pixabay.com/illustrations/ai-generated-vishnu-hindu-deity-8905404/",
+   "licence": "Pixabay Content License",
+   "tone": "vishnu"
+  },
+  "narasimha": {
+   "mode": "dark",
+   "title": "Narasimha, lion-headed Hindu deity",
+   "user": "bhārata",
+   "page": "https://pixabay.com/illustrations/narashimha-vishnu-lion-lord-9854018/",
+   "licence": "Pixabay Content License",
+   "tone": "fire"
+  },
+  "krishna": {
+   "mode": "light",
+   "title": "Krishna with flute",
+   "user": "pdhariya103",
+   "page": "https://pixabay.com/illustrations/lord-krishna-krishna-love-god-8083043/",
+   "licence": "Pixabay Content License",
+   "tone": "vishnu"
+  },
+  "rama": {
+   "mode": "light",
+   "title": "Lord Rama devotional illustration",
+   "user": "sugandha",
+   "page": "https://pixabay.com/illustrations/lord-ram-shri-ram-vishnu-god-hindu-8435572/",
+   "licence": "Pixabay Content License",
+   "tone": "vishnu"
+  },
+  "ganesha": {
+   "mode": "dark",
+   "title": "Golden Ganesha on an ornate throne",
+   "user": "sarahsever",
+   "page": "https://pixabay.com/illustrations/ai-generated-hindu-ganesha-india-8209294/",
+   "licence": "Pixabay Content License",
+   "tone": "fire"
+  },
+  "durga": {
+   "mode": "cut",
+   "title": "Goddess Durga with a lion",
+   "user": "rotten",
+   "page": "https://pixabay.com/photos/maa-durga-durga-goddess-figure-8190931/",
+   "licence": "Pixabay Content License",
+   "tone": "durga"
+  },
+  "hanuman": {
+   "mode": "dark",
+   "title": "Epic Hanuman in storm",
+   "user": "purushottamsaini",
+   "page": "https://pixabay.com/illustrations/hanuman-rama-ramayana-god-hinduism-8743528/",
+   "licence": "Pixabay Content License",
+   "tone": "fire"
+  },
+  "kali": {
+   "mode": "dark",
+   "title": "Hindu goddess Kali portrait",
+   "user": "eubage",
+   "page": "https://pixabay.com/illustrations/kali-god-hinduism-india-hindu-9360517/",
+   "licence": "Pixabay Content License",
+   "tone": "kali"
+  },
+  "lakshmi": {
+   "mode": "light",
+   "title": "Hindu goddess Lakshmi on a lotus",
+   "user": "maxefex",
+   "page": "https://pixabay.com/illustrations/ai-generated-devi-lakshmi-hindu-8670772/",
+   "licence": "Pixabay Content License",
+   "tone": "devi"
+  },
+  "sarasvati": {
+   "mode": "light",
+   "title": "Saraswati playing the veena",
+   "user": "satheeshsankaran",
+   "page": "https://pixabay.com/illustrations/ai-generated-india-hindu-hinduism-8736092/",
+   "licence": "Pixabay Content License",
+   "tone": "sarasvati"
+  },
+  "shiva-tandava": {
+   "mode": "dark",
+   "title": "Shiva's cosmic dance among galaxies and fire",
+   "user": "suraajm20",
+   "page": "https://pixabay.com/illustrations/shiva-tandava-cosmic-divine-fire-9632957/",
+   "licence": "Pixabay Content License",
+   "tone": "shiva"
+  },
+  "agni": {
+   "mode": "light",
+   "title": "Agni, Hindu fire deity illustration",
+   "user": "jimbo457",
+   "page": "https://pixabay.com/illustrations/ai-generated-agni-hindu-fiery-god-8670951/",
+   "licence": "Pixabay Content License",
+   "tone": "fire"
+  },
+  "ardhanarishvara": {
+   "mode": "light",
+   "title": "Ardhanarishvara sacred portrait illustration",
+   "user": "surajgupt",
+   "page": "https://pixabay.com/illustrations/ai-generated-mahadev-shiva-shiv-8923029/",
+   "licence": "Pixabay Content License",
+   "tone": "shiva"
+  },
+  "arjuna": {
+   "mode": "light",
+   "title": "Arjuna with bow on the battlefield, illustration",
+   "user": "edikanart",
+   "page": "https://pixabay.com/illustrations/arjuna-warrior-bow-and-arrows-5415282/",
+   "licence": "Pixabay Content License",
+   "tone": "sun"
+  },
+  "karna": {
+   "mode": "light",
+   "title": "Mother and baby in a river at sunset illustration",
+   "user": "mysticadii",
+   "page": "https://pixabay.com/illustrations/ai-generated-mother-child-river-8213156/",
+   "licence": "Pixabay Content License",
+   "tone": "sun"
+  },
+  "kartikeya": {
+   "mode": "light",
+   "title": "Murugan statue with ceremonial spear",
+   "user": "tim_hd",
+   "page": "https://pixabay.com/illustrations/ai-generated-hindu-india-hinduism-8941923/",
+   "licence": "Pixabay Content License",
+   "tone": "sun"
+  },
+  "mahakala": {
+   "mode": "dark",
+   "title": "Lord Shiva neon portrait illustration",
+   "user": "sugandha-art",
+   "page": "https://pixabay.com/illustrations/mahadev-lord-shiva-hinduism-8160064/",
+   "licence": "Pixabay Content License",
+   "tone": "kali"
+  },
+  "mahishasura": {
+   "mode": "light",
+   "title": "Mahishasura, demon warrior, fantasy illustration",
+   "user": "dreamaivision",
+   "page": "https://pixabay.com/illustrations/mahisasur-in-navratri-8328320/",
+   "licence": "Pixabay Content License",
+   "tone": "fire"
+  },
+  "radha": {
+   "mode": "light",
+   "title": "Krishna and Radha in sacred garden illustration",
+   "user": "vishal9812",
+   "page": "https://pixabay.com/illustrations/god-lord-krishna-radhe-india-6308823/",
+   "licence": "Pixabay Content License",
+   "tone": "lotus"
+  },
+  "ravana": {
+   "mode": "light",
+   "title": "Rama confronts Ravana, mythological illustration",
+   "user": "evilfavoriteart",
+   "page": "https://pixabay.com/illustrations/ai-generated-epic-battle-9003011/",
+   "licence": "Pixabay Content License",
+   "tone": "kali"
+  },
+  "rudra": {
+   "mode": "dark",
+   "title": "Cosmic portrait of Lord Shiva illustration",
+   "user": "astralember",
+   "page": "https://pixabay.com/illustrations/ai-generated-lord-shiva-shiva-hindu-8918723/",
+   "licence": "Pixabay Content License",
+   "tone": "shiva"
+  },
+  "sadashiva": {
+   "mode": "dark",
+   "title": "Lord Shiva in cosmic night scene illustration",
+   "user": "astralember",
+   "page": "https://pixabay.com/illustrations/ai-generated-lord-shiva-shiva-hindu-8918729/",
+   "licence": "Pixabay Content License",
+   "tone": "shiva"
+  },
+  "hanuman-saffron": {
+   "mode": "light",
+   "title": "Hanuman, Hindu deity, illustration",
+   "user": "purushottamsaini",
+   "page": "https://pixabay.com/illustrations/hanuman-ramayana-hindu-hinduism-8761490/",
+   "licence": "Pixabay Content License",
+   "tone": "saffron"
+  },
+  "hiranyakashipu": {
+   "mode": "light",
+   "title": "Hiranyakashipu, asura king in golden armor illustration",
+   "user": "bhārata",
+   "page": "https://pixabay.com/illustrations/hiranyakashipu-indian-miniature-10488138/",
+   "licence": "Pixabay Content License",
+   "tone": "fire"
+  },
+  "indra": {
+   "mode": "light",
+   "title": "Indra riding Airavata, Hindu mythology illustration",
+   "user": "bhārata",
+   "page": "https://pixabay.com/illustrations/lord-god-indra-vedic-hinduism-9867644/",
+   "licence": "Pixabay Content License",
+   "tone": "storm"
+  },
+  "nandi": {
+   "mode": "light",
+   "title": "Shiva and Nandi in the Himalayas illustration",
+   "user": "godsfavoritearts",
+   "page": "https://pixabay.com/illustrations/ai-generated-shiva-hindu-deity-9114505/",
+   "licence": "Pixabay Content License",
+   "tone": "shiva"
+  },
+  "nataraja": {
+   "mode": "cut",
+   "title": "Nataraja statue in a ring of flames",
+   "user": "godsfavoritearts",
+   "page": "https://pixabay.com/illustrations/nataraja-shiva-statue-hindu-god-6376807/",
+   "licence": "Pixabay Content License",
+   "tone": "fire"
+  },
+  "parvati": {
+   "mode": "light",
+   "title": "Shiva and Parvati, divine Hindu couple, illustration",
+   "user": "godsfavoritearts",
+   "page": "https://pixabay.com/illustrations/parvati-shiva-parvati-lord-shiva-9272168/",
+   "licence": "Pixabay Content License",
+   "tone": "devi"
+  },
+  "saraswati-veena": {
+   "mode": "light",
+   "title": "Saraswati playing the veena, Hindu goddess illustration",
+   "user": "satheeshsankaran",
+   "page": "https://pixabay.com/illustrations/ai-generated-india-hindu-hinduism-8736092/",
+   "licence": "Pixabay Content License",
+   "tone": "sarasvati"
+  },
+  "lakshmi-lotus": {
+   "mode": "light",
+   "title": "Lakshmi on a lotus throne",
+   "user": "manvendrapsingh",
+   "page": "https://pixabay.com/illustrations/god-hindu-india-statue-goddess-4804596/",
+   "licence": "Pixabay Content License",
+   "tone": "lotus"
+  },
+  "kalki": {
+   "mode": "light",
+   "title": "Kalki warrior on a white horse illustration",
+   "user": "deepchaselary",
+   "page": "https://pixabay.com/illustrations/ai-generated-avatars-of-vishnu-kalki-7941372/",
+   "licence": "Pixabay Content License",
+   "tone": "vishnu"
+  },
+  "krishna-cosmic": {
+   "mode": "light",
+   "title": "Krishna in a cosmic portrait, illustration",
+   "user": "godsfavoritearts",
+   "page": "https://pixabay.com/illustrations/ai-generated-krishna-space-india-7834505/",
+   "licence": "Pixabay Content License",
+   "tone": "vishnu"
+  }
+ },
+ "figures": {
+  "brahma": "brahma-faces",
+  "shiva": "shiva-cosmic",
+  "vishnu": "vishnu",
+  "narasimha": "narasimha",
+  "krishna": "krishna-cosmic",
+  "rama": "rama",
+  "ganesha": "ganesha",
+  "durga": "durga",
+  "hanuman": "hanuman-saffron",
+  "kali": "kali",
+  "lakshmi": "lakshmi-lotus",
+  "saraswati": "saraswati-veena",
+  "agni": "agni",
+  "ardhanarishvara": "ardhanarishvara",
+  "arjuna": "arjuna",
+  "karna": "karna",
+  "kartikeya": "kartikeya",
+  "mahakala": "mahakala",
+  "mahishasura": "mahishasura",
+  "radha": "radha",
+  "ravana": "ravana",
+  "rudra": "rudra",
+  "sadashiva": "sadashiva",
+  "hiranyakashipu": "hiranyakashipu",
+  "indra": "indra",
+  "nandi": "nandi",
+  "nataraja": "nataraja",
+  "parvati": "parvati",
+  "kalki": "kalki"
+ },
+ "saga": {
+  "shiva": "shiva-tandava",
+  "brahma": "brahma-lotus",
+  "vishnu": "vishnu",
+  "sadashiva": "rudra"
+ }
+}

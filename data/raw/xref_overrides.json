@@ -1,0 +1,12 @@
+{
+  "_note": "Hand-checked Viśvarūpa mappings that override automatic name matching. null = no match (a homonym).",
+  "kali_demon": null,
+  "kashyapa": "veda:person/kashyapa",
+  "sagara": "ram:person/sagara",
+  "lakshmi": "devi:concept/lakshmi",
+  "vasudeva": null,
+  "matsya": null,
+  "radha": null,
+  "shuka": null,
+  "parikshit": null
+}

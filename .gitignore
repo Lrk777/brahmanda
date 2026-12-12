@@ -1,0 +1,14 @@
+# build output: CI rebuilds it and deploys it to GitHub Pages
+dist/
+# raw downloads, re-fetched by the pipeline (cached responses)
+data/sources/
+data/visvarupa/cache/
+# Pixabay originals: its licence forbids redistributing them as standalone files;
+# the processed portraits in assets/deities/*.webp are committed instead
+assets/deities/raw/
+# local tool state
+.pytest_cache/
+__pycache__/
+.impeccable/
+.claude/
+.DS_Store

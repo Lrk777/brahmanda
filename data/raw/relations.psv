@@ -1,0 +1,512 @@
+source|target|relation|citation|basis
+brahman|upanishads|is the subject of|Upaniṣads|text
+brahman|brahma|is worshipped as the creator in|Purāṇic Trimūrti teaching|tradition
+brahman|vishnu|is worshipped as the preserver in|Purāṇic Trimūrti teaching|tradition
+brahman|shiva|is worshipped as the dissolver in|Purāṇic Trimūrti teaching|tradition
+brahman|brahmasutra|is defined in|Brahma Sūtra 1.1.2|text
+durga|brahman|is praised as the power dwelling in all beings, one with|Devī Māhātmya 5|text
+rigveda|upanishads|culminates in|Vedic canon (Upaniṣads close each Veda)|text
+upanishads|brahmasutra|are systematised in|Brahma Sūtras|text
+upanishads|gita|are distilled into|Gītā Dhyānam, verse 4|tradition
+mahabharata|gita|contains|Mahābhārata, Bhīṣma Parva|text
+vyasa|mahabharata|composed|Mahābhārata, Ādi Parva|text
+vyasa|brahmasutra|is traditionally credited with|Vedānta tradition (as Bādarāyaṇa)|tradition
+vyasa|bhagavata|composed|Bhāgavata Purāṇa 1.7|text
+vyasa|rigveda|divides the Veda into four, among them the|Viṣṇu Purāṇa 3.4|text
+valmiki|ramayana|composed|Rāmāyaṇa, Bāla Kāṇḍa|text
+krishna|gita|speaks|Bhagavad Gītā|text
+arjuna|gita|hears|Bhagavad Gītā 1–2|text
+sanjaya|gita|narrates|Bhagavad Gītā 1.2|text
+dhritarashtra|gita|asks the opening question of|Bhagavad Gītā 1.1|text
+markandeya|devimahatmya|narrates|Mārkaṇḍeya Purāṇa (Devī Māhātmya 1)|text
+durga|devimahatmya|is glorified in|Devī Māhātmya|text
+patanjali|yogasutra|compiled|Yoga Sūtras|text
+ashtavakra|ashtavakragita|teaches|Aṣṭāvakra Gītā 1|text
+janaka|ashtavakragita|is taught in|Aṣṭāvakra Gītā 1|text
+tulsidas|manas|wrote|Rāmcaritmānas|text
+jayadeva|gitagovinda|wrote|Gīta Govinda|text
+radha|gitagovinda|is the heroine of|Gīta Govinda|text
+shuka|bhagavata|recites|Bhāgavata Purāṇa 1.3|text
+parikshit|bhagavata|hears|Bhāgavata Purāṇa 1.19|text
+narada|bhagavata|urges Vyāsa to write|Bhāgavata Purāṇa 1.5|text
+shankara|brahmasutra|commented on|Brahmasūtra-bhāṣya|text
+shankara|gita|commented on|Gītā-bhāṣya|text
+shankara|upanishads|commented on|Upaniṣad-bhāṣyas|text
+ramanuja|brahmasutra|commented on|Śrī-bhāṣya|text
+madhva|brahmasutra|commented on|Brahmasūtra-bhāṣya|text
+vallabha|bhagavata|commented on|Subodhinī|text
+jnaneshwar|gita|retells ~ in Marathi|Jñāneśvarī|text
+yajnavalkya|upanishads|teaches in|Bṛhadāraṇyaka Upaniṣad 3–4|text
+uddalaka|upanishads|teaches in|Chāndogya Upaniṣad 6|text
+nachiketa|upanishads|questions Death in|Kaṭha Upaniṣad|text
+vishvamitra|rigveda|saw the Gāyatrī mantra in|Ṛg Veda 3.62.10|text
+lopamudra|rigveda|speaks in|Ṛg Veda 1.179|text
+agni|rigveda|is the first god praised in|Ṛg Veda 1.1.1|text
+indra|rigveda|is the god most praised in|Ṛg Veda (about a quarter of its hymns)|text
+ushas|rigveda|is hymned in|Ṛg Veda|text
+urvashi|rigveda|speaks in|Ṛg Veda 10.95|text
+saraswati|rigveda|is praised as a river in|Ṛg Veda 1.3.10|text
+shiva|shivapurana|is the subject of|Śiva Purāṇa|text
+rama|ramayana|is the hero of|Rāmāyaṇa|text
+vishnu|brahma|bears ~ on his navel lotus|Bhāgavata Purāṇa 3.8|text
+vishnu|lakshmi|is the husband of|Viṣṇu Purāṇa 1.9|text
+brahma|saraswati|is the consort of|Purāṇic tradition|tradition
+shiva|parvati|is the husband of|Śiva Purāṇa|text
+shiva|sati|is the husband of|Śiva Purāṇa|text
+sati|parvati|is reborn as|Śiva Purāṇa|text
+daksha|sati|is the father of|Śiva Purāṇa; Bhāgavata Purāṇa 4|text
+daksha|shiva|insults ~ at his sacrifice|Bhāgavata Purāṇa 4.2–4|text
+shiva|virabhadra|creates ~ from a lock of his hair|Bhāgavata Purāṇa 4.5|text
+virabhadra|daksha|destroys the sacrifice of|Bhāgavata Purāṇa 4.5|text
+daksha|chandra|curses ~ to wane|Mahābhārata, Śalya Parva|text
+brahma|daksha|is the father of|Bhāgavata Purāṇa 3.12|text
+shiva|ganesha|is the father of|Śiva Purāṇa|text
+parvati|ganesha|shapes ~ from the dirt of her body|Śiva Purāṇa, Rudra Saṃhitā, Kumāra Khaṇḍa|text
+shiva|kartikeya|is the father of|Śiva Purāṇa|text
+ganesha|kartikeya|raced around the world with|Śiva Purāṇa (popular retelling)|tradition
+kartikeya|tarakasura|slays|Śiva Purāṇa|text
+brahma|tarakasura|grants a boon to|Śiva Purāṇa|text
+shiva|kamadeva|burns ~ with his third eye|Śiva Purāṇa|text
+kamadeva|rati|is the husband of|Śiva Purāṇa|text
+kamadeva|pradyumna|is reborn as|Bhāgavata Purāṇa 10.55|text
+shiva|nandi|rides|Śaiva tradition|tradition
+shiva|ganga|catches ~ in his matted locks|Rāmāyaṇa, Bāla Kāṇḍa|text
+bhagiratha|ganga|brings ~ down to earth|Rāmāyaṇa, Bāla Kāṇḍa|text
+shiva|bhairava|takes the form of|Śiva Purāṇa|text
+bhairava|brahma|cuts off the fifth head of|Śiva Purāṇa|text
+shiva|andhaka|impales ~ on his trident, then makes him a gaṇa|Kūrma Purāṇa; Śiva Purāṇa|text
+shiva|bhasmasura|grants a boon to|Purāṇic tradition|tradition
+mohini|bhasmasura|tricks ~ into burning himself|Purāṇic tradition|tradition
+shiva|markandeya|saves ~ from Yama|Mārkaṇḍeya legend (Kālasaṃhāra)|tradition
+yama|markandeya|comes for|Mārkaṇḍeya legend (Kālasaṃhāra)|tradition
+shiva|arjuna|fights as a hunter and gives the Pāśupata to|Mahābhārata, Vana Parva|text
+shiva|ravana|names ~ "the one who roars"|Rāmāyaṇa, Uttara Kāṇḍa|text
+nandi|ravana|curses|Rāmāyaṇa, Uttara Kāṇḍa|text
+shiva|banasura|protects|Bhāgavata Purāṇa 10.63|text
+krishna|banasura|cuts off the arms of|Bhāgavata Purāṇa 10.63|text
+annapurna|shiva|feeds|Kāśī tradition|tradition
+annapurna|parvati|is a form of|Kāśī tradition|tradition
+shiva|vasuki|wears ~ as a necklace|Śaiva iconography|tradition
+durvasa|indra|curses ~, draining heaven's fortune|Viṣṇu Purāṇa 1.9|text
+vishnu|kurma|descends as|Bhāgavata Purāṇa 8.7|text
+vasuki|kurma|is wound around the mountain on|Bhāgavata Purāṇa 8.7|text
+shiva|kurma|drinks the halāhala poison raised by the churning on|Bhāgavata Purāṇa 8.7|text
+lakshmi|dhanvantari|rises from the churned ocean before|Bhāgavata Purāṇa 8.8|text
+airavata|indra|carries|Bhāgavata Purāṇa 8.8|text
+uchchaihshravas|bali|is claimed by|Bhāgavata Purāṇa 8.8|text
+dhanvantari|mohini|holds the amṛta later served by|Bhāgavata Purāṇa 8.8–9|text
+vishnu|mohini|takes the form of|Bhāgavata Purāṇa 8.9|text
+mohini|rahu|unknowingly serves amṛta to|Bhāgavata Purāṇa 8.9|text
+surya|rahu|exposes|Bhāgavata Purāṇa 8.9|text
+chandra|rahu|exposes|Bhāgavata Purāṇa 8.9|text
+vishnu|rahu|beheads ~ with the discus|Bhāgavata Purāṇa 8.9|text
+rahu|ketu|is the severed head whose headless body became|Purāṇic tradition|tradition
+indra|vritra|slays ~ with the vajra|Ṛg Veda 1.32|text
+dadhichi|indra|gives his bones for the vajra of|Mahābhārata, Vana Parva|text
+vishvakarma|dadhichi|forges the vajra from the bones of|Purāṇic tradition|tradition
+indra|shachi|is the husband of|Mahābhārata, Udyoga Parva|text
+nahusha|shachi|desires|Mahābhārata, Udyoga Parva|text
+agastya|nahusha|curses ~ into a serpent|Mahābhārata, Udyoga Parva|text
+nahusha|yayati|is the father of|Mahābhārata, Ādi Parva|text
+indra|ahalya|deceives|Rāmāyaṇa, Bāla Kāṇḍa|text
+gautama|ahalya|is the husband of, and curses,|Rāmāyaṇa, Bāla Kāṇḍa|text
+gautama|indra|curses|Rāmāyaṇa, Bāla Kāṇḍa|text
+rama|ahalya|frees ~ from her curse|Rāmāyaṇa, Bāla Kāṇḍa|text
+indra|arjuna|is the father of|Mahābhārata, Ādi Parva|text
+indra|karna|begs the armour of|Mahābhārata, Vana Parva|text
+indra|vali|is the father of|Rāmāyaṇa, Kiṣkindhā Kāṇḍa|text
+indrajit|indra|defeats|Rāmāyaṇa, Uttara Kāṇḍa|text
+brihaspati|indra|counsels|Purāṇic tradition|tradition
+aditi|indra|is the mother of|Ṛg Veda; Purāṇas|text
+aditi|vamana|is the mother of|Bhāgavata Purāṇa 8.17|text
+kashyapa|aditi|is the husband of|Bhāgavata Purāṇa 6.6|text
+kashyapa|diti|is the husband of|Bhāgavata Purāṇa 6.6|text
+diti|hiranyakashipu|is the mother of|Bhāgavata Purāṇa 3.17|text
+diti|hiranyaksha|is the mother of|Bhāgavata Purāṇa 3.17|text
+kashyapa|garuda|is the father of|Mahābhārata, Ādi Parva (Āstīka)|text
+kashyapa|vasuki|is the father of|Mahābhārata, Ādi Parva (Āstīka)|text
+kashyapa|takshaka|is the father of|Mahābhārata, Ādi Parva (Āstīka)|text
+garuda|aruna|is the younger brother of|Mahābhārata, Ādi Parva|text
+aruna|surya|drives the chariot of|Mahābhārata, Ādi Parva|text
+garuda|vishnu|carries|Mahābhārata, Ādi Parva|text
+garuda|indra|wins the amṛta from|Mahābhārata, Ādi Parva|text
+shesha|vishnu|is the bed of|Purāṇic tradition|tradition
+shesha|balarama|descends as|Bhāgavata Purāṇa 10.1|text
+shesha|lakshmana|descends as|Vaiṣṇava tradition|tradition
+patanjali|shesha|is held to be an incarnation of|Yoga tradition|tradition
+shesha|vasuki|is the brother of|Mahābhārata, Ādi Parva|text
+takshaka|parikshit|kills|Mahābhārata, Ādi Parva; Bhāgavata Purāṇa 12.6|text
+kaliya|krishna|is subdued by|Bhāgavata Purāṇa 10.16|text
+kaliya|garuda|hid in the Yamunā from|Bhāgavata Purāṇa 10.17|text
+surya|yama|is the father of|Purāṇic genealogy|text
+surya|yamuna|is the father of|Purāṇic genealogy|text
+surya|shani|is the father of|Purāṇic genealogy|text
+surya|ashvins|is the father of|Purāṇic genealogy|text
+surya|karna|is the father of|Mahābhārata, Ādi Parva|text
+surya|sugriva|is the father of|Rāmāyaṇa|text
+surya|hanuman|teaches|Hanumān tradition|tradition
+surya|ushas|follows ~ like a lover|Ṛg Veda 1.115.2|text
+agastya|rama|gives divine weapons to|Rāmāyaṇa, Araṇya Kāṇḍa|text
+agastya|rama|teaches the Āditya Hṛdaya hymn before the final battle to|Rāmāyaṇa, Yuddha Kāṇḍa (vulgate)|tradition
+yama|yamuna|is the brother of|Purāṇic genealogy|text
+yama|nachiketa|teaches|Kaṭha Upaniṣad|text
+yama|savitri|is outwitted by|Mahābhārata, Vana Parva|text
+yama|yudhishthira|is the father of, and tests as a yakṣa,|Mahābhārata, Ādi and Vana Parvas|text
+yama|vidura|is born as|Mahābhārata, Ādi Parva (Māṇḍavya's curse)|text
+yamuna|krishna|flows through the childhood of|Bhāgavata Purāṇa 10|text
+vayu|hanuman|is the father of|Rāmāyaṇa, Kiṣkindhā Kāṇḍa|text
+vayu|bhima|is the father of|Mahābhārata, Ādi Parva|text
+hanuman|bhima|meets his half-brother|Mahābhārata, Vana Parva|text
+hanuman|arjuna|rides on the banner of|Mahābhārata (Kapidhvaja)|text
+madhva|vayu|is held to be a descent of|Madhva tradition (Vāyu Stuti)|tradition
+madhva|hanuman|is held to be, like ~, a descent of Vāyu|Madhva tradition (Vāyu Stuti)|tradition
+madhva|bhima|is held to be, like ~, a descent of Vāyu|Madhva tradition (Vāyu Stuti)|tradition
+varuna|arjuna|gives the Gāṇḍīva bow to|Mahābhārata, Ādi Parva (Khāṇḍava)|text
+agni|arjuna|asks ~ to help burn the Khāṇḍava forest|Mahābhārata, Ādi Parva|text
+agni|sita|bears witness to the purity of|Rāmāyaṇa, Yuddha Kāṇḍa|text
+agni|draupadi|is honoured as the source of ~, born from the altar at Drupada's sacrifice|Mahābhārata, Ādi Parva; tradition|tradition
+agni|satyakama|teaches|Chāndogya Upaniṣad 4.6|text
+kubera|ravana|is the half-brother of|Rāmāyaṇa, Uttara Kāṇḍa|text
+vishvakarma|kubera|builds the city of Laṅkā, later ruled by|Rāmāyaṇa, Uttara Kāṇḍa|text
+rambha|ravana|is avenged by Nalakūbara's curse on|Rāmāyaṇa, Uttara Kāṇḍa|text
+ganesha|vyasa|writes down the Mahābhārata for|Mahābhārata, Ādi Parva (later recensions)|tradition
+ganesha|mushika|rides|Gaṇeśa tradition|tradition
+kartikeya|mayura|rides|Skanda tradition|tradition
+ashvins|nakula|are the fathers of|Mahābhārata, Ādi Parva|text
+ashvins|sahadeva|are the fathers of|Mahābhārata, Ādi Parva|text
+ashvins|ushas|ride at dawn with|Ṛg Veda|text
+brihaspati|shukra|is the rival of|Purāṇic tradition|tradition
+bhrigu|shukra|is the father of|Mahābhārata|text
+shukra|bali|warns ~ about Vāmana|Bhāgavata Purāṇa 8.19–20|text
+shukra|yayati|curses ~ with old age|Mahābhārata, Ādi Parva|text
+durga|mahishasura|slays|Devī Māhātmya 2–3|text
+durga|vishnu|is formed partly from the radiance of|Devī Māhātmya 2|text
+durga|shiva|is formed partly from the radiance of|Devī Māhātmya 2|text
+mahishasura|indra|drives ~ from heaven|Devī Māhātmya 2|text
+kaushiki|parvati|emerges from the body of|Devī Māhātmya 5|text
+kaushiki|shumbha|is wooed by, and slays,|Devī Māhātmya 5, 10|text
+kaushiki|nishumbha|slays|Devī Māhātmya 9|text
+kali|kaushiki|springs from the brow of|Devī Māhātmya 7|text
+kali|chamunda|is named|Devī Māhātmya 7|text
+chamunda|chanda|slays|Devī Māhātmya 7|text
+chamunda|munda|slays|Devī Māhātmya 7|text
+chanda|shumbha|serves|Devī Māhātmya 5|text
+munda|chanda|fights beside|Devī Māhātmya 7|text
+kali|raktabija|drinks the blood of|Devī Māhātmya 8|text
+raktabija|shumbha|fights for|Devī Māhātmya 8|text
+shumbha|nishumbha|is the brother of|Devī Māhātmya 5|text
+vishnu|madhu|slays|Devī Māhātmya 1|text
+vishnu|kaitabha|slays|Devī Māhātmya 1|text
+madhu|kaitabha|is the twin of|Devī Māhātmya 1|text
+madhu|brahma|threatens|Devī Māhātmya 1|text
+kali|ramakrishna|is worshipped by|Dakṣiṇeśvar temple history|tradition
+kali|shiva|stands upon|Tantric iconography|tradition
+durga|parvati|is a form of|Śākta tradition|tradition
+lakshmi|sita|descends as|Viṣṇu Purāṇa 1.9|text
+lakshmi|rukmini|descends as|Viṣṇu Purāṇa 1.9|text
+saraswati|kumbhakarna|twists the boon of ~ into endless sleep|Rāmāyaṇa, Uttara Kāṇḍa|text
+brahma|kumbhakarna|grants a boon to|Rāmāyaṇa, Uttara Kāṇḍa|text
+brahma|ravana|grants a boon to|Rāmāyaṇa, Uttara Kāṇḍa|text
+brahma|vibhishana|grants a boon to|Rāmāyaṇa, Uttara Kāṇḍa|text
+brahma|hiranyakashipu|grants a boon to|Bhāgavata Purāṇa 7.3|text
+bhumi|varaha|is rescued by|Bhāgavata Purāṇa 3.13|text
+bhumi|sita|is the mother of|Rāmāyaṇa|text
+bhumi|narakasura|is the mother of|Viṣṇu Purāṇa 5.29|text
+krishna|narakasura|slays|Bhāgavata Purāṇa 10.59|text
+satyabhama|narakasura|rides into battle against|Bhāgavata Purāṇa 10.59|text
+satyabhama|krishna|is a queen of|Bhāgavata Purāṇa 10.56|text
+jambavan|krishna|fights, then gives the Syamantaka jewel to|Bhāgavata Purāṇa 10.56|text
+rukmini|krishna|is the chief queen of|Bhāgavata Purāṇa 10.52–54|text
+radha|krishna|is the beloved of|Gīta Govinda; Brahmavaivarta Purāṇa|text
+chaitanya|radha|is held to be Kṛṣṇa united with|Gauḍīya tradition|tradition
+ganga|bhishma|is the mother of|Mahābhārata, Ādi Parva|text
+ganga|shantanu|is the wife of|Mahābhārata, Ādi Parva|text
+vishnu|matsya|descends as|Bhāgavata Purāṇa 8.24|text
+matsya|manu|saves ~ from the flood|Śatapatha Brāhmaṇa 1.8.1|text
+vishnu|varaha|descends as|Bhāgavata Purāṇa 3.13|text
+varaha|hiranyaksha|slays|Bhāgavata Purāṇa 3.18–19|text
+vishnu|narasimha|descends as|Bhāgavata Purāṇa 7.8|text
+narasimha|hiranyakashipu|slays ~ at twilight|Bhāgavata Purāṇa 7.8|text
+narasimha|prahlada|protects|Bhāgavata Purāṇa 7.8–10|text
+hiranyakashipu|prahlada|is the father and persecutor of|Bhāgavata Purāṇa 7.5|text
+hiranyakashipu|hiranyaksha|is the brother of|Bhāgavata Purāṇa 3.17|text
+vishnu|vamana|descends as|Bhāgavata Purāṇa 8.18|text
+vamana|bali|asks three steps of land from|Bhāgavata Purāṇa 8.19–22|text
+prahlada|bali|is the grandfather of|Bhāgavata Purāṇa 8|text
+bali|banasura|is the father of|Bhāgavata Purāṇa 10.62|text
+vishnu|parashurama|descends as|Bhāgavata Purāṇa 1.3|text
+jamadagni|parashurama|is the father of|Mahābhārata, Vana Parva|text
+renuka|parashurama|is the mother of|Mahābhārata, Vana Parva|text
+jamadagni|renuka|is the husband of|Mahābhārata, Vana Parva|text
+bhrigu|jamadagni|is the ancestor of|Mahābhārata|text
+parashurama|bhishma|teaches, then fights|Mahābhārata, Udyoga Parva|text
+parashurama|drona|gives his weapons to|Mahābhārata, Ādi Parva|text
+parashurama|karna|teaches, then curses|Mahābhārata, Śānti Parva|text
+parashurama|rama|confronts ~ after Śiva's bow breaks|Rāmāyaṇa, Bāla Kāṇḍa|text
+shiva|parashurama|gives the axe to|Purāṇic tradition|tradition
+vishnu|rama|descends as|Rāmāyaṇa, Bāla Kāṇḍa|text
+vishnu|krishna|descends as|Bhāgavata Purāṇa 10.3|text
+balarama|krishna|is the elder brother of|Bhāgavata Purāṇa 10|text
+vishnu|kalki|will descend as|Bhāgavata Purāṇa 12.2|text
+kalki|kali_demon|will end the reign of|Bhāgavata Purāṇa 12.2; Kalki Purāṇa|text
+parikshit|kali_demon|spares but confines|Bhāgavata Purāṇa 1.17|text
+kali_demon|nala|possesses|Mahābhārata, Vana Parva|text
+vishnu|kapila|descends as|Bhāgavata Purāṇa 3.24|text
+kapila|sagara|burns the sons of|Rāmāyaṇa, Bāla Kāṇḍa|text
+sagara|bhagiratha|is the ancestor of|Rāmāyaṇa, Bāla Kāṇḍa|text
+bhagiratha|rama|is an ancestor of|Rāmāyaṇa, Bāla Kāṇḍa|text
+manu|ikshvaku|is the father of|Rāmāyaṇa, Bāla Kāṇḍa|text
+ikshvaku|raghu|is the ancestor of|Rāmāyaṇa; Kālidāsa, Raghuvaṃśa|text
+raghu|dasharatha|is an ancestor of|Kālidāsa, Raghuvaṃśa|text
+atri|dattatreya|is the father of|Bhāgavata Purāṇa 4.1|text
+anasuya|dattatreya|is the mother of|Bhāgavata Purāṇa 4.1|text
+atri|anasuya|is the husband of|Bhāgavata Purāṇa 4.1|text
+anasuya|durvasa|is the mother of|Bhāgavata Purāṇa 4.1|text
+bhrigu|vishnu|kicks the chest of|Purāṇic tradition|tradition
+vishnu|dhruva|blesses ~ with the pole-star seat|Bhāgavata Purāṇa 4.9|text
+narada|dhruva|initiates|Bhāgavata Purāṇa 4.8|text
+narada|prahlada|teaches ~ while still in his mother's womb|Bhāgavata Purāṇa 7.7|text
+narada|valmiki|tells Rāma's story to|Rāmāyaṇa, Bāla Kāṇḍa 1|text
+narada|tumburu|is the musical rival of|Purāṇic tradition|tradition
+brahma|narada|is the father of|Bhāgavata Purāṇa 3.12|text
+brahma|sanatkumaras|is the father of|Bhāgavata Purāṇa 3.12|text
+brahma|bhrigu|is the father of|Purāṇic genealogy|text
+sanatkumaras|jayavijaya|curse|Bhāgavata Purāṇa 3.15–16|text
+jayavijaya|vishnu|guard the gate of|Bhāgavata Purāṇa 3.15|text
+jayavijaya|hiranyaksha|are born first as|Bhāgavata Purāṇa 7.1|text
+jayavijaya|hiranyakashipu|are born first as|Bhāgavata Purāṇa 7.1|text
+jayavijaya|ravana|are born second as|Bhāgavata Purāṇa 7.1|text
+jayavijaya|kumbhakarna|are born second as|Bhāgavata Purāṇa 7.1|text
+jayavijaya|shishupala|are born third as|Bhāgavata Purāṇa 7.1|text
+dasharatha|rama|is the father of|Rāmāyaṇa, Bāla Kāṇḍa|text
+dasharatha|kaushalya|is the husband of|Rāmāyaṇa, Bāla Kāṇḍa|text
+kaushalya|rama|is the mother of|Rāmāyaṇa, Bāla Kāṇḍa|text
+kaikeyi|bharata|is the mother of|Rāmāyaṇa, Bāla Kāṇḍa|text
+sumitra|lakshmana|is the mother of|Rāmāyaṇa, Bāla Kāṇḍa|text
+sumitra|shatrughna|is the mother of|Rāmāyaṇa, Bāla Kāṇḍa|text
+dasharatha|kaikeyi|grants two boons to|Rāmāyaṇa, Ayodhyā Kāṇḍa|text
+kaikeyi|rama|demands the exile of|Rāmāyaṇa, Ayodhyā Kāṇḍa|text
+rishyashringa|dasharatha|performs the rite for sons for|Rāmāyaṇa, Bāla Kāṇḍa|text
+vasishtha|dasharatha|is the family priest of|Rāmāyaṇa|text
+vasishtha|rama|teaches|Rāmāyaṇa; Yoga Vāsiṣṭha|text
+vishvamitra|rama|leads ~ into the forest|Rāmāyaṇa, Bāla Kāṇḍa|text
+rama|tataka|slays|Rāmāyaṇa, Bāla Kāṇḍa|text
+tataka|maricha|is the mother of|Rāmāyaṇa, Bāla Kāṇḍa|text
+rama|maricha|slays ~, disguised as the golden deer|Rāmāyaṇa, Araṇya Kāṇḍa|text
+ravana|maricha|forces ~ into service|Rāmāyaṇa, Araṇya Kāṇḍa|text
+rama|shiva|breaks the bow of|Rāmāyaṇa, Bāla Kāṇḍa|text
+rama|sita|is the husband of|Rāmāyaṇa|text
+janaka|sita|is the father of|Rāmāyaṇa, Bāla Kāṇḍa|text
+janaka|urmila|is the father of|Rāmāyaṇa, Bāla Kāṇḍa|text
+urmila|lakshmana|is the wife of|Rāmāyaṇa, Bāla Kāṇḍa|text
+lakshmana|rama|follows ~ into exile|Rāmāyaṇa, Ayodhyā Kāṇḍa|text
+bharata|rama|rules with the sandals of|Rāmāyaṇa, Ayodhyā Kāṇḍa|text
+shatrughna|lakshmana|is the twin of|Rāmāyaṇa, Bāla Kāṇḍa|text
+lakshmana|surpanakha|cuts off the nose of|Rāmāyaṇa, Araṇya Kāṇḍa|text
+surpanakha|ravana|is the sister of|Rāmāyaṇa, Araṇya Kāṇḍa|text
+ravana|sita|abducts|Rāmāyaṇa, Araṇya Kāṇḍa|text
+jatayu|ravana|fights|Rāmāyaṇa, Araṇya Kāṇḍa|text
+jatayu|sampati|is the brother of|Rāmāyaṇa, Kiṣkindhā Kāṇḍa|text
+sampati|hanuman|points the way to Laṅkā for|Rāmāyaṇa, Kiṣkindhā Kāṇḍa|text
+jatayu|dasharatha|is an old friend of|Rāmāyaṇa, Araṇya Kāṇḍa|text
+shabari|rama|offers fruit to|Rāmāyaṇa, Araṇya Kāṇḍa|text
+hanuman|rama|serves|Rāmāyaṇa, Kiṣkindhā Kāṇḍa onward|text
+hanuman|sita|finds ~ in the Aśoka grove|Rāmāyaṇa, Sundara Kāṇḍa|text
+hanuman|sugriva|is the minister of|Rāmāyaṇa, Kiṣkindhā Kāṇḍa|text
+sugriva|vali|is the brother of|Rāmāyaṇa, Kiṣkindhā Kāṇḍa|text
+rama|vali|slays|Rāmāyaṇa, Kiṣkindhā Kāṇḍa|text
+vali|angada|is the father of|Rāmāyaṇa, Kiṣkindhā Kāṇḍa|text
+angada|ravana|carries Rāma's message to|Rāmāyaṇa, Yuddha Kāṇḍa|text
+jambavan|hanuman|reminds ~ of his powers|Rāmāyaṇa, Kiṣkindhā Kāṇḍa|text
+ravana|kumbhakarna|is the brother of|Rāmāyaṇa|text
+ravana|vibhishana|is the brother of|Rāmāyaṇa|text
+vibhishana|rama|takes refuge with|Rāmāyaṇa, Yuddha Kāṇḍa|text
+ravana|indrajit|is the father of|Rāmāyaṇa|text
+lakshmana|indrajit|slays|Rāmāyaṇa, Yuddha Kāṇḍa|text
+rama|kumbhakarna|slays|Rāmāyaṇa, Yuddha Kāṇḍa|text
+rama|ravana|slays|Rāmāyaṇa, Yuddha Kāṇḍa|text
+ravana|mandodari|is the husband of|Rāmāyaṇa, Uttara Kāṇḍa|text
+maya|mandodari|is the father of|Rāmāyaṇa, Uttara Kāṇḍa|text
+maya|arjuna|builds an assembly hall for the Pāṇḍavas, spared by|Mahābhārata, Ādi and Sabhā Parvas|text
+tumburu|rama|is freed, as Virādha, by|Rāmāyaṇa, Araṇya Kāṇḍa|text
+valmiki|sita|shelters|Rāmāyaṇa, Uttara Kāṇḍa|text
+valmiki|lava|teaches|Rāmāyaṇa, Uttara Kāṇḍa|text
+valmiki|kusha|teaches|Rāmāyaṇa, Uttara Kāṇḍa|text
+rama|lava|is the father of|Rāmāyaṇa, Uttara Kāṇḍa|text
+rama|kusha|is the father of|Rāmāyaṇa, Uttara Kāṇḍa|text
+anasuya|sita|counsels|Rāmāyaṇa, Ayodhyā Kāṇḍa|text
+atri|rama|hosts|Rāmāyaṇa, Ayodhyā Kāṇḍa|text
+tulsidas|rama|sings of|Rāmcaritmānas|text
+tulsidas|hanuman|is credited with a hymn to|Hanumān Cālīsā (attributed)|tradition
+kabir|ramananda|is the disciple of|Bhakti tradition|tradition
+ramananda|rama|is devoted to|Rāmānandī tradition|tradition
+ramananda|ramanuja|is in the lineage of|Rāmānandī tradition|tradition
+tyagaraja|rama|composes for|Tyāgarāja's kṛtis|text
+shantanu|bhishma|is the father of|Mahābhārata, Ādi Parva|text
+shantanu|satyavati|is the husband of|Mahābhārata, Ādi Parva|text
+satyavati|bhishma|is the reason for the vow of|Mahābhārata, Ādi Parva|text
+bhishma|amba|carries off ~ for his half-brother Vicitravīrya|Mahābhārata, Ādi and Udyoga Parvas|text
+amba|shikhandi|is reborn as|Mahābhārata, Udyoga Parva|text
+shikhandi|bhishma|stands before|Mahābhārata, Bhīṣma Parva|text
+arjuna|bhishma|brings down|Mahābhārata, Bhīṣma Parva|text
+bhishma|krishna|praises ~ with the Thousand Names|Mahābhārata, Anuśāsana Parva (Viṣṇu Sahasranāma)|text
+parashara|satyavati|is the lover of|Mahābhārata, Ādi Parva|text
+parashara|vyasa|is the father of|Mahābhārata, Ādi Parva|text
+satyavati|vyasa|is the mother of|Mahābhārata, Ādi Parva|text
+vasishtha|parashara|is the grandfather of|Mahābhārata, Ādi Parva|text
+vyasa|dhritarashtra|is the father of|Mahābhārata, Ādi Parva|text
+vyasa|pandu|is the father of|Mahābhārata, Ādi Parva|text
+vyasa|vidura|is the father of|Mahābhārata, Ādi Parva|text
+vyasa|shuka|is the father of|Mahābhārata, Śānti Parva|text
+vyasa|sanjaya|grants divine sight to|Mahābhārata, Bhīṣma Parva|text
+sanjaya|dhritarashtra|narrates the war to|Mahābhārata, Bhīṣma Parva|text
+dhritarashtra|gandhari|is the husband of|Mahābhārata, Ādi Parva|text
+gandhari|duryodhana|is the mother of|Mahābhārata, Ādi Parva|text
+shakuni|gandhari|is the brother of|Mahābhārata, Ādi Parva|text
+shakuni|duryodhana|plays the dice game for|Mahābhārata, Sabhā Parva|text
+dhritarashtra|duryodhana|is the father of|Mahābhārata, Ādi Parva|text
+pandu|kunti|is the husband of|Mahābhārata, Ādi Parva|text
+pandu|madri|is the husband of|Mahābhārata, Ādi Parva|text
+durvasa|kunti|gives the mantra to|Mahābhārata, Ādi Parva|text
+kunti|karna|is the mother of|Mahābhārata, Ādi Parva|text
+kunti|yudhishthira|is the mother of|Mahābhārata, Ādi Parva|text
+kunti|bhima|is the mother of|Mahābhārata, Ādi Parva|text
+kunti|arjuna|is the mother of|Mahābhārata, Ādi Parva|text
+kunti|vasudeva|is the sister of|Mahābhārata, Ādi Parva; Bhāgavata Purāṇa 9.24|text
+madri|nakula|is the mother of|Mahābhārata, Ādi Parva|text
+madri|sahadeva|is the mother of|Mahābhārata, Ādi Parva|text
+arjuna|draupadi|wins|Mahābhārata, Ādi Parva|text
+yudhishthira|draupadi|stakes and loses|Mahābhārata, Sabhā Parva|text
+bhima|draupadi|avenges|Mahābhārata, Sabhā and Śalya Parvas|text
+duryodhana|draupadi|humiliates ~ in the dice hall|Mahābhārata, Sabhā Parva|text
+krishna|draupadi|protects ~ in the dice hall|Mahābhārata, Sabhā Parva (later recensions)|tradition
+drupada|draupadi|is the father of|Mahābhārata, Ādi Parva|text
+drupada|dhrishtadyumna|is the father of|Mahābhārata, Ādi Parva|text
+drupada|shikhandi|is the father of|Mahābhārata, Udyoga Parva|text
+drupada|drona|is the old friend turned enemy of|Mahābhārata, Ādi Parva|text
+dhrishtadyumna|drona|slays|Mahābhārata, Droṇa Parva|text
+drona|arjuna|teaches|Mahābhārata, Ādi Parva|text
+drona|ekalavya|asks for the thumb of|Mahābhārata, Ādi Parva|text
+drona|ashvatthama|is the father of|Mahābhārata, Ādi Parva|text
+kripa|drona|is the brother-in-law of|Mahābhārata, Ādi Parva|text
+ashvatthama|parikshit|attacks ~ in the womb|Mahābhārata, Sauptika Parva; Bhāgavata Purāṇa 1.8|text
+krishna|parikshit|revives|Mahābhārata, Āśvamedhika Parva|text
+krishna|ashvatthama|curses|Mahābhārata, Sauptika Parva|text
+abhimanyu|parikshit|is the father of|Mahābhārata|text
+arjuna|abhimanyu|is the father of|Mahābhārata|text
+subhadra|abhimanyu|is the mother of|Mahābhārata|text
+arjuna|subhadra|is the husband of|Mahābhārata, Ādi Parva|text
+subhadra|krishna|is the sister of|Mahābhārata, Ādi Parva|text
+balarama|duryodhana|teaches the mace to|Mahābhārata|text
+balarama|bhima|teaches the mace to|Mahābhārata|text
+bhima|duryodhana|breaks the thigh of|Mahābhārata, Śalya Parva|text
+bhima|jarasandha|slays|Mahābhārata, Sabhā Parva|text
+krishna|jarasandha|plans the fall of|Mahābhārata, Sabhā Parva|text
+jarasandha|kamsa|is the father-in-law of|Bhāgavata Purāṇa 10.50|text
+bhima|hidimbi|is the husband of|Mahābhārata, Ādi Parva|text
+hidimbi|ghatotkacha|is the mother of|Mahābhārata, Ādi Parva|text
+karna|ghatotkacha|slays ~ with Indra's spear|Mahābhārata, Droṇa Parva|text
+arjuna|karna|slays|Mahābhārata, Karṇa Parva|text
+karna|duryodhana|is the friend of|Mahābhārata, Ādi Parva|text
+arjuna|ulupi|is the husband of|Mahābhārata, Ādi Parva|text
+chitraratha|arjuna|fights, then befriends|Mahābhārata, Ādi Parva|text
+urvashi|arjuna|curses|Mahābhārata, Vana Parva|text
+krishna|arjuna|is the charioteer of|Mahābhārata, Udyoga and Bhīṣma Parvas|text
+krishna|shishupala|slays|Mahābhārata, Sabhā Parva|text
+vidura|yudhishthira|warns|Mahābhārata, Ādi Parva|text
+markandeya|yudhishthira|tells ancient tales to|Mahābhārata, Vana Parva|text
+markandeya|vishnu|sees ~ as the infant on the banyan leaf|Mahābhārata, Vana Parva|text
+nala|damayanti|is the husband of|Mahābhārata, Vana Parva|text
+nala|yudhishthira|has his story told to|Mahābhārata, Vana Parva|text
+savitri|satyavan|is the wife of|Mahābhārata, Vana Parva|text
+savitri|yudhishthira|has her story told to|Mahābhārata, Vana Parva|text
+shibi|indra|is tested by|Mahābhārata, Vana Parva|text
+shibi|agni|is tested by|Mahābhārata, Vana Parva|text
+shakuntala|dushyanta|is the wife of|Mahābhārata, Ādi Parva|text
+shakuntala|bharata_d|is the mother of|Mahābhārata, Ādi Parva|text
+vishvamitra|shakuntala|is the father of|Mahābhārata, Ādi Parva|text
+menaka|shakuntala|is the mother of|Mahābhārata, Ādi Parva|text
+menaka|vishvamitra|breaks the austerity of|Mahābhārata, Ādi Parva|text
+kanva|shakuntala|raises|Mahābhārata, Ādi Parva|text
+durvasa|shakuntala|curses|Kālidāsa, Abhijñānaśākuntalam|text
+bharata_d|shantanu|is an ancestor of|Mahābhārata, Ādi Parva|text
+pururavas|urvashi|loves and loses|Ṛg Veda 10.95|text
+pururavas|nahusha|is the grandfather of|Mahābhārata, Ādi Parva|text
+ashtavakra|janaka|teaches|Aṣṭāvakra Gītā; Mahābhārata, Vana Parva|text
+uddalaka|ashtavakra|is the grandfather of|Mahābhārata, Vana Parva|text
+shvetaketu|ashtavakra|is the uncle of|Mahābhārata, Vana Parva|text
+uddalaka|shvetaketu|is the father and teacher of|Chāndogya Upaniṣad 6|text
+yajnavalkya|janaka|teaches|Bṛhadāraṇyaka Upaniṣad 4|text
+gargi|yajnavalkya|questions|Bṛhadāraṇyaka Upaniṣad 3.6, 3.8|text
+maitreyi|yajnavalkya|is the wife of|Bṛhadāraṇyaka Upaniṣad 2.4|text
+uddalaka|yajnavalkya|questions|Bṛhadāraṇyaka Upaniṣad 3.7|text
+vasudeva|krishna|is the father of|Bhāgavata Purāṇa 10.3|text
+devaki|krishna|is the mother of|Bhāgavata Purāṇa 10.3|text
+devaki|kamsa|is the sister of|Bhāgavata Purāṇa 10.1|text
+krishna|kamsa|slays|Bhāgavata Purāṇa 10.44|text
+vasudeva|devaki|is the husband of|Bhāgavata Purāṇa 10.1|text
+vasudeva|balarama|is the father of|Bhāgavata Purāṇa 10.2|text
+nanda|krishna|is the foster father of|Bhāgavata Purāṇa 10.5|text
+yashoda|krishna|is the foster mother of|Bhāgavata Purāṇa 10.8|text
+nanda|yashoda|is the husband of|Bhāgavata Purāṇa 10.5|text
+putana|krishna|tries to poison|Bhāgavata Purāṇa 10.6|text
+kamsa|putana|sends|Bhāgavata Purāṇa 10.6|text
+akrura|krishna|brings ~ to Mathurā|Bhāgavata Purāṇa 10.39|text
+sudama|krishna|is the childhood friend of|Bhāgavata Purāṇa 10.80|text
+sandipani|krishna|teaches|Bhāgavata Purāṇa 10.45|text
+sandipani|sudama|teaches|Bhāgavata Purāṇa 10.80|text
+sandipani|balarama|teaches|Bhāgavata Purāṇa 10.45|text
+krishna|uddhava|teaches the Uddhava Gītā to|Bhāgavata Purāṇa 11|text
+krishna|pradyumna|is the father of|Bhāgavata Purāṇa 10.55|text
+pradyumna|aniruddha|is the father of|Bhāgavata Purāṇa 10.61|text
+banasura|aniruddha|imprisons|Bhāgavata Purāṇa 10.62|text
+gandhari|krishna|curses|Mahābhārata, Strī Parva|text
+mirabai|krishna|sings to|Mīrā's padas|text
+surdas|krishna|sings of|Sūrsāgar|text
+surdas|vallabha|is the disciple of|Puṣṭimārga tradition|tradition
+vallabha|krishna|worships ~ as a child|Puṣṭimārga tradition|tradition
+chaitanya|krishna|chants the names of|Caitanya-caritāmṛta|text
+chaitanya|bhagavata|treasures|Caitanya-caritāmṛta|text
+jayadeva|krishna|sings of|Gīta Govinda|text
+purandara|krishna|sings to Viṭṭhala, a form of|Haridāsa songs|text
+purandara|madhva|follows the Dvaita teaching of|Haridāsa tradition|tradition
+tyagaraja|purandara|reveres|Carnatic tradition|tradition
+tukaram|krishna|sings to Viṭhobā, a form of|Tukārām's abhaṅgas|text
+namdev|krishna|sings to Viṭhobā, a form of|Nāmdev's abhaṅgas|text
+namdev|jnaneshwar|travels with|Vārkarī tradition|tradition
+tukaram|jnaneshwar|follows the Vārkarī path of|Vārkarī tradition|tradition
+jnaneshwar|gorakhnath|descends in the Nāth line of|Jñāneśvarī, closing chapter|text
+matsyendra|gorakhnath|is the guru of|Nāth tradition|tradition
+matsyendra|shiva|overhears the teaching of|Nāth tradition|tradition
+abhinavagupta|matsyendra|honours ~ as founder of the Kaula path|Tantrāloka|text
+abhinavagupta|shiva|is devoted to|Tantrāloka|text
+andal|vishnu|weds Raṅganātha, a form of|Śrīvaiṣṇava tradition|tradition
+andal|nammalvar|is a fellow Āḻvār of|Nālāyira Divya Prabandham|text
+nammalvar|vishnu|sings to|Tiruvāymoḻi|text
+ramanuja|vishnu|is devoted to|Śrī-bhāṣya|text
+ramanuja|yamunacharya|fulfils the three wishes of|Śrīvaiṣṇava hagiography|tradition
+ramanuja|nammalvar|reveres the hymns of|Śrīvaiṣṇava tradition|tradition
+madhva|vishnu|is devoted to|Madhva's works|text
+shankara|govinda|is the disciple of|Śaṅkara-digvijaya|tradition
+govinda|gaudapada|is the disciple of|Advaita guru-paramparā|tradition
+shankara|mandana|debates and wins over|Śaṅkara-digvijaya|tradition
+shankara|krishna|sings "Bhaja Govindam" to|Bhaja Govindam (attributed)|tradition
+shankara|annapurna|is credited with a hymn to|Annapūrṇā Stotram (attributed)|tradition
+shankara|shiva|is held to be a descent of|Śaṅkara-digvijaya|tradition
+manikkavasagar|shiva|sings to|Tiruvācakam|text
+basava|shiva|sings vacanas to|Basava's vacanas|text
+akka|shiva|sings vacanas to|Akka Mahādevī's vacanas|text
+basava|akka|welcomes ~ into the Anubhava Maṇṭapa|Vīraśaiva tradition|tradition
+ramana|shiva|lives at Aruṇācala, a form of|Ramaṇa's life|text
+ramana|shankara|translates the Vivekacūḍāmaṇi of|Ramaṇa's Tamil rendering|text
+ramakrishna|sarada|is the husband of|Kathāmṛta|text
+ramakrishna|vivekananda|is the guru of|Kathāmṛta|text
+vivekananda|shankara|carries forward the Advaita of|Vivekānanda's lectures|text
+airavata|uchchaihshravas|rises from the churned ocean with|Bhāgavata Purāṇa 8.8|text
+kamadhenu|airavata|rises from the churned ocean with|Bhāgavata Purāṇa 8.8|text
+kamadhenu|vasishtha|lives through her daughter Nandinī with|Mahābhārata, Ādi Parva|text
+vasishtha|vishvamitra|is the rival of|Rāmāyaṇa, Bāla Kāṇḍa|text
+vishvamitra|rambha|curses ~ to turn to stone|Rāmāyaṇa, Bāla Kāṇḍa|text
+harishchandra|vishvamitra|is tested by|Mārkaṇḍeya Purāṇa 7–8|text
+harishchandra|ikshvaku|descends from|Purāṇic genealogy|text
+agastya|lopamudra|is the husband of|Ṛg Veda 1.179; Mahābhārata, Vana Parva|text

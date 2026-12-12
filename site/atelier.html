@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brahmāṇḍa · engineering console</title>
+<meta name="claude:search" content="Engineering console for Brahmāṇḍa, a knowledge graph of Hindu figures: the data pipeline architecture, quality-gate results, graph metrics such as betweenness and degree, dataset breakdown and the grounded AI guide design. A portfolio page for data and AI engineering.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:#050302;overflow:hidden}
+:focus-visible{outline:2px solid #ffd99a;outline-offset:2px}
+.num{font-variant-numeric:tabular-nums}
+.atelier{position:fixed;inset:0;z-index:60;background:radial-gradient(90% 70% at 50% 35%,#2a1d12 0%,#120b07 60%,#050302 100%);overflow:hidden}
+.desk{position:absolute;left:0;right:0;bottom:0;height:22vh;background:linear-gradient(#3a2414,#1a0f08);box-shadow:inset 0 2px 0 rgba(255,190,120,.15)}
+.crt{position:absolute;left:50%;top:50%;width:min(1180px,96vw);height:min(86vh,900px);transform:translate(-50%,-50%) scale(.34);transform-origin:50% 60%;border-radius:34px;background:linear-gradient(#2d2620,#16120e);padding:clamp(14px,2.2vw,30px);box-shadow:0 40px 80px rgba(0,0,0,.7),inset 0 2px 0 rgba(255,255,255,.08);transition:transform 1.5s cubic-bezier(.7,0,.2,1)}
+.atelier.on .crt{transform:translate(-50%,-50%) scale(1)}
+.scr{position:relative;width:100%;height:100%;border-radius:22px;background:radial-gradient(120% 100% at 50% 40%,#1c1206 0%,#0b0703 75%);overflow:auto;color:#ffc56b;font:14px/1.6 var(--mono);box-shadow:inset 0 0 80px rgba(0,0,0,.85),0 0 60px rgba(255,170,60,.12);padding:clamp(18px,3vw,40px)}
+.scan{position:absolute;inset:clamp(14px,2.2vw,30px);border-radius:22px;pointer-events:none;background:repeating-linear-gradient(transparent 0 2px,rgba(0,0,0,.22) 2px 3px);mix-blend-mode:multiply;animation:flick 6s infinite}
+@keyframes flick{0%,97%,100%{opacity:1}98%{opacity:.75}}
+.scr h1{font:600 clamp(20px,2.4vw,30px)/1.2 var(--mono);color:#ffd99a;margin:0 0 4px;text-shadow:0 0 12px rgba(255,180,80,.6)}
+.scr h2{font:600 16px/1.3 var(--mono);color:#ffd99a;margin:34px 0 10px;border-bottom:1px dashed rgba(255,197,107,.35);padding-bottom:6px}
+.scr p{margin:0 0 10px;color:#f0b866;max-width:80ch}
+.scr .dim{color:#b98a4a}
+.scr table{border-collapse:collapse;width:100%;font-size:13px}
+.scr td,.scr th{text-align:left;padding:5px 10px 5px 0;border-bottom:1px solid rgba(255,197,107,.14);vertical-align:top}
+.scr th{color:#ffd99a;font-weight:600}
+.scr .ok{color:#9cf0a0}
+.scr .barr{height:10px;background:linear-gradient(90deg,#ff9a3c,#ffd99a);border-radius:2px}
+.scr .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+.scr .kpis{display:flex;flex-wrap:wrap;gap:10px 28px;margin:16px 0}
+.scr .kpis b{display:block;font-size:26px;color:#ffe2ad}
+.scr code{color:#ffe2ad}
+.scr pre{margin:0;white-space:pre-wrap;color:#f0b866;font-size:13px}
+.flow{width:100%;height:auto;display:block;margin-top:6px}
+.leave{position:absolute;top:14px;right:14px;z-index:3;font:600 14px var(--mono);color:#ffc56b;background:rgba(0,0,0,.5);border:1px solid rgba(255,197,107,.4);border-radius:10px;padding:10px 14px;min-height:44px;text-decoration:none;display:inline-flex;align-items:center}
+.leave[hidden]{display:none}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="atelier" id="atelier" aria-label="Engineering console">
+  <div class="desk"></div>
+  <div class="crt"><div class="scr" id="scr" tabindex="0"></div><div class="scan"></div></div>
+  <a class="leave" id="leave" hidden>Open the live product</a>
+</main>
+<script>window.__REPORT__=null;</script>
+<script>
+{
+const G = window.__REPORT__, ST = G.stats;
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CAT = {brahman:['','The Absolute'],grantha:['','Scripture'],deva:['','Deva'],devi:['','Devī'],avatara:['','Avatāra'],asura:['','Asura or rākṣasa'],rishi:['','Ṛṣi'],acharya:['','Saint or ācārya'],raja:['','Hero or king'],divya:['','Celestial being']};
+const TOOLS = ['search_figures', 'get_figure', 'find_path', 'list_journeys'];
+function atelier(){
+  const A = $('#atelier'); requestAnimationFrame(() => requestAnimationFrame(() => A.classList.add('on')));
+  const maxB = ST.keystones[0][2], maxK = ST.most_connected[0][2];
+  const cats = Object.entries(ST.by_category).sort((a,b) => b[1]-a[1]);
+  $('#scr').innerHTML = `<h1>brahmāṇḍa :: engineering console</h1><p class="dim">build v${esc(G.version)} · ${esc(G.built)} · pipeline ran in ${G.build_ms} ms · ${G.checks.filter(c=>c.passed).length}/${G.checks.length} quality checks passed</p>
+  <div class="kpis num"><div><b>${ST.figures}</b>figures</div><div><b>${ST.relations}</b>cited relations</div><div><b>${ST.citation_sources}</b>distinct citations</div><div><b>${Math.round(ST.text_relations/ST.relations*100)}%</b>from named texts</div><div><b>${ST.visvarupa_matched}</b>figures matched in viśvarūpa</div><div><b>${ST.visvarupa_relations}</b>verse-cited ties imported</div><div><b>${ST.library_texts}</b>full texts</div><div><b>${(ST.library_verses||0).toLocaleString()}</b>library verses</div><div><b>${ST.figures_named_in_texts}</b>figures tagged in verses</div><div><b>${ST.paintings}</b>public-domain paintings</div><div><b>${ST.diameter}</b>graph diameter</div><div><b>${ST.mean_path}</b>mean hops</div></div>
+  <h2>01 architecture</h2>
+  <svg class="flow" viewBox="0 0 1000 250" role="img" aria-label="Pipeline from sources to app">
+   <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#ffc56b"/></marker></defs>
+   ${[['sources','curated .psv + viśvarūpa',20],['ingest','cached json-rpc (mcp)',180],['resolve','name match + overrides',340],['quality gate',`${G.checks.length} checks`,500],['transform','metrics · layout',660],['publish','html + art + console',820]].map(([a,b,x]) => `<g><rect x="${x}" y="40" width="150" height="64" rx="8" fill="none" stroke="#ffc56b"/><text x="${x+75}" y="68" fill="#ffd99a" font-size="15" text-anchor="middle">${a}</text><text x="${x+75}" y="88" fill="#b98a4a" font-size="12" text-anchor="middle">${b}</text></g>`).join('')}
+   ${[170,330,490,650,810].map(x => `<line x1="${x}" y1="72" x2="${x+10}" y2="72" stroke="#ffc56b" marker-end="url(#ar)"/>`).join('')}
+   <path d="M895 104 V160 H560" stroke="#ffc56b" fill="none" marker-end="url(#ar)"/>
+   <rect x="380" y="140" width="180" height="64" rx="8" fill="none" stroke="#9cf0a0"/><text x="470" y="168" fill="#9cf0a0" font-size="15" text-anchor="middle">web app</text><text x="470" y="188" fill="#7fbf82" font-size="12" text-anchor="middle">canvas · journeys · ask</text>
+   <path d="M380 172 H230" stroke="#9cf0a0" fill="none" stroke-dasharray="5 4" marker-end="url(#ar)"/>
+   <rect x="60" y="140" width="170" height="64" rx="8" fill="none" stroke="#9cf0a0" stroke-dasharray="5 4"/><text x="145" y="168" fill="#9cf0a0" font-size="15" text-anchor="middle">claude (sample)</text><text x="145" y="188" fill="#7fbf82" font-size="12" text-anchor="middle">tool-use agent</text>
+   <circle r="4" fill="#ffd99a"><animateMotion dur="5s" repeatCount="indefinite" path="M95 72 H895 V160 H470"/></circle>
+  </svg>
+  <h2>02 quality gate</h2>
+  <table><tr><th>check</th><th>rule</th><th>status</th></tr>${G.checks.map(c => `<tr><td><code>${esc(c.name)}</code></td><td>${esc(c.desc)}</td><td class="${c.passed?'ok':''}">${c.passed?'PASS':'FAIL'}</td></tr>`).join('')}</table>
+  <div class="grid2">
+   <div><h2>03 keystones · betweenness</h2><table>${ST.keystones.map(([id,nm,b]) => `<tr><td style="width:40%">${esc(nm)}</td><td><div class="barr" style="width:${(b/maxB*100).toFixed(1)}%"></div></td><td class="num">${b.toFixed(3)}</td></tr>`).join('')}</table></div>
+   <div><h2>04 most connected · degree</h2><table>${ST.most_connected.map(([id,nm,k]) => `<tr><td style="width:40%">${esc(nm)}</td><td><div class="barr" style="width:${(k/maxK*100).toFixed(1)}%"></div></td><td class="num">${k}</td></tr>`).join('')}</table></div>
+  </div>
+  <h2>05 dataset</h2>
+  <table><tr><th>category</th><th>figures</th></tr>${cats.map(([c,v]) => `<tr><td>${esc(CAT[c][1])}</td><td class="num">${v}</td></tr>`).join('')}<tr><td>relations from named texts / tradition</td><td class="num">${ST.text_relations} / ${ST.tradition_relations}</td></tr><tr><td>sacred texts cross-referenced</td><td class="num">${ST.texts}</td></tr><tr><td>journeys · quiz items · key verses</td><td class="num">${ST.journeys} · ${ST.quiz_items} · ${ST.verses}</td></tr></table>
+  <h2>06 ai guide · graphrag agent</h2>
+  <p>Claude gets four browser-side tools over this graph. Its answer must cite edge ids, and the client checks each id against the graph, renders valid ones as source chips and flags uncited sentences. Without model access it falls back to a deterministic path-and-template answer.</p>
+  <pre>${TOOLS.map(k => `tool ${k}()`).join('\n')}
+
+system: "answer only from tool results; end each factual sentence with [e###]"
+post-check: drop unknown ids · label uncited sentences · click a chip to light the edge</pre>
+  <h2>07 entity resolution</h2>
+  <p>Each curated figure is resolved against Viśvarūpa's cross-text hubs: exact diacritic-folded name first, then a spelling-tolerant stem (Aśvatthāman ~ Aśvatthāmā, Śaṃtanu ~ Śantanu). Every mapping is written to a review file; homonyms caught in review (Vasudeva vs Vāsudeva, Rādhā the foster-mother vs Rādhā, King Matsya vs the fish avatāra, Rāvaṇa's spy Śuka vs the sage) are pinned in an overrides file and enforced by a test. Only relationship predicates between two matched figures become edges, never duplicating a curated pair, and every imported edge passes the same quality gate.</p>
+  <h2>08 the moment map</h2>
+  <table><tr><td>landing</td><td>śiva's ḍamaru sounds fourteen times (the māheśvara sūtras) → burst → the 3D cosmos unfolds before the viśvarūpa</td></tr><tr><td>cosmos / chart</td><td>one 3D scene: the kuṇḍalī is the floor; figures rise to their lokas, asuras sink to pātāla; chart view looks straight down</td></tr><tr><td>sound</td><td>web audio, synthesised: ḍamaru strikes, tānpurā drone (pa sa sa sa), temple bell on cards and answers</td></tr><tr><td>figure card</td><td>glass seal + aura particles by figure (fire, wind, water, petals, ash, feather, rays, lightning, moon, conch, smoke…)</td></tr><tr><td>journeys</td><td>ember swirl behind the title</td></tr><tr><td>connect</td><td>facing seals + slashed title, then the red cord lights hop by hop</td></tr><tr><td>quiz</td><td>flames rise with the score</td></tr><tr><td>ask</td><td>vīṇā strings vibrate while the agent works</td></tr></table>
+  <h2>09 stack</h2>
+  <p>python 3 · pydantic · pytest (${G.tests || 0} tests) · stdlib graph algorithms (bfs, brandes) · vanilla js + canvas 2d with a hand-rolled 3D camera (no webgl, no libraries) · web audio · viśvarūpa mcp over json-rpc · no backend</p>
+  <p class="dim">repo layout: data/raw + data/visvarupa → pipeline/{ingest,extract,xref,validate,transform,layout,build}.py → site/{index.html,js/*} → dist/ · make all</p>`;
+}
+atelier();
+if (G.public_url) { const a = $('#leave'); a.href = G.public_url; a.target = '_blank'; a.rel = 'noopener'; a.hidden = false; }
+}
+</script>
+</body>
+</html>

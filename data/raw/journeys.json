@@ -1,0 +1,140 @@
+{
+  "journeys": [
+    {
+      "id": "churning",
+      "title": "The Churning of the Ocean",
+      "subtitle": "Samudra manthana",
+      "source": "Bhāgavata Purāṇa 8.6–9; Viṣṇu Purāṇa 1.9",
+      "steps": [
+        {"figure": "durvasa", "narration": "A garland given by the sage Durvāsā is tossed aside. He curses Indra, and fortune drains out of heaven."},
+        {"figure": "indra", "narration": "Weakened, the devas make a truce with the asuras: together they will churn the Ocean of Milk for amṛta, the nectar of immortality."},
+        {"figure": "vasuki", "narration": "The serpent king Vāsuki becomes the churning rope, wound around Mount Mandara."},
+        {"figure": "kurma", "narration": "The mountain begins to sink. Viṣṇu becomes Kūrma, the tortoise, and carries it on his back."},
+        {"figure": "shiva", "narration": "First to rise is halāhala, a poison that could end the worlds. Śiva drinks it, and his throat turns blue."},
+        {"figure": "lakshmi", "narration": "Then come treasures: the wish-cow, the white horse, the elephant Airāvata, and Lakṣmī, who chooses Viṣṇu."},
+        {"figure": "dhanvantari", "narration": "Last rises Dhanvantari holding the pot of amṛta, and the asuras snatch it away."},
+        {"figure": "mohini", "narration": "Viṣṇu becomes Mohinī, the enchantress, and pours the nectar for the devas alone."},
+        {"figure": "rahu", "narration": "One asura slips into the line. Sun and Moon expose him and the discus takes his head, but the amṛta has already touched his lips."}
+      ],
+      "quiz": [
+        {"q": "Who served as the churning rope?", "options": ["Vāsuki", "Śeṣa", "Takṣaka", "Kāliya"], "answer": 0},
+        {"q": "Which avatāra held up Mount Mandara?", "options": ["Kūrma", "Matsya", "Varāha", "Vāmana"], "answer": 0},
+        {"q": "Why is Śiva called Nīlakaṇṭha, the blue-throated?", "options": ["He drank the halāhala poison", "He wears a blue serpent", "He was born from a blue lotus", "He fought Rāhu"], "answer": 0},
+        {"q": "Who exposed Rāhu in the line of devas?", "options": ["Sūrya and Candra", "Indra and Agni", "Garuḍa", "Nārada"], "answer": 0}
+      ]
+    },
+    {
+      "id": "goddess",
+      "title": "The Goddess and the Three Battles",
+      "subtitle": "Devī Māhātmya",
+      "source": "Devī Māhātmya 1–10",
+      "steps": [
+        {"figure": "markandeya", "narration": "Inside the Mārkaṇḍeya Purāṇa, the sage Medhas tells a king and a merchant, both betrayed by their own families, the glory of the Goddess."},
+        {"figure": "madhu", "narration": "First tale: as Viṣṇu sleeps on the cosmic waters, two asuras born from his ear-wax rush at Brahmā."},
+        {"figure": "vishnu", "narration": "Brahmā praises the Goddess as Yoganidrā. She releases Viṣṇu, who wakes and slays Madhu and Kaiṭabha."},
+        {"figure": "mahishasura", "narration": "Second tale: the buffalo-demon Mahiṣa drives the gods out of heaven."},
+        {"figure": "durga", "narration": "Their anger blazes out as light. It gathers into one Goddess, armed with every god's weapon, and she slays Mahiṣa."},
+        {"figure": "kaushiki", "narration": "Third tale: Śumbha and Niśumbha seize the worlds. Kauśikī steps out of Pārvatī's body to face them."},
+        {"figure": "chamunda", "narration": "Kālī springs from the Goddess's brow, destroys Caṇḍa and Muṇḍa, and is named Cāmuṇḍā."},
+        {"figure": "raktabija", "narration": "Every drop of Raktabīja's blood becomes another demon, until Kālī drinks it before it can fall."},
+        {"figure": "shumbha", "narration": "Niśumbha falls, then Śumbha. The Goddess says she stands alone: all her forms return into her."}
+      ],
+      "quiz": [
+        {"q": "What happened when Raktabīja's blood touched the ground?", "options": ["A new demon rose", "A river formed", "He grew taller", "The earth shook"], "answer": 0},
+        {"q": "What name did Kālī earn by slaying Caṇḍa and Muṇḍa?", "options": ["Cāmuṇḍā", "Kauśikī", "Ambikā", "Annapūrṇā"], "answer": 0},
+        {"q": "Within which sage's Purāṇa is the Devī Māhātmya told?", "options": ["Mārkaṇḍeya", "Vyāsa", "Nārada", "Vālmīki"], "answer": 0},
+        {"q": "Durgā was formed from…", "options": ["The pooled radiance of the gods", "The churned ocean", "A sacrificial fire", "Brahmā's lotus"], "answer": 0}
+      ]
+    },
+    {
+      "id": "curse",
+      "title": "One Curse, Three Lifetimes",
+      "subtitle": "Jaya and Vijaya",
+      "source": "Bhāgavata Purāṇa 3.15–19, 7.1",
+      "steps": [
+        {"figure": "sanatkumaras", "narration": "Four child-sages arrive at Vaikuṇṭha, Viṣṇu's abode. The two gatekeepers bar their way."},
+        {"figure": "jayavijaya", "narration": "Jaya and Vijaya are cursed to be born on earth. They will return after three lives as Viṣṇu's enemies."},
+        {"figure": "hiranyaksha", "narration": "First life: Hiraṇyākṣa drags the Earth into the cosmic ocean…"},
+        {"figure": "varaha", "narration": "…and Varāha the boar lifts her on his tusks and slays him."},
+        {"figure": "hiranyakashipu", "narration": "His brother Hiraṇyakaśipu wins a boon that seems to rule out every kind of death…"},
+        {"figure": "narasimha", "narration": "…and Narasiṃha finds the gap: neither man nor beast, at dusk, on a threshold, with claws."},
+        {"figure": "ravana", "narration": "Second life: the brothers are born as Rāvaṇa and Kumbhakarṇa of Laṅkā."},
+        {"figure": "rama", "narration": "Rāma ends them on the battlefield of Laṅkā."},
+        {"figure": "shishupala", "narration": "Third life: Śiśupāla, who heaps insults on Kṛṣṇa at the Rājasūya…"},
+        {"figure": "krishna", "narration": "…falls to the discus, and the gatekeepers can go home."}
+      ],
+      "quiz": [
+        {"q": "How many earthly lives did Jaya and Vijaya live as Viṣṇu's enemies?", "options": ["Three", "Seven", "One", "Ten"], "answer": 0},
+        {"q": "At what time of day did Narasiṃha strike?", "options": ["Dusk", "Midnight", "Dawn", "Noon"], "answer": 0},
+        {"q": "Who cursed the gatekeepers?", "options": ["The Sanat-kumāras", "Durvāsā", "Bhṛgu", "Nārada"], "answer": 0},
+        {"q": "Who ended their third life?", "options": ["Kṛṣṇa", "Rāma", "Paraśurāma", "Balarāma"], "answer": 0}
+      ]
+    },
+    {
+      "id": "wind",
+      "title": "Sons of the Wind",
+      "subtitle": "Vāyu across the ages",
+      "source": "Rāmāyaṇa; Mahābhārata, Vana Parva; Madhva tradition",
+      "steps": [
+        {"figure": "vayu", "narration": "Vāyu, the wind, is the breath in every living thing."},
+        {"figure": "hanuman", "narration": "In the Tretā age his son Hanumān leaps the ocean to find Sītā."},
+        {"figure": "bhima", "narration": "In the Dvāpara age, Kuntī calls on Vāyu and gives birth to Bhīma, strongest of the Pāṇḍavas."},
+        {"figure": "hanuman", "narration": "In the forest Bhīma finds an old monkey whose tail he cannot lift. It is Hanumān, his elder brother."},
+        {"figure": "arjuna", "narration": "Hanumān promises to ride on Arjuna's banner at Kurukṣetra, so his roar joins the Pāṇḍava war cry."},
+        {"figure": "madhva", "narration": "Madhva's followers hold that Vāyu came a third time, as Madhvācārya himself, the teacher of Dvaita."}
+      ],
+      "quiz": [
+        {"q": "What could Bhīma not lift?", "options": ["Hanumān's tail", "Arjuna's bow", "Indra's spear", "Mount Mandara"], "answer": 0},
+        {"q": "Whose banner did Hanumān ride on at Kurukṣetra?", "options": ["Arjuna's", "Bhīma's", "Kṛṣṇa's", "Yudhiṣṭhira's"], "answer": 0},
+        {"q": "Madhva's tradition holds him to be a descent of…", "options": ["Vāyu", "Śeṣa", "Agni", "Indra"], "answer": 0}
+      ]
+    },
+    {
+      "id": "self",
+      "title": "Teachers of the Self",
+      "subtitle": "From the Upaniṣads to Advaita",
+      "source": "Chāndogya 6; Bṛhadāraṇyaka 2–4; Kaṭha; Mahābhārata, Vana Parva",
+      "steps": [
+        {"figure": "uddalaka", "narration": "Uddālaka dissolves salt in water: unseen, yet present in every sip. \"You are that,\" he tells his son."},
+        {"figure": "shvetaketu", "narration": "Śvetaketu had come home proud of his learning, and had to learn again."},
+        {"figure": "ashtavakra", "narration": "His nephew Aṣṭāvakra, bent in eight places, defeats the court debater while still a boy."},
+        {"figure": "janaka", "narration": "King Janaka of Videha, at whose court the great debates are held."},
+        {"figure": "yajnavalkya", "narration": "Yājñavalkya answers every challenger at Janaka's court…"},
+        {"figure": "gargi", "narration": "…until Gārgī asks what everything is woven upon, and keeps on asking."},
+        {"figure": "maitreyi", "narration": "Leaving home, Yājñavalkya offers Maitreyī wealth. She asks whether it would make her deathless."},
+        {"figure": "nachiketa", "narration": "Naciketā refuses every pleasure Yama offers him and asks only what lies beyond death."},
+        {"figure": "shankara", "narration": "Centuries later, Śaṅkara weaves these voices into Advaita: the Self and Brahman are one."}
+      ],
+      "quiz": [
+        {"q": "What did Uddālaka dissolve in water to teach his son?", "options": ["Salt", "Honey", "Sand", "Ash"], "answer": 0},
+        {"q": "How is Śvetaketu related to Aṣṭāvakra?", "options": ["Uncle", "Father", "Brother", "Teacher"], "answer": 0},
+        {"q": "Whom did Naciketā question about death?", "options": ["Yama", "Śiva", "Agni", "Indra"], "answer": 0},
+        {"q": "Who pressed Yājñavalkya on what all things are woven upon?", "options": ["Gārgī", "Maitreyī", "Sītā", "Anasūyā"], "answer": 0}
+      ]
+    },
+    {
+      "id": "avatars",
+      "title": "The Ten Descents",
+      "subtitle": "Daśāvatāra",
+      "source": "Bhāgavata Purāṇa 1.3; Gīta Govinda 1",
+      "steps": [
+        {"figure": "matsya", "narration": "Matsya, the fish, tows Manu's boat through the great flood."},
+        {"figure": "kurma", "narration": "Kūrma, the tortoise, holds the churning mountain on his back."},
+        {"figure": "varaha", "narration": "Varāha, the boar, raises the Earth from the cosmic waters."},
+        {"figure": "narasimha", "narration": "Narasiṃha, the man-lion, protects the child Prahlāda."},
+        {"figure": "vamana", "narration": "Vāmana, the dwarf, asks for three steps and spans the worlds."},
+        {"figure": "parashurama", "narration": "Paraśurāma, Rāma with the axe, the warrior-sage."},
+        {"figure": "rama", "narration": "Rāma of Ayodhyā, dharma in human form."},
+        {"figure": "krishna", "narration": "Kṛṣṇa, the cowherd who becomes the teacher of the Gītā."},
+        {"figure": "balarama", "narration": "Balarāma, the plough-bearer, in many lists. Others count the Buddha here."},
+        {"figure": "kalki", "narration": "Kalki, still to come, who will ride out at the close of the Kali age."}
+      ],
+      "quiz": [
+        {"q": "Which avatāra saved Manu from the flood?", "options": ["Matsya", "Kūrma", "Varāha", "Vāmana"], "answer": 0},
+        {"q": "Which avatāra asked for three steps of land?", "options": ["Vāmana", "Paraśurāma", "Narasiṃha", "Kalki"], "answer": 0},
+        {"q": "Which avatāra is still to come?", "options": ["Kalki", "Balarāma", "Kṛṣṇa", "Matsya"], "answer": 0},
+        {"q": "Paraśurāma's father was…", "options": ["Jamadagni", "Vasiṣṭha", "Atri", "Bhṛgu"], "answer": 0}
+      ]
+    }
+  ]
+}
