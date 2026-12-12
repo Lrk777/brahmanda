@@ -202,7 +202,7 @@ def test_deity_art_is_credited_and_present():
     import json
     from pathlib import Path
     m = json.loads(Path("data/raw/deities.json").read_text())
-    used = set(m["figures"].values()) | set(m["saga"].values())
+    used = set(m["figures"].values()) | {x for v in m["saga"].values() for x in (v if isinstance(v, list) else [v])}
     for name in used:
         im = m["images"][name]
         assert Path(f"assets/deities/{name}.webp").exists(), name
@@ -239,3 +239,17 @@ def test_name_tagger_finds_people_and_skips_epithets():
     assert tag("Then Hanuman leapt, and Arjuna's banner shook.") == ["arjuna", "hanuman"]
     assert "maya" not in tag("The world is maya.")
     assert "bharata" in library.EPITHET   # "O Bhārata" in the Mahābhārata is an address, not the prince
+
+
+def test_where_index_lets_connect_find_verses_naming_both(tmp_path, monkeypatch):
+    nodes = [{"id": "hanuman", "n": "Hanumān", "c": "deva"}, {"id": "arjuna", "n": "Arjuna", "c": "raja"}]
+    canon = tmp_path / "canon"; canon.mkdir()
+    verses = [["1", "", "", "Hanuman met Arjuna by the lake.", ""], ["2", "", "", "Arjuna rode on alone.", ""]]
+    pack = {"id": "ys", "title": "Test", "source": "test", "translators": [], "books": [{"book": "B", "chapters": [{"path": "1", "name": "C", "verses": verses}]}]}
+    (canon / "ys.json").write_text(_json.dumps(pack), encoding="utf-8")
+    monkeypatch.setattr(library, "CANON", canon)
+    monkeypatch.setattr(library, "META", {"ys": library.META["ys"]})
+    _, named = library.build(nodes, tmp_path / "out")
+    who = lambda i: _json.loads((tmp_path / "out" / "who" / f"{i}.json").read_text())
+    assert who("arjuna") == {"ys": [[0, 0, 0], [0, 0, 1]]} and named["arjuna"]["ys"] == 2
+    assert who("hanuman") == {"ys": [[0, 0, 0]]}   # the one verse naming both is book 0, chapter 0, verse 0

@@ -48,7 +48,7 @@ function setView(v){ if (v === view) return; view = v; try { localStorage.setIte
 let stars = [];
 function makeStars(){ stars = Array.from({length: 1100}, () => { const u = rand(-1,1), a = rand(0,6.283), r = Math.sqrt(1-u*u); return {x:Math.cos(a)*r*14000, y:u*14000, z:Math.sin(a)*r*14000, r:Math.random()*1.4+.3, a:Math.random()*.7+.2, f:rand(.5,2), ph:rand(0,6.3)}; }); }
 function resize(){
-  DPR = Math.min(1.5, devicePixelRatio||1); W = innerWidth; H = innerHeight; F = Math.min(W, H)*1.15;
+  DPR = Math.min(2, devicePixelRatio||1); /* full sharpness for names on high-density screens */ W = innerWidth; H = innerHeight; F = Math.min(W, H)*1.15;
   for (const c of [sky, fx]) { c.width = W*DPR; c.height = H*DPR; c.style.width = W+'px'; c.style.height = H+'px'; }
   if (!tween) Object.assign(cam, pose(view), st.sel ? {} : {});
   placeHouseLabels();
@@ -72,9 +72,7 @@ function drawBackdrop(t){
   ctx.save(); ctx.globalCompositeOperation = 'screen';
   const par = Math.sin(cam.yaw)*W*.03, breathe = RM ? 1 : 1 + .012*Math.sin(t/2600);
   const v = ART['viśvarūpa']; if (v) { const h = H*1.1*breathe, w = h*v.width/v.height, x = W/2 + cam.ox*.4 + par, y = H*.47 + cam.oy*.3;
-    // the cosmic form: the figure repeated in a slow fan, many faces and arms
-    for (let k = -4; k <= 4; k++) { if (!k) continue; ctx.save(); ctx.translate(x, y + h*.42); ctx.rotate(k*.2 + (RM ? 0 : Math.sin(t/7000)*.03*k)); ctx.globalAlpha = .06*a; ctx.drawImage(v, -w/2, -h*.92, w, h); ctx.restore(); }
-    ctx.globalAlpha = .34*a; ctx.drawImage(v, x - w/2, y - h/2, w, h); }
+    ctx.globalAlpha = .3*a; ctx.drawImage(v, x - w/2, y - h/2, w, h); }
   if (W > 1100) for (const [k, side] of [['brahmā', -1], ['śiva', 1]]) { const im = ART[k]; if (!im) continue; const h = H*.5, w = h*im.width/im.height; ctx.globalAlpha = .2*a; ctx.drawImage(im, W/2 + side*W*.36 - w/2 + par*1.6 + cam.ox*.2, H*.42 - h/2, w, h); }
   ctx.restore();
   // keep the middle dark enough for the stars to read
@@ -216,6 +214,7 @@ function frame(t){
   chartT = clamp(chartT + (view === 'chart' ? dt : -dt)*1.6, 0, 1);
   if (!RM && view === 'cosmos' && !tween && st.intro === 'done' && !st.sel && !st.journey && t - lastInput > 5000 && !drag) cam.yaw += dt*.035;
   updateIntro(t);
+  if (sg.live && !sg.warp) { drawIntro(t); return; }   // the story covers the sky: don't paint what can't be seen
   if (momentOpen()) return;
   basis();
   ctx.setTransform(DPR,0,0,DPR,0,0);

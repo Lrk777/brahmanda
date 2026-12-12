@@ -73,21 +73,21 @@ canvas{display:block}
 .cfig .glint{background:linear-gradient(115deg,transparent 40%,rgba(255,240,200,.55) 50%,transparent 60%) 0 0/250% 100%;mix-blend-mode:overlay;animation:glint 7s ease-in-out infinite}
 @keyframes glint{0%,60%{background-position:120% 0}100%{background-position:-120% 0}}
 .cap h1 .w,.cap h2 .w{display:inline-block;white-space:nowrap}
-.cap h1 .l,.cap h2 .l{display:inline-block;opacity:0;transform:translateY(.45em) rotate(6deg);filter:blur(6px)}
+.cap h1 .l,.cap h2 .l{display:inline-block;opacity:0;transform:translateY(.45em) rotate(6deg)}
 .sc.on .cap h1 .l,.sc.on .cap h2 .l{animation:rise .9s cubic-bezier(.2,.8,.2,1) calc(var(--i)*28ms + .15s) both}
-@keyframes rise{to{opacity:1;transform:none;filter:none}}
+@keyframes rise{to{opacity:1;transform:none}}
 .btn{transition:transform .25s cubic-bezier(.2,.8,.2,1),background .2s,box-shadow .2s}
 .btn:hover{box-shadow:0 0 0 1px var(--gold2),0 0 28px rgba(246,213,138,.45)}
 .art.cosmic .cfig{width:100%;height:100%;animation:materialize 1.1s cubic-bezier(.2,.8,.2,1) both}
 .art.cosmic .cfig .main,.art.cosmic .cfig .aura{width:100%;height:100%;object-fit:contain}
-@keyframes materialize{from{opacity:0;filter:blur(16px) brightness(2.4);transform:scale(.9)}}
+@keyframes materialize{from{opacity:0;filter:brightness(2.4);transform:scale(.9)}}
 @media (prefers-reduced-motion:reduce){.cfig .aura,.cfig .neb::before,.cfig .neb::after,.cfig .glint{animation:none}.cap .l{opacity:1!important;transform:none!important;filter:none!important;animation:none!important}.art.cosmic .cfig{animation:none}}
-.saga{position:fixed;inset:0;z-index:30;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;transition:opacity .9s}
+.saga{position:fixed;inset:0;z-index:30;background:#05041a;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;transition:opacity .9s}
 .saga::-webkit-scrollbar{display:none}
 .saga.gone{opacity:0;pointer-events:none}
 body.saga-on #fx{z-index:32;pointer-events:none}
-.stage{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden}
-.track{height:300vh}
+.stage{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden;overflow:clip}
+.track{height:840vh}
 #nebB,#nebF{position:absolute;inset:0;pointer-events:none}
 #nebB{z-index:0}#nebF{z-index:2}
 .sc{position:absolute;inset:0;z-index:1;visibility:hidden}
@@ -101,8 +101,7 @@ body.saga-on #fx{z-index:32;pointer-events:none}
 @media (prefers-reduced-motion:reduce){.sada img{animation:none}}
 .fan img{position:absolute;inset:0;height:100%;width:100%;max-width:none;opacity:.17;mix-blend-mode:screen;transform-origin:50% 90%;transform:rotate(calc(var(--k)*12deg)) scale(.97);animation:fan 10s ease-in-out infinite alternate}
 @keyframes fan{to{transform:rotate(calc(var(--k)*15deg)) scale(1)}}
-.arjuna{position:absolute;left:50%;bottom:-1vh;height:24vh;transform:translateX(-50%);z-index:2;fill:#03050f;stroke:rgba(150,170,255,.6);stroke-width:1.2;filter:drop-shadow(0 0 14px rgba(120,140,255,.55))}
-.cap{position:absolute;left:clamp(20px,6vw,90px);bottom:clamp(28px,9vh,110px);max-width:min(440px,86vw);z-index:3;text-shadow:0 2px 18px #000,0 0 2px #000;opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.cap{position:absolute;left:clamp(20px,6vw,90px);bottom:clamp(28px,9vh,110px);max-width:min(440px,86vw);z-index:3;text-shadow:0 2px 18px #000,0 0 2px #000;opacity:0;transform:translateY(16px);transition:opacity 1.1s cubic-bezier(.2,.8,.2,1),transform 1.1s cubic-bezier(.2,.8,.2,1)}
 .sc.on .cap{opacity:1;transform:none}
 .cap .k{font:400 clamp(20px,2.2vw,28px)/1.2 var(--serif);color:var(--gold)}
 .cap h2{font:400 clamp(34px,4.6vw,64px)/1.02 var(--serif);margin:.15em 0 .3em}
@@ -124,8 +123,41 @@ body.saga-on #fx{z-index:32;pointer-events:none}
 .skip{position:absolute;top:18px;right:20px;z-index:4;background:rgba(5,6,26,.5);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px;backdrop-filter:blur(6px)}
 .cue{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:4;font:600 11px var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--mute);animation:cue 2.4s ease-in-out infinite}
 @keyframes cue{50%{transform:translate(-50%,6px);opacity:.45}}
-@media (max-width:640px){.deity{top:38%}.deity .cfig .main{height:62vh}.rail button{font-size:0;gap:0}.cap{bottom:22px}.cap h2{font-size:32px}.arjuna{height:16vh}}
+@media (max-width:640px){.deity{top:38%}.deity .cfig .main{height:62vh}.rail button{font-size:0;gap:0}.cap{bottom:22px}.cap h2{font-size:32px}}
 @media (prefers-reduced-motion:reduce){.fan img{animation:none}.cue{animation:none}}
+/* story extras: the sūtra ring, the Veda ring, the wheel of ages, the three, the play button */
+.ring{position:absolute;left:50%;top:44%;width:min(78vh,88vw);aspect-ratio:1;transform:translate(-50%,-50%);z-index:2;pointer-events:none}
+.ring span{position:absolute;left:50%;top:50%;font:400 clamp(16px,2.2vh,24px)/1 var(--serif);color:#ffe2a6;text-shadow:0 0 14px rgba(255,170,60,.9),0 0 2px #000;white-space:nowrap;
+  transform:translate(-50%,-50%) rotate(var(--a)) translateY(calc(min(78vh,88vw)/-2)) rotate(calc(-1*var(--a)));opacity:0;transition:opacity .5s}
+.sc.on .ring span{opacity:1;transition:opacity .7s calc(var(--i)*170ms + .3s)}
+.ring.veda{width:min(70vh,80vw)}
+.ring.veda span{font-size:clamp(20px,3vh,32px);color:#fff1c8;transform:translate(-50%,-50%) rotate(var(--a)) translateY(calc(min(70vh,80vw)/-2)) rotate(calc(-1*var(--a)))}
+.kalpa{position:absolute;left:50%;top:46%;width:min(80vh,92vw);aspect-ratio:1;transform:translate(-50%,-50%);z-index:1}
+.kalpa svg{width:100%;height:100%;overflow:visible}
+.kalpa .spin{transform-origin:50% 50%;animation:kspin 120s linear infinite}
+.kalpa .spin.r{animation-duration:200s;animation-direction:reverse}
+@keyframes kspin{to{transform:rotate(360deg)}}
+.kalpa text{font-family:var(--sans);fill:#f4e9cf}
+.kalpa .kd{font-family:var(--serif);fill:#ffe2a6}
+.tri{position:absolute;left:50%;top:6vh;transform:translateX(-50%);display:flex;gap:clamp(10px,3vw,48px);z-index:1;opacity:.95}
+.tri figure{margin:0;width:clamp(90px,15vh,170px);aspect-ratio:3/4;border-radius:999px 999px 18px 18px;overflow:hidden;border:1px solid rgba(231,181,74,.45);box-shadow:0 0 40px -6px var(--g,#e7b54a);background:#07061c}
+.tri img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.tri figcaption{display:none}
+.sc.fin .cap.mid{bottom:auto;top:56%}
+.sc.fin.on .cap.mid{transform:translate(-50%,-50%)}
+.cap .trl{font-size:15px;color:#e9dfc4;max-width:560px;margin:0 auto 10px}
+.cap .trl .src{display:block;margin:4px 0 0}
+.play{position:absolute;left:clamp(16px,2.5vw,32px);top:18px;z-index:4;display:flex;align-items:center;gap:8px;background:rgba(5,6,26,.55);border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 12px;font-weight:600;font-size:14px;color:var(--ink)}
+.play svg{width:16px;height:16px;fill:var(--gold2)}
+.play[aria-pressed=true] svg path{d:path("M7 5h4v14H7zM13 5h4v14h-4z")}
+.saga.again .skip{display:none}
+.saga.again{z-index:18}
+.saga.again .play{top:84px}.saga.again .rail{top:54%}
+@media (max-width:640px){.ring{top:36%;width:84vw}.ring span{transform:translate(-50%,-50%) rotate(var(--a)) translateY(-42vw) rotate(calc(-1*var(--a)))}.ring.veda span{transform:translate(-50%,-50%) rotate(var(--a)) translateY(-38vw) rotate(calc(-1*var(--a)))}.kalpa{top:24%;width:76vw}.rail{top:auto;bottom:14px;right:50%;transform:translateX(50%);grid-auto-flow:column;gap:6px}.saga.again .rail{top:auto}.cue{display:none}.tri{top:9vh}.tri figure{width:22vw}.sc.fin .cap.mid{top:60%}.play span{display:none}}
+@media (prefers-reduced-motion:reduce){.kalpa .spin{animation:none}}
+/* wide screens: the figure stands right of centre so the story text has its own space */
+@media (min-width:900px){.sc:not(.fin) .deity,.ring,.kalpa,.sada{left:60%}.kalpa{width:min(74vh,52vw)}.ring{width:min(64vh,50vw)}.ring.veda{width:min(66vh,52vw)}.ring span{transform:translate(-50%,-50%) rotate(var(--a)) translateY(calc(min(64vh,50vw)/-2)) rotate(calc(-1*var(--a)))}.ring.veda span{transform:translate(-50%,-50%) rotate(var(--a)) translateY(calc(min(66vh,52vw)/-2)) rotate(calc(-1*var(--a)))}}
+
 .intro{position:fixed;inset:0;z-index:30;display:grid;grid-template-rows:auto 1fr auto;justify-items:center;text-align:center;padding:clamp(28px,7vh,80px) 20px clamp(26px,6vh,64px);transition:opacity .9s}
 .intro .dev{font-size:clamp(22px,3vw,34px);color:var(--gold)}
 .intro h1{font:400 clamp(56px,10.5vw,148px)/.95 var(--serif);margin:.08em 0 0;letter-spacing:-.01em}
@@ -138,6 +170,28 @@ body.saga-on #fx{z-index:32;pointer-events:none}
 .btn.sm{min-height:40px;padding:0 16px;font-size:15px}
 .gone,.touring .alm,.touring .hint{opacity:0;pointer-events:none}
 
+
+/* connect: who's who + where their stories meet */
+.whox:empty{display:none}
+.whox{margin:-4px 0 16px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03)}
+.whoc{display:flex;gap:12px;align-items:center}
+.whoc img,.whoc .wd{flex:none;width:58px;height:72px;border-radius:999px 999px 10px 10px;object-fit:cover;object-position:50% 18%;border:1px solid var(--c);box-shadow:0 0 18px -4px var(--c);background:#07061c}
+.whoc .wd{display:grid;place-items:center;font:400 24px var(--serif);color:var(--c)}
+.whoc b{font-size:17px}.whoc .dev{color:var(--gold)}
+.whoc small{display:block;color:var(--mute);font-size:12px;letter-spacing:.04em;margin:2px 0}
+.whoc em{display:block;font-style:normal;color:#e9dfc4;font-size:14px}
+.whot{font-size:14px;line-height:1.55;margin:10px 0 6px;color:#e9dfc4}
+.whol{margin:0 0 6px;padding-left:18px;font-size:13px;color:var(--mute)}
+.whol li{margin:3px 0}
+.whom{font-size:13px}
+.mk{margin:16px 0 6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.meet{list-style:none;margin:0;padding:0}
+.meet li{padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.5}
+.meet li > span[data-hi]{display:block;margin-top:4px}
+.meet .who{font-family:var(--serif);font-size:18px}
+.mv li{padding:10px 0}
+.mv .loc{font-size:12px;color:var(--mute);letter-spacing:.03em}
+.mv p{margin:4px 0 6px;font-size:14px;line-height:1.55}
 /* side leaf (card, connect, journeys, ask) */
 .leaf{position:fixed;z-index:25;top:76px;right:clamp(10px,1.6vw,22px);bottom:18px;width:min(420px,calc(100vw - 20px));background:linear-gradient(#17143d,#0f0d2b);border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 60px rgba(0,0,0,.55);display:flex;flex-direction:column;transform:translateX(calc(100% + 40px));transition:transform .55s cubic-bezier(.2,.9,.2,1)}
 .leaf.open{transform:none}
@@ -391,7 +445,7 @@ body.lib-on .alm,body.lib-on .hint{opacity:0;pointer-events:none}
     <ul class="list" id="qlist" role="listbox" hidden></ul>
   </div>
   <nav class="doors" aria-label="Modes">
-    <a href="#explore" data-t="explore">Explore</a><a href="#connect" data-t="connect">Connect</a><a href="#journeys" data-t="journeys">Journeys</a><a href="#library" data-t="library">Library</a><a href="#ask" data-t="ask">Ask</a>
+    <a href="#cosmos" data-t="story">Cosmos</a><a href="#explore" data-t="explore">Explore</a><a href="#connect" data-t="connect">Connect</a><a href="#journeys" data-t="journeys">Journeys</a><a href="#library" data-t="library">Library</a><a href="#ask" data-t="ask">Ask</a>
   </nav>
   <div class="tools"><div class="seg" id="viewT" role="group" aria-label="View"><button data-v="cosmos" aria-pressed="true" data-t="cosmos">Cosmos</button><button data-v="chart" aria-pressed="false" data-t="chart">Chart</button></div><button class="ib lang" id="lang" aria-label="हिन्दी में देखें">हिं</button><button class="ib" id="snd" aria-pressed="true" aria-label="Mute sound"></button></div>
 </header>
@@ -401,14 +455,21 @@ body.lib-on .alm,body.lib-on .hint{opacity:0;pointer-events:none}
   <canvas id="nebB" aria-hidden="true"></canvas>
   <div class="sc" data-i="0"><div class="sada" aria-hidden="true"></div><figure class="deity"><div class="turn"><i class="ph" data-alt="Śiva dancing the tāṇḍava among galaxies and fire"></i></div></figure>
    <div class="cap"><div class="k">सदाशिव · Sadāśiva</div><h2>The dance that makes and unmakes</h2><p>Behind the dancer stands Sadāśiva, the ever-auspicious, whose five acts are creation, keeping, dissolving, veiling and grace. At the end of his dance Śiva struck the ḍamaru fourteen times, and from its sound came the fourteen Māheśvara Sūtras, the sounds of Sanskrit.</p><div class="src">Śaiva Āgamas · Nandikeśvara's Kāśikā (tradition)</div><div class="acts"><button class="btn" id="enter" data-t="enter">Sound the ḍamaru</button></div></div></div>
-  <div class="sc" data-i="1"><figure class="deity"><div class="turn"><i class="ph" data-alt="Brahmā, four-faced, seated on a lotus"></i></div></figure>
-   <div class="cap"><div class="k">ब्रह्मा · Brahmā</div><h2>The creator on the lotus</h2><p>From Viṣṇu's navel a lotus rose, and on it appeared Brahmā, the self-born. He looked to the four quarters, and so he has four faces.</p><div class="src">Bhāgavata Purāṇa 3.8</div></div></div>
-  <div class="sc" data-i="2"><figure class="deity vis"><div class="turn"><div class="fan" aria-hidden="true"></div><i class="ph" data-alt="Viṣṇu among clouds and lotuses, his form repeated across the sky"></i></div></figure><svg class="arjuna" viewBox="0 0 100 220" aria-hidden="true"><path d="M18 18Q0 90 18 162" fill="none" stroke-width="3"/><path d="M18 18V162" fill="none" stroke-width=".8"/><circle cx="50" cy="10" r="5"/><ellipse cx="50" cy="24" rx="10" ry="12"/><path d="M45 34h10v6H45z"/><path d="M34 40Q50 34 66 40L70 62Q68 92 61 101H39Q32 92 30 62Z"/><path d="M35 44Q24 62 20 88l5 2Q30 66 40 50Z"/><path d="M65 44Q76 64 74 90l-5 1Q68 68 60 50Z"/><path d="M38 99H62L72 160H57L50 124 43 160H28Z"/><path d="M36 158l-2 54h9l4-52zM64 158l2 54h-9l-4-52z"/></svg>
+  <div class="sc" data-i="1"><figure class="deity"><div class="turn"><i class="ph" data-alt="Śiva dancing inside a ring of fire and stars"></i></div></figure><div class="ring sut" aria-hidden="true"></div>
+   <div class="cap"><div class="k">माहेश्वर सूत्र · Māheśvara Sūtras</div><h2>Fourteen beats of the drum</h2><p>Each beat of the ḍamaru became a short formula of sounds: अइउण्, ऋऌक्, एओङ्… Pāṇini built the whole grammar of Sanskrit on these fourteen, so every word of the scriptures is said to begin in Śiva's drum.</p><div class="src">Nandikeśvara's Kāśikā · Pāṇini's Aṣṭādhyāyī (tradition)</div></div></div>
+  <div class="sc" data-i="2"><figure class="deity"><div class="turn"><i class="ph" data-alt="Brahmā with four faces, seated on a lotus"></i></div></figure><div class="ring veda" aria-hidden="true"><span>ऋग्वेद</span><span>यजुर्वेद</span><span>सामवेद</span><span>अथर्ववेद</span></div>
+   <div class="cap"><div class="k">ब्रह्मा · Brahmā</div><h2>The creator on the lotus</h2><p>A lotus rose from Viṣṇu's navel, and on it appeared Brahmā, the self-born. He looked to the four quarters, so he has four faces, and from his four mouths came the four Vedas.</p><div class="src">Bhāgavata Purāṇa 3.8 · 3.12.37</div></div></div>
+  <div class="sc" data-i="3"><div class="kalpa" id="kalpa" aria-hidden="true"></div>
+   <div class="cap"><div class="k">कल्प · A day of Brahmā</div><h2>A thousand ages in a day</h2><blockquote><div class="dev">सहस्रयुगपर्यन्तमहर्यद्ब्रह्मणो विदुः । रात्रिं युगसहस्रान्तां तेऽहोरात्रविदो जनाः ॥</div><p>They who know (the true measure of) day and night, know the day of Brahmā, which ends in a thousand Yugas, and the night which (also) ends in a thousand Yugas.</p><cite>Bhagavad Gītā 8.17 · tr. Swami Swarupananda</cite></blockquote><p>Four ages, Kṛta, Tretā, Dvāpara and Kali, each shorter than the last, make one great age of 4,320,000 years. A thousand great ages are one day of Brahmā: at its dawn the worlds appear, at its night they dissolve.</p><div class="src">Bhagavad Gītā 8.17–18 · Viṣṇu Purāṇa 1.3</div></div></div>
+  <div class="sc" data-i="4"><figure class="deity"><div class="turn"><i class="ph" data-alt="Viṣṇu resting among clouds and lotuses"></i></div></figure>
+   <div class="cap"><div class="k">विष्णु · Viṣṇu</div><h2>The keeper of the worlds</h2><blockquote><div class="dev">यदा यदा हि धर्मस्य ग्लानिर्भवति भारत । अभ्युत्थानमधर्मस्य तदाऽऽत्मानं सृजाम्यहम् ॥</div><p>Whenever, O descendant of Bharata, there is decline of Dharma, and rise of Adharma, then I body Myself forth.</p><cite>Bhagavad Gītā 4.7 · tr. Swami Swarupananda</cite></blockquote><p>Between the days of Brahmā, Viṣṇu rests on the serpent Śeṣa in the cosmic ocean. While the worlds last he keeps them, and when dharma fails he comes down as an avatāra.</p><div class="src">Bhāgavata Purāṇa 3.8 · Bhagavad Gītā 4.7–8</div></div></div>
+  <div class="sc" data-i="5"><figure class="deity vis"><div class="turn"><div class="fan" aria-hidden="true"></div><i class="ph" data-alt="Kṛṣṇa's cosmic form, his face repeated across the sky"></i></div></figure>
    <div class="cap"><div class="k">विश्वरूप · Viśvarūpa</div><h2>A thousand suns at once</h2><blockquote><div class="dev" id="vDev"></div><p id="vEn"></p><cite id="vSrc"></cite></blockquote><p>On the field of Kurukṣetra, Kṛṣṇa shows Arjuna his cosmic form: every world and every being within one body.</p></div></div>
-  <div class="sc fin" data-i="3"><div class="cap mid"><div class="k">ब्रह्माण्ड</div><h1>Brahmāṇḍa</h1><p id="sagaLine"></p><div class="acts"><button class="btn" id="enterC">Enter the cosmos</button><button class="btn ghost" id="enterJ" data-t="enterJ">Begin a journey</button></div></div></div>
+  <div class="sc fin" data-i="6"><div class="tri" id="tri" aria-hidden="true"></div><div class="cap mid"><div class="k">त्रिमूर्ति · Brahmā · Viṣṇu · Śiva</div><h1>Brahmāṇḍa</h1><p class="trl">The Maitrī Upaniṣad calls them parts of the One: Brahmā of rajas, Viṣṇu of sattva, Rudra of tamas. In the Purāṇas they create, keep and dissolve the worlds. <span class="src">Maitrī Upaniṣad 5.2</span></p><p id="sagaLine"></p><div class="acts"><button class="btn" id="enterC">Enter the cosmos</button><button class="btn ghost" id="enterJ" data-t="enterJ">Begin a journey</button></div></div></div>
   <canvas id="nebF" aria-hidden="true"></canvas>
-  <nav class="rail" id="rail" aria-label="Story"><button>Śiva</button><button>Brahmā</button><button>Viṣṇu</button><button>Cosmos</button></nav>
-  <button class="skip" id="skip">Skip to the cosmos →</button>
+  <nav class="rail" id="rail" aria-label="Story"><button>Śiva</button><button>Sūtras</button><button>Brahmā</button><button>Kalpa</button><button>Viṣṇu</button><button>Viśvarūpa</button><button>Trimūrti</button></nav>
+  <button class="play" id="play" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Play the story</span></button>
+  <button class="skip" id="skip">Skip to the stars →</button>
   <div class="cue" aria-hidden="true">Scroll</div>
  </div>
  <div class="track"></div>
@@ -591,19 +652,34 @@ function findThread(a, b, figuresOnly){
   return {main, ghosts};
 }
 let cA = null, cB = null;
+const shortText = (x, L) => { if (!x || x.length <= L) return x || ''; const cut = x.slice(0, L), dot = cut.lastIndexOf('. '); return (dot > L*.5 ? cut.slice(0, dot + 1) : cut.replace(/\s+\S*$/, '') + '…'); };
+/* who's who: a small card for a chosen figure (portrait, names, kind, what they are known for, their strongest links) */
+function whoHTML(n){
+  const da = n.da && G.deities.images[n.da], img = da ? `deities/${n.da}.webp` : n.art ? `art/${n.art}.jpg` : '';
+  const realm = G.realms.find(r => r.id === n.r), top = [...n.adj].sort((a, b) => other(b, n).k - other(a, n).k).slice(0, 3);
+  return `<div class="whoc" style="--c:${n.col}">${img ? `<img src="${img}" alt="">` : `<span class="wd">${esc([...n.d].slice(0, 2).join(''))}</span>`}
+    <div><b>${esc(n.n)}</b> <span class="dev">${esc(n.d)}</span><small>${esc(CAT[n.c][1])}${realm ? ' · ' + esc(realm.n) : ''}</small><em data-hi="r">${esc(n.e)}</em></div></div>
+    <p class="whot" data-hi="r">${esc(shortText(n.t, 280))}</p>
+    ${top.length ? `<ul class="whol">${top.map(e => `<li data-hi="a" data-src="${esc(plain(e))}">${sentence(e, n)}</li>`).join('')}</ul>` : ''}
+    <button class="lk whom" data-go="${esc(n.id)}">Open ${esc(n.n)}'s full card →</button>`;
+}
+function showWho(el, n){ el.innerHTML = n ? whoHTML(n) : ''; if (n) hiPass(el); }
 function connectUI(pre){
   if (pre) cA = pre;
   st.sel = null; setFocus(null);
   openLeaf(`<h2 style="margin-top:56px">Connect two figures</h2><p class="empty">Pick any two. The red cord follows the shortest chain of cited links between them.</p>
   <div class="field"><label for="ca">From</label><input id="ca" placeholder="e.g. Hanumān" autocomplete="off" value="${cA ? esc(cA.n) : ''}"><ul class="list" id="cal" hidden></ul></div>
+  <div class="whox" id="wa"></div>
   <div class="field"><label for="cb">To</label><input id="cb" placeholder="e.g. Bhīma" autocomplete="off" value="${cB ? esc(cB.n) : ''}"><ul class="list" id="cbl" hidden></ul></div>
+  <div class="whox" id="wb"></div>
   <label class="check"><input type="checkbox" id="fo" checked> Through figures only (skip scriptures as stepping stones)</label>
   <div class="row"><button class="btn" id="go">Find the thread</button><button class="btn ghost" id="sur">Surprise me</button></div>
   <div id="cres"></div>`);
-  picker($('#ca'), $('#cal'), n => { cA = n; $('#ca').value = n.n; });
-  picker($('#cb'), $('#cbl'), n => { cB = n; $('#cb').value = n.n; });
+  picker($('#ca'), $('#cal'), n => { cA = n; $('#ca').value = n.n; showWho($('#wa'), n); });
+  picker($('#cb'), $('#cbl'), n => { cB = n; $('#cb').value = n.n; showWho($('#wb'), n); });
+  showWho($('#wa'), cA); showWho($('#wb'), cB);
   $('#go').onclick = () => { if (!cA || !cB) { $('#cres').innerHTML = '<p class="empty" style="margin-top:14px">Choose both figures from the lists first.</p>'; return; } runConnect(cA, cB); };
-  $('#sur').onclick = () => { const pool = N.filter(n => n.c !== 'grantha' && n.c !== 'brahman'); let a, b, r, tries = 0; do { a = pool[Math.random()*pool.length|0]; b = pool[Math.random()*pool.length|0]; r = a !== b && findThread(a, b, true); tries++; } while ((!r || r.main.edges.length < 3) && tries < 60); cA = a; cB = b; $('#ca').value = a.n; $('#cb').value = b.n; runConnect(a, b); };
+  $('#sur').onclick = () => { const pool = N.filter(n => n.c !== 'grantha' && n.c !== 'brahman'); let a, b, r, tries = 0; do { a = pool[Math.random()*pool.length|0]; b = pool[Math.random()*pool.length|0]; r = a !== b && findThread(a, b, true); tries++; } while ((!r || r.main.edges.length < 3) && tries < 60); cA = a; cB = b; $('#ca').value = a.n; $('#cb').value = b.n; showWho($('#wa'), a); showWho($('#wb'), b); runConnect(a, b); };
 }
 function runConnect(a, b){
   const fo = $('#fo') ? $('#fo').checked : true;
@@ -616,9 +692,51 @@ function runConnect(a, b){
     const txt = r.main.edges.filter(e => e.text).length;
     $('#cres').innerHTML = `<h3>${r.main.edges.length} link${r.main.edges.length>1?'s':''} apart · ${txt} from scripture</h3>
     <ol class="steps">${r.main.edges.map((e,i) => `<li><div class="who">${nlink(r.main.nodes[i])}</div>${sentence(e)}${basisTag(e)}<span class="cite">${esc(e.cite)}</span></li>`).join('')}<li><div class="who">${nlink(b)}</div></li></ol>
-    ${r.ghosts.length ? `<p class="empty">${r.ghosts.length} other route${r.ghosts.length>1?'s':''} of the same length show as dashed red lines.</p>` : ''}`;
+    ${r.ghosts.length ? `<p class="empty">${r.ghosts.length} other route${r.ghosts.length>1?'s':''} of the same length show as dashed red lines.</p>` : ''}
+    <div id="meet">${meetHTML(a, b)}</div>`;
+    hiPass($('#cres'));
+    meetVerses(a, b);
   });
 }
+/* where their stories meet: figures and scriptures linked to both, texts that name both, and verses that name both at once */
+function meetHTML(a, b){
+  const na = new Map(a.adj.map(e => [other(e, a), e])), both = b.adj.map(e => [other(e, b), e]).filter(([m]) => m !== a && na.has(m));
+  const figs = both.filter(([m]) => m.c !== 'grantha' && m.c !== 'brahman').sort((x, y) => y[0].k - x[0].k).slice(0, 6);
+  const books = both.filter(([m]) => m.c === 'grantha');
+  const texts = Object.keys(a.nv || {}).filter(k => b.nv && b.nv[k] && TX[k]).sort((x, y) => Math.min(b.nv[y], a.nv[y]) - Math.min(b.nv[x], a.nv[x]));
+  let h = `<h3>Where their stories meet</h3>`;
+  if (!figs.length && !books.length && !texts.length) return h + `<p class="empty">They share no figure, scripture or text directly; the cord above is the closest thread.</p>`;
+  if (figs.length) h += `<p class="mk">Both are linked to</p><ul class="meet">${figs.map(([m, eb]) => `<li><div class="who">${nlink(m)}</div><span data-hi="a" data-src="${esc(plain(na.get(m)))}">${sentence(na.get(m))}</span>${basisTag(na.get(m))}<span class="cite">${esc(na.get(m).cite)}</span><span data-hi="a" data-src="${esc(plain(eb))}">${sentence(eb)}</span>${basisTag(eb)}<span class="cite">${esc(eb.cite)}</span></li>`).join('')}</ul>`;
+  if (books.length) h += `<p class="mk">Both appear in</p><div class="nv">${books.map(([m]) => `<button data-go="${esc(m.id)}"><b>${esc(m.n)}</b><span>${esc(m.d)}</span></button>`).join('')}</div>`;
+  if (texts.length) h += `<p class="mk">Named together in the library</p><div class="nv">${texts.map(k => `<button data-both="${k}"><b>${esc(lang === 'hi' ? TX[k].hi : TX[k].t)}</b><span>${esc(a.n)} ${a.nv[k].toLocaleString()} · ${esc(b.n)} ${b.nv[k].toLocaleString()} ${t('vv')}</span></button>`).join('')}</div>`;
+  return h + `<div id="mverse"></div>`;
+}
+const whoCache = new Map();
+const whoOf = id => { if (!whoCache.has(id)) whoCache.set(id, fetch(`lib/who/${id}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({}))); return whoCache.get(id); };
+async function meetVerses(a, b){
+  const box = $('#mverse'); if (!box) return;
+  const [wa, wb] = await Promise.all([whoOf(a.id), whoOf(b.id)]);
+  const verses = [], chapters = [];
+  for (const k of Object.keys(wa)) { if (!wb[k] || !TX[k]) continue;
+    const sb = new Set(wb[k].map(x => x.join('.'))), cb = new Set(wb[k].map(x => x[0] + '.' + x[1]));
+    for (const x of wa[k]) { if (sb.has(x.join('.'))) verses.push([k, ...x]); else if (cb.has(x[0] + '.' + x[1]) && !chapters.some(c => c[0] === k && c[1] === x[0] && c[2] === x[1])) chapters.push([k, x[0], x[1]]); } }
+  if (!document.body.contains(box)) return;
+  if (!verses.length && !chapters.length) { box.innerHTML = ''; return; }
+  // read at most three books; prefer verses that name both, then chapters where both appear
+  const pick = [], seenBooks = new Set();
+  for (const v of verses) { const bk = v[0] + '-' + v[1]; if (!seenBooks.has(bk) && seenBooks.size >= 3) continue; seenBooks.add(bk); pick.push(v); if (pick.length >= 5) break; }
+  let html = `<p class="mk">${verses.length ? `${verses.length.toLocaleString()} verse${verses.length > 1 ? 's' : ''} name both` : 'They are named in the same chapters'}${chapters.length ? ` · ${chapters.length.toLocaleString()} more chapter${chapters.length > 1 ? 's' : ''} name both` : ''}</p>`;
+  const items = [];
+  for (const [k, bi, ci, vi] of pick) { try { const chs = await lxBook(k, bi), ch = chs[ci], v = ch && ch.v[vi]; if (v) items.push([k, bi, ci, ch.n, v]); } catch (e) {} }
+  if (!items.length) for (const [k, bi, ci] of chapters.slice(0, 4)) { try { const chs = await lxBook(k, bi), ch = chs[ci]; if (ch) items.push([k, bi, ci, ch.n, null]); } catch (e) {} }
+  if (!document.body.contains(box)) return;
+  html += `<ol class="vr2 mv">${items.map(([k, bi, ci, cn, v]) => `<li><div class="loc">${esc(lang === 'hi' ? TX[k].hi : TX[k].t)} · ${esc(hiName(TX[k].books[bi].n))} · ${esc(hiName(cn))}${v ? ' · ' + esc(v[0]) : ''}</div>${v && v[1] ? `<div class="dev">${esc(v[1])}</div>` : ''}${v ? `<p data-hi="a">${esc(shortText(v[3] || v[2], 420))}</p>` : ''}<button class="lk" data-read="${k}.${bi}.${ci}">${lang === 'hi' ? 'ग्रंथालय में पढ़ें →' : 'Read it in the Library →'}</button></li>`).join('')}</ol>`;
+  box.innerHTML = html; hiPass(box);
+}
+body.addEventListener('click', e => {
+  const r = e.target.closest('[data-read]'); if (r) { const [k, bi, ci] = r.dataset.read.split('.'); location.hash = 'library'; setTimeout(() => lxRead(k, +bi, +ci), 40); return; }
+  const bt = e.target.closest('[data-both]'); if (bt && cA) { location.hash = 'library'; setTimeout(() => lxNamed(bt.dataset.both, cA), 40); }
+});
 function versus(a, b, r, done){
   if (RM) { done(); return; }
   const m = $('#versus'); m.hidden = false;
@@ -809,9 +927,11 @@ function enterNow(){ if (sg.live) closeSaga(); else if (st.intro === 'egg') burs
 function route(){
   closeMoment();
   const h = (location.hash || '#explore').slice(1);
-  const mode = ['explore','connect','journeys','library','ask'].includes(h) ? h : 'explore';
+  const mode = ['cosmos','explore','connect','journeys','library','ask'].includes(h) ? h : 'explore';
   st.mode = mode; markDoors();
   if (mode !== 'library') lxClose();
+  if (mode === 'cosmos') { if (st.intro !== 'egg') openSaga(); return; }
+  if (sg.live && sagaEl.classList.contains('again')) closeSaga();
   if (mode !== 'explore' && st.intro === 'egg') enterNow();
   if (mode === 'connect') { st.path = null; connectUI(); }
   else if (mode === 'journeys') { if (!st.journey) journeysUI(); }
@@ -826,10 +946,10 @@ let resizeT = 0; addEventListener('resize', () => { clearTimeout(resizeT); resiz
 
 /* ---------- Hindi / English for the page's own words ---------- */
 const T = {
-  en: {explore:'Explore', connect:'Connect', journeys:'Journeys', library:'Library', ask:'Ask', cosmos:'Cosmos', chart:'Chart', enter:'Sound the ḍamaru', enterJ:'Begin a journey',
+  en: {explore:'Explore', connect:'Connect', journeys:'Journeys', library:'Library', ask:'Ask', cosmos:'Sky', chart:'Chart', story:'Cosmos', enter:'Sound the ḍamaru', enterJ:'Begin a journey',
        hint:'Drag to wander, scroll to zoom, tap a star to meet it.', find:'Find a god, sage, hero or demon', beings:'beings', links:'cited links', scripture:'from scripture', houses:'houses', jn:'journeys', texts:'In the Sacred Texts', cited:'cited link', citeds:'cited links', namedIn:'Named in the Sacred Texts', vv:'verses',
        intro:(f, r) => `A living cosmos of ${f} gods, goddesses, sages, heroes and demons, joined by ${r} links that each name the scripture they come from.`},
-  hi: {explore:'अन्वेषण', connect:'संबंध', journeys:'यात्राएँ', library:'ग्रंथालय', ask:'पूछें', cosmos:'ब्रह्माण्ड', chart:'कुंडली', enter:'डमरू बजाएँ', enterJ:'यात्रा आरंभ करें',
+  hi: {explore:'अन्वेषण', connect:'संबंध', journeys:'यात्राएँ', library:'ग्रंथालय', ask:'पूछें', cosmos:'आकाश', chart:'कुंडली', story:'ब्रह्माण्ड', enter:'डमरू बजाएँ', enterJ:'यात्रा आरंभ करें',
        hint:'घूमने के लिए खींचें, पास जाने के लिए स्क्रॉल करें, किसी तारे को छूकर उससे मिलें।', find:'किसी देवता, ऋषि, वीर या असुर को खोजें', beings:'प्राणी', links:'प्रमाणित संबंध', scripture:'शास्त्रों से', houses:'भाव', jn:'यात्राएँ', texts:'पवित्र ग्रंथों में', cited:'प्रमाणित संबंध', citeds:'प्रमाणित संबंध', namedIn:'पवित्र ग्रंथों में नाम', vv:'श्लोक',
        intro:(f, r) => `${f} देवी-देवताओं, ऋषियों, वीरों और असुरों का जीवंत ब्रह्माण्ड, ${r} संबंधों से जुड़ा, और हर संबंध अपने शास्त्र का नाम बताता है।`}
 };
@@ -856,7 +976,7 @@ resize();
 if (document.fonts) document.fonts.ready.then(placeHouseLabels);
 /*@include js/saga.js*/
 let seen = false; try { seen = sessionStorage.getItem('brahmanda.seen') === '1'; } catch(e) {}
-if (seen || (location.hash && location.hash !== '#explore')) enterNow();
+if (location.hash !== '#cosmos' && (seen || (location.hash && location.hash !== '#explore'))) enterNow();
 route();
 requestAnimationFrame(frame);
 if (window.claude && claude.use) {

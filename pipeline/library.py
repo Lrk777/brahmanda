@@ -78,6 +78,7 @@ def build(nodes: list[dict], out: Path) -> tuple[list[dict], dict]:
     out.mkdir(parents=True, exist_ok=True)
     tag = matcher(nodes)
     named: dict[str, Counter] = defaultdict(Counter)
+    where: dict[str, dict[str, list]] = defaultdict(lambda: defaultdict(list))   # figure -> text -> [[book, chapter, verse]]
     texts = []
     for pid, (shelf, hi, cover, node, blurb) in META.items():
         f = CANON / f"{pid}.json"
@@ -87,12 +88,13 @@ def build(nodes: list[dict], out: Path) -> tuple[list[dict], dict]:
         books = []
         for bi, b in enumerate(pack["books"]):
             chs = []
-            for c in b["chapters"]:
+            for ci, c in enumerate(b["chapters"]):
                 vs = []
-                for v in c["verses"]:
+                for vi, v in enumerate(c["verses"]):
                     ids = [i for i in tag(v[3] or v[2]) if i not in SKIP_IN.get(pid, ())] if (v[3] or v[2]) else []
                     for i in ids:
                         named[i][pid] += 1
+                        where[i][pid].append([bi, ci, vi])
                     vs.append(v[:5] + [ids] if ids else v[:5])
                 chs.append({"p": c["path"], "n": c.get("name") or c["path"], "v": vs})
             (out / f"{pid}-{bi}.json").write_text(json.dumps(chs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -100,5 +102,9 @@ def build(nodes: list[dict], out: Path) -> tuple[list[dict], dict]:
         texts.append({"id": pid, "shelf": shelf, "t": pack["title"], "hi": hi, "cover": cover, "node": node, "blurb": blurb, "bhi": BHI.get(pid, ""),
                       "src": pack.get("source", ""), "tr": pack.get("translators", []), "books": books,
                       "verses": sum(n for b in books for _, n in b["c"])})
+    # one small file per figure: where it is named, so Connect can find verses naming two figures at once
+    (out / "who").mkdir(exist_ok=True)
+    for i, by_text in where.items():
+        (out / "who" / f"{i}.json").write_text(json.dumps(by_text, separators=(",", ":")), encoding="utf-8")
     shelves = [{"id": s, "t": t, "hi": h, "texts": [x for x in texts if x["shelf"] == s]} for s, t, h in SHELVES]
     return [s for s in shelves if s["texts"]], {k: dict(v.most_common()) for k, v in named.items()}

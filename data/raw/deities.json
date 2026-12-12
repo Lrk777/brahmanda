@@ -397,8 +397,15 @@
  },
  "saga": {
   "shiva": "shiva-tandava",
-  "brahma": "brahma-lotus",
+  "sutras": "shiva-dance",
+  "brahma": "brahma-faces",
   "vishnu": "vishnu",
-  "sadashiva": "rudra"
+  "visvarupa": "krishna-cosmic",
+  "sadashiva": "rudra",
+  "tri": [
+   "brahma-faces",
+   "vishnu",
+   "shiva-tandava"
+  ]
  }
 }

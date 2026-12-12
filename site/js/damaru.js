@@ -39,8 +39,11 @@ function markSound(){ const b = $('#snd'); if (!b) return; b.setAttribute('aria-
 const SUTRAS = ['अइउण्','ऋऌक्','एओङ्','ऐऔच्','हयवरट्','लण्','ञमङणनम्','झभञ्','घढधष्','जबगडदश्','खफछठथचटतव्','कपय्','शषसर्','हल्'];
 const dam = {hits:[], words:[], sparks:[], flash:0, twist:0, n:0};
 function strikeDamaru(){
-  if (st.intro !== 'egg') return;
-  st.intro = 'crack'; st.introT = performance.now(); Sound.drone();
+  const again = sg.live && st.intro === 'done';          // the story reopened from the Cosmos door: the drum plays again
+  if ((st.intro !== 'egg' && !again) || dam.playing) return;
+  dam.playing = true; dam.words.length = 0; dam.sparks.length = 0;
+  if (!again) { st.intro = 'crack'; st.introT = performance.now(); }
+  Sound.drone();
   if (RM) { sg.live ? sagaAfterDrum() : burst(); return; }
   let at = 0; SUTRAS.forEach((w, i) => { at += i < 4 ? 300 : Math.max(120, 260 - i*12); setTimeout(() => {
     const side = i % 2; Sound.strike(side, 1); dam.n = i + 1; const t = performance.now(); dam.hits.push({side, t});
@@ -51,11 +54,11 @@ function strikeDamaru(){
 }
 function drawIntro(t){
   const g = fctx; g.setTransform(DPR,0,0,DPR,0,0); g.clearRect(0,0,W,H);
-  if (st.intro === 'done') return;
+  if (st.intro === 'done' && !(sg.live && (dam.playing || dam.words.length))) return;
   // in the story the drum is Śiva's own: the sounds burst from him, no drawn drum
-  const cx = W/2, cy = sg.live ? H*(W > 860 ? .4 : .32) : H*.5, R = Math.min(W, H)*(sg.live ? .1 : .12);
-  if (st.intro === 'egg' || st.intro === 'crack') {
-    const playing = st.intro === 'crack', last = dam.hits[dam.hits.length-1];
+  const cx = sg.live && W >= 900 ? W*.6 : W/2, cy = sg.live ? H*(W > 860 ? .4 : .32) : H*.5, R = Math.min(W, H)*(sg.live ? .1 : .12);
+  if (st.intro === 'egg' || st.intro === 'crack' || sg.live) {
+    const playing = st.intro === 'crack' || dam.playing, last = dam.hits[dam.hits.length-1];
     const kick = last ? Math.exp(-(t - last.t)/90) : 0;
     const tw = playing ? (last && last.side ? 1 : -1)*.32*(1 - kick*.4) : .14*Math.sin(t/900);
     dam.twist = lerp(dam.twist, tw, .25);
@@ -95,13 +98,13 @@ function drawIntro(t){
 function burst(){
   st.intro = 'settle'; st.introT = performance.now(); dam.flash = RM ? 0 : 1; Sound.bell(392, .14);
   N.forEach(n => { n.delay = Math.hypot(n.x, n.y)/1500*.45 + Math.random()*.15; n.ip = [0,0]; n.ia = 0; });
-  Object.assign(cam, pose(view), {dist: pose(view).dist*.22, pitch: view === 'chart' ? 1.565 : 1.2}); flyTo(pose(view), RM ? 0 : 2600);
+  Object.assign(cam, pose(view), {dist: pose(view).dist*.22, pitch: view === 'chart' ? 1.565 : 1.2}); flyTo(pose(view), RM ? 0 : 3400);
   document.body.classList.remove('saga-on');
   setTimeout(() => { $('#top').classList.remove('gone'); $('#alm').classList.remove('gone'); $('#hint').classList.remove('gone'); }, RM ? 0 : 1600);
 }
 function updateIntro(t){
   if (st.intro !== 'settle') { st.chart = st.intro === 'done' ? 1 : 0; return; }
-  const p = RM ? 1 : clamp((t - st.introT)/2600, 0, 1);
+  const p = RM ? 1 : clamp((t - st.introT)/3400, 0, 1);
   st.chart = ease(clamp(p*1.25 - .1, 0, 1));
   for (const n of N) { const q = clamp((p - n.delay)/(1 - n.delay*.9), 0, 1); const e = outBack(q); n.ip = [n.x*e, n.y*e]; n.ia = clamp(q*3, 0, 1); }
   if (p >= 1) { st.intro = 'done'; N.forEach(n => { delete n.ip; delete n.ia; }); try { sessionStorage.setItem('brahmanda.seen','1'); } catch(e) {} }
