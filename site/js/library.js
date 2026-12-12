@@ -22,10 +22,10 @@ function deva(word){
 const hiName = s => lang !== 'hi' || /[ऀ-ॿ]/.test(s) ? s : s.split(/(\s+|[·,–—-])/).map(p => /^[\p{L}\d]+$/u.test(p) ? (p.toLowerCase() in HW ? HW[p.toLowerCase()] : deva(p)) : p).join('').replace(/\s{2,}/g, ' ').trim();
 
 const LT = {
-  en: {cosmos:'← Cosmos', lib:'Library', sub:(t, v) => `${t} sacred texts · ${v.toLocaleString('en-IN')} verses, in Devanāgarī, transliteration and English`, verses:'verses', books:'books', chapters:'chapters',
+  en: {cosmos:'← Sky', lib:'Library', sub:(t, v) => `${t} sacred texts · ${v.toLocaleString('en-IN')} verses, in Devanāgarī, transliteration and English`, verses:'verses', books:'books', chapters:'chapters',
        read:'Begin reading', meet:'Meet it in the cosmos', src:'Source', tr:'Translation', ideas:'One idea, many texts', named:'named in', texts:'texts', prev:'← Previous', next:'Next →', loading:'Opening the book…',
        fail:'This book could not be opened. Check your connection and try again.', toHi:'Read in Hindi', hiing:'Translating…', noTr:'Sanskrit only: no English translation ships with this edition.', contents:'Contents', ofv:'verses', sk:'Skip to the verses'},
-  hi: {cosmos:'← ब्रह्माण्ड', lib:'ग्रंथालय', sub:(t, v) => `${t} पवित्र ग्रंथ · ${v.toLocaleString('hi-IN')} श्लोक, देवनागरी, लिप्यंतरण और अंग्रेज़ी में`, verses:'श्लोक', books:'खंड', chapters:'अध्याय',
+  hi: {cosmos:'← आकाश', lib:'ग्रंथालय', sub:(t, v) => `${t} पवित्र ग्रंथ · ${v.toLocaleString('hi-IN')} श्लोक, देवनागरी, लिप्यंतरण और अंग्रेज़ी में`, verses:'श्लोक', books:'खंड', chapters:'अध्याय',
        read:'पढ़ना आरंभ करें', meet:'ब्रह्माण्ड में देखें', src:'स्रोत', tr:'अनुवाद', ideas:'एक विचार, अनेक ग्रंथ', named:'नाम आता है', texts:'ग्रंथों में', prev:'← पिछला', next:'अगला →', loading:'ग्रंथ खुल रहा है…',
        fail:'यह खंड नहीं खुल सका। इंटरनेट जाँचें और फिर प्रयास करें।', toHi:'हिंदी में पढ़ें', hiing:'अनुवाद हो रहा है…', noTr:'केवल संस्कृत: इस संस्करण के साथ अनुवाद नहीं है।', contents:'विषय-सूची', ofv:'श्लोक', sk:'श्लोकों पर जाएँ'}
 };

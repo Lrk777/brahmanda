@@ -189,6 +189,7 @@ body.saga-on #fx{z-index:32;pointer-events:none}
 .meet li{padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.5}
 .meet li > span[data-hi]{display:block;margin-top:4px}
 .meet .who{font-family:var(--serif);font-size:18px}
+.mnote{font-size:12px;margin:2px 0 6px}
 .mv li{padding:10px 0}
 .mv .loc{font-size:12px;color:var(--mute);letter-spacing:.03em}
 .mv p{margin:4px 0 6px;font-size:14px;line-height:1.55}
@@ -358,7 +359,7 @@ textarea{width:100%;min-height:92px;border-radius:12px;border:1px solid var(--li
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 /* library: full-screen shelves, placards, reader */
-.libx{position:fixed;inset:0;z-index:19;padding-top:72px;background:linear-gradient(180deg,rgba(20,16,52,.94),rgba(6,5,26,.94));backdrop-filter:blur(10px);opacity:0;transition:opacity .4s;display:flex;flex-direction:column}
+.libx{position:fixed;inset:0;z-index:19;padding-top:calc(var(--toph,64px) + 8px);background:linear-gradient(180deg,rgba(20,16,52,.94),rgba(6,5,26,.94));backdrop-filter:blur(10px);opacity:0;transition:opacity .4s;display:flex;flex-direction:column}
 .libx.on{opacity:1}
 body.lib-on .alm,body.lib-on .hint{opacity:0;pointer-events:none}
 .lxbar{display:flex;align-items:center;gap:14px;padding:6px clamp(14px,4vw,56px) 10px;flex:none}
@@ -424,7 +425,7 @@ body.lib-on .alm,body.lib-on .hint{opacity:0;pointer-events:none}
 .nv button{display:flex;justify-content:space-between;gap:10px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(90deg,rgba(231,181,74,.1),transparent);padding:10px 12px;color:var(--ink);text-align:left}
 .nv b{font:400 18px var(--serif)}.nv span{color:var(--mute);font-size:13px;white-space:nowrap}
 .nv button:hover{border-color:var(--gold)}
-@media (max-width:720px){.lxtext{grid-template-columns:1fr}.lxtext img{max-height:46vh;aspect-ratio:auto}.plac{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}.pc{min-height:270px}.ptx b{font-size:19px}.ptx em{display:none}.libx{padding-top:116px}}
+@media (max-width:720px){.lxtext{grid-template-columns:1fr}.lxtext img{max-height:46vh;aspect-ratio:auto}.plac{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}.pc{min-height:270px}.ptx b{font-size:19px}.ptx em{display:none}.libx{padding-top:calc(var(--toph,116px) + 8px)}}
 @media (prefers-reduced-motion:reduce){.rise{animation:none}.pc,.pimg img{transition:none}}
 .hil{display:block;font-family:var(--serif);font-size:16px;line-height:1.5;color:#ffe2b0;margin-top:4px}
 .hi-busy [data-hi]{animation:hibusy 1.2s ease-in-out infinite alternate}
@@ -667,13 +668,13 @@ function showWho(el, n){ el.innerHTML = n ? whoHTML(n) : ''; if (n) hiPass(el); 
 function connectUI(pre){
   if (pre) cA = pre;
   st.sel = null; setFocus(null);
-  openLeaf(`<h2 style="margin-top:56px">Connect two figures</h2><p class="empty">Pick any two. The red cord follows the shortest chain of cited links between them.</p>
-  <div class="field"><label for="ca">From</label><input id="ca" placeholder="e.g. Hanumān" autocomplete="off" value="${cA ? esc(cA.n) : ''}"><ul class="list" id="cal" hidden></ul></div>
+  openLeaf(`<h2 style="margin-top:56px">${t('cT')}</h2><p class="empty">${t('cP')}</p>
+  <div class="field"><label for="ca">${t('cFrom')}</label><input id="ca" placeholder="e.g. Hanumān" autocomplete="off" value="${cA ? esc(cA.n) : ''}"><ul class="list" id="cal" hidden></ul></div>
   <div class="whox" id="wa"></div>
-  <div class="field"><label for="cb">To</label><input id="cb" placeholder="e.g. Bhīma" autocomplete="off" value="${cB ? esc(cB.n) : ''}"><ul class="list" id="cbl" hidden></ul></div>
+  <div class="field"><label for="cb">${t('cTo')}</label><input id="cb" placeholder="e.g. Bhīma" autocomplete="off" value="${cB ? esc(cB.n) : ''}"><ul class="list" id="cbl" hidden></ul></div>
   <div class="whox" id="wb"></div>
-  <label class="check"><input type="checkbox" id="fo" checked> Through figures only (skip scriptures as stepping stones)</label>
-  <div class="row"><button class="btn" id="go">Find the thread</button><button class="btn ghost" id="sur">Surprise me</button></div>
+  <label class="check"><input type="checkbox" id="fo" checked> ${t('cFo')}</label>
+  <div class="row"><button class="btn" id="go">${t('cGo')}</button><button class="btn ghost" id="sur">${t('cSur')}</button></div>
   <div id="cres"></div>`);
   picker($('#ca'), $('#cal'), n => { cA = n; $('#ca').value = n.n; showWho($('#wa'), n); });
   picker($('#cb'), $('#cbl'), n => { cB = n; $('#cb').value = n.n; showWho($('#wb'), n); });
@@ -704,15 +705,16 @@ function meetHTML(a, b){
   const figs = both.filter(([m]) => m.c !== 'grantha' && m.c !== 'brahman').sort((x, y) => y[0].k - x[0].k).slice(0, 6);
   const books = both.filter(([m]) => m.c === 'grantha');
   const texts = Object.keys(a.nv || {}).filter(k => b.nv && b.nv[k] && TX[k]).sort((x, y) => Math.min(b.nv[y], a.nv[y]) - Math.min(b.nv[x], a.nv[x]));
-  let h = `<h3>Where their stories meet</h3>`;
-  if (!figs.length && !books.length && !texts.length) return h + `<p class="empty">They share no figure, scripture or text directly; the cord above is the closest thread.</p>`;
-  if (figs.length) h += `<p class="mk">Both are linked to</p><ul class="meet">${figs.map(([m, eb]) => `<li><div class="who">${nlink(m)}</div><span data-hi="a" data-src="${esc(plain(na.get(m)))}">${sentence(na.get(m))}</span>${basisTag(na.get(m))}<span class="cite">${esc(na.get(m).cite)}</span><span data-hi="a" data-src="${esc(plain(eb))}">${sentence(eb)}</span>${basisTag(eb)}<span class="cite">${esc(eb.cite)}</span></li>`).join('')}</ul>`;
-  if (books.length) h += `<p class="mk">Both appear in</p><div class="nv">${books.map(([m]) => `<button data-go="${esc(m.id)}"><b>${esc(m.n)}</b><span>${esc(m.d)}</span></button>`).join('')}</div>`;
-  if (texts.length) h += `<p class="mk">Named together in the library</p><div class="nv">${texts.map(k => `<button data-both="${k}"><b>${esc(lang === 'hi' ? TX[k].hi : TX[k].t)}</b><span>${esc(a.n)} ${a.nv[k].toLocaleString()} · ${esc(b.n)} ${b.nv[k].toLocaleString()} ${t('vv')}</span></button>`).join('')}</div>`;
+  let h = `<h3>${t('mT')}</h3>`;
+  if (!figs.length && !books.length && !texts.length) return h + `<p class="empty">${t('mNone')}</p>`;
+  if (figs.length) h += `<p class="mk">${t('mFig')}</p><ul class="meet">${figs.map(([m, eb]) => `<li><div class="who">${nlink(m)}</div><span data-hi="a" data-src="${esc(plain(na.get(m)))}">${sentence(na.get(m))}</span>${basisTag(na.get(m))}<span class="cite">${esc(na.get(m).cite)}</span><span data-hi="a" data-src="${esc(plain(eb))}">${sentence(eb)}</span>${basisTag(eb)}<span class="cite">${esc(eb.cite)}</span></li>`).join('')}</ul>`;
+  if (books.length) h += `<p class="mk">${t('mBook')}</p><div class="nv">${books.map(([m]) => `<button data-go="${esc(m.id)}"><b>${esc(m.n)}</b><span>${esc(m.d)}</span></button>`).join('')}</div>`;
+  if (texts.length) h += `<p class="mk">${t('mLib')}</p><div class="nv">${texts.map(k => `<button data-both="${k}"><b>${esc(lang === 'hi' ? TX[k].hi : TX[k].t)}</b><span>${esc(a.n)} ${a.nv[k].toLocaleString()} · ${esc(b.n)} ${b.nv[k].toLocaleString()} ${t('vv')}</span></button>`).join('')}</div>`;
   return h + `<div id="mverse"></div>`;
 }
 const whoCache = new Map();
-const whoOf = id => { if (!whoCache.has(id)) whoCache.set(id, fetch(`lib/who/${id}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({}))); return whoCache.get(id); };
+const whoShard = id => [...id].reduce((s, c) => s + c.charCodeAt(0), 0) % 16;
+const whoOf = id => { const k = whoShard(id); if (!whoCache.has(k)) whoCache.set(k, fetch(`lib/who/${k}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({}))); return whoCache.get(k).then(d => d[id] || {}); };
 async function meetVerses(a, b){
   const box = $('#mverse'); if (!box) return;
   const [wa, wb] = await Promise.all([whoOf(a.id), whoOf(b.id)]);
@@ -730,7 +732,7 @@ async function meetVerses(a, b){
   for (const [k, bi, ci, vi] of pick) { try { const chs = await lxBook(k, bi), ch = chs[ci], v = ch && ch.v[vi]; if (v) items.push([k, bi, ci, ch.n, v]); } catch (e) {} }
   if (!items.length) for (const [k, bi, ci] of chapters.slice(0, 4)) { try { const chs = await lxBook(k, bi), ch = chs[ci]; if (ch) items.push([k, bi, ci, ch.n, null]); } catch (e) {} }
   if (!document.body.contains(box)) return;
-  html += `<ol class="vr2 mv">${items.map(([k, bi, ci, cn, v]) => `<li><div class="loc">${esc(lang === 'hi' ? TX[k].hi : TX[k].t)} · ${esc(hiName(TX[k].books[bi].n))} · ${esc(hiName(cn))}${v ? ' · ' + esc(v[0]) : ''}</div>${v && v[1] ? `<div class="dev">${esc(v[1])}</div>` : ''}${v ? `<p data-hi="a">${esc(shortText(v[3] || v[2], 420))}</p>` : ''}<button class="lk" data-read="${k}.${bi}.${ci}">${lang === 'hi' ? 'ग्रंथालय में पढ़ें →' : 'Read it in the Library →'}</button></li>`).join('')}</ol>`;
+  html += `<p class="empty mnote">${t('mNote')}</p><ol class="vr2 mv">${items.map(([k, bi, ci, cn, v]) => `<li><div class="loc">${esc(lang === 'hi' ? TX[k].hi : TX[k].t)} · ${esc(hiName(TX[k].books[bi].n))} · ${esc(hiName(cn))}${v ? ' · ' + esc(v[0]) : ''}</div>${v && v[1] ? `<div class="dev">${esc(v[1])}</div>` : ''}${v ? `<p data-hi="a">${esc(shortText(v[3] || v[2], 420))}</p>` : ''}<button class="lk" data-read="${k}.${bi}.${ci}">${lang === 'hi' ? 'ग्रंथालय में पढ़ें →' : 'Read it in the Library →'}</button></li>`).join('')}</ol>`;
   box.innerHTML = html; hiPass(box);
 }
 body.addEventListener('click', e => {
@@ -846,9 +848,9 @@ const SUGG = ['How is Hanumān connected to Bhīma?', 'Who is Kālī?', 'What li
 let sample = null, askCtl = null;
 function askUI(prefill){
   st.sel = null; setFocus(null);
-  openLeaf(`<h2 style="margin-top:56px">Ask the cosmos</h2><p class="empty">The guide answers only from the cited links in this cosmos and shows its sources. If a link isn't here, it says so.</p>
+  openLeaf(`<h2 style="margin-top:56px">${t('aT')}</h2><p class="empty">${t('aP')}</p>
   <textarea id="aq" aria-label="Your question" placeholder="How is Hanumān connected to Bhīma?">${prefill ? esc(prefill) : ''}</textarea>
-  <div class="row"><button class="btn" id="ago">Ask</button></div>
+  <div class="row"><button class="btn" id="ago">${t('ask')}</button></div>
   <div class="sugg">${SUGG.map(s => `<button>${esc(s)}</button>`).join('')}</div>
   <svg class="strings" id="strings" viewBox="0 0 400 70" preserveAspectRatio="none" aria-hidden="true"></svg>
   <div class="ans" id="ans" aria-live="polite"></div>`);
@@ -942,15 +944,24 @@ function route(){
 addEventListener('hashchange', route);
 $('#snd').onclick = () => Sound.set(!Sound.on); markSound();
 document.querySelectorAll('#viewT button').forEach(b => b.onclick = () => setView(b.dataset.v));
-let resizeT = 0; addEventListener('resize', () => { clearTimeout(resizeT); resizeT = setTimeout(() => { resize(); if (liveSeal) liveSeal.refit(); }, 120); });
+const topH = () => document.documentElement.style.setProperty('--toph', $('#top').offsetHeight + 'px');   /* the top bar wraps on phones; panels start below it */
+let resizeT = 0; addEventListener('resize', () => { clearTimeout(resizeT); resizeT = setTimeout(() => { resize(); topH(); if (liveSeal) liveSeal.refit(); }, 120); });
 
 /* ---------- Hindi / English for the page's own words ---------- */
 const T = {
   en: {explore:'Explore', connect:'Connect', journeys:'Journeys', library:'Library', ask:'Ask', cosmos:'Sky', chart:'Chart', story:'Cosmos', enter:'Sound the ḍamaru', enterJ:'Begin a journey',
        hint:'Drag to wander, scroll to zoom, tap a star to meet it.', find:'Find a god, sage, hero or demon', beings:'beings', links:'cited links', scripture:'from scripture', houses:'houses', jn:'journeys', texts:'In the Sacred Texts', cited:'cited link', citeds:'cited links', namedIn:'Named in the Sacred Texts', vv:'verses',
+       cT:'Connect two figures', cP:'Pick any two. The red cord follows the shortest chain of cited links between them.', cFrom:'From', cTo:'To', cFo:'Through figures only (skip scriptures as stepping stones)', cGo:'Find the thread', cSur:'Surprise me',
+       aT:'Ask the cosmos', aP:"The guide answers only from the cited links in this cosmos and shows its sources. If a link isn't here, it says so.",
+       mT:'Where their stories meet', mNone:'They share no figure, scripture or text directly; the cord above is the closest thread.', mFig:'Both are linked to', mBook:'Both appear in', mLib:'Named together in the library',
+       mNote:'Found by name: a name can also mean someone else, as Rāma can be Paraśurāma or Balarāma, and lakṣmī can simply mean fortune.',
        intro:(f, r) => `A living cosmos of ${f} gods, goddesses, sages, heroes and demons, joined by ${r} links that each name the scripture they come from.`},
   hi: {explore:'अन्वेषण', connect:'संबंध', journeys:'यात्राएँ', library:'ग्रंथालय', ask:'पूछें', cosmos:'आकाश', chart:'कुंडली', story:'ब्रह्माण्ड', enter:'डमरू बजाएँ', enterJ:'यात्रा आरंभ करें',
        hint:'घूमने के लिए खींचें, पास जाने के लिए स्क्रॉल करें, किसी तारे को छूकर उससे मिलें।', find:'किसी देवता, ऋषि, वीर या असुर को खोजें', beings:'प्राणी', links:'प्रमाणित संबंध', scripture:'शास्त्रों से', houses:'भाव', jn:'यात्राएँ', texts:'पवित्र ग्रंथों में', cited:'प्रमाणित संबंध', citeds:'प्रमाणित संबंध', namedIn:'पवित्र ग्रंथों में नाम', vv:'श्लोक',
+       cT:'दो पात्रों को जोड़ें', cP:'कोई भी दो चुनें। लाल डोर उनके बीच प्रमाणित संबंधों की सबसे छोटी कड़ी दिखाती है।', cFrom:'से', cTo:'तक', cFo:'केवल पात्रों के माध्यम से (ग्रंथों को सीढ़ी न बनाएँ)', cGo:'डोर खोजें', cSur:'कुछ भी चुनें',
+       aT:'ब्रह्माण्ड से पूछें', aP:'मार्गदर्शक केवल इस ब्रह्माण्ड के प्रमाणित संबंधों से उत्तर देता है और स्रोत बताता है। संबंध न हो तो यही कहता है।',
+       mT:'जहाँ इनकी कथाएँ मिलती हैं', mNone:'इनका कोई साझा पात्र, ग्रंथ या पाठ सीधे नहीं है; ऊपर की डोर ही निकटतम कड़ी है।', mFig:'दोनों जुड़े हैं', mBook:'दोनों इनमें आते हैं', mLib:'ग्रंथालय में दोनों का नाम साथ',
+       mNote:'नाम से खोजा गया: एक नाम किसी और का भी हो सकता है, जैसे राम परशुराम या बलराम हो सकते हैं, और लक्ष्मी का अर्थ केवल समृद्धि भी हो सकता है।',
        intro:(f, r) => `${f} देवी-देवताओं, ऋषियों, वीरों और असुरों का जीवंत ब्रह्माण्ड, ${r} संबंधों से जुड़ा, और हर संबंध अपने शास्त्र का नाम बताता है।`}
 };
 let lang = 'en'; try { lang = localStorage.getItem('brahmanda.lang') === 'hi' ? 'hi' : 'en'; } catch(e) {}
@@ -962,6 +973,7 @@ function applyLang(){
   $('#lang').textContent = lang === 'hi' ? 'EN' : 'हिं'; $('#lang').setAttribute('aria-label', lang === 'hi' ? 'View in English' : 'हिन्दी में देखें');
   $('#alm').innerHTML = [[ST.figures,'beings'],[ST.relations,'links'],[ST.text_relations,'scripture'],[ST.realms,'houses'],[ST.journeys,'jn']].map(([v,l]) => `<div><b>${v}</b><span>${t(l)}</span></div>`).join('');
   $('#sagaLine').textContent = t('intro')(ST.figures, ST.relations);
+  topH();
   if (st.sel && leaf.classList.contains('open')) openFigure(st.sel, false);
   if (LX.el && !LX.el.hidden) { const cr = LX.crumbs.querySelectorAll('button,b').length; if (cr >= 3 && LX.text && /\./.test(LX.bi + '.' + LX.ci)) lxRead(LX.text, LX.bi, LX.ci); else if (LX.text) lxText(LX.text); else lxHome(); }
 }

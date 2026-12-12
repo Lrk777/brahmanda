@@ -250,6 +250,6 @@ def test_where_index_lets_connect_find_verses_naming_both(tmp_path, monkeypatch)
     monkeypatch.setattr(library, "CANON", canon)
     monkeypatch.setattr(library, "META", {"ys": library.META["ys"]})
     _, named = library.build(nodes, tmp_path / "out")
-    who = lambda i: _json.loads((tmp_path / "out" / "who" / f"{i}.json").read_text())
+    who = lambda i: _json.loads((tmp_path / "out" / "who" / f"{library.who_shard(i)}.json").read_text())[i]
     assert who("arjuna") == {"ys": [[0, 0, 0], [0, 0, 1]]} and named["arjuna"]["ys"] == 2
     assert who("hanuman") == {"ys": [[0, 0, 0]]}   # the one verse naming both is book 0, chapter 0, verse 0

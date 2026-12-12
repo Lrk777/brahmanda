@@ -73,6 +73,14 @@ def matcher(nodes: list[dict]):
     return lambda text: sorted({who[m.group(1)] for m in rx.finditer(fold(text))})
 
 
+WHO_SHARDS = 16
+
+
+def who_shard(fid: str) -> int:
+    """Shard of a figure id; site/index.html computes the same sum of character codes."""
+    return sum(map(ord, fid)) % WHO_SHARDS
+
+
 def build(nodes: list[dict], out: Path) -> tuple[list[dict], dict]:
     """Write dist/lib/<id>-<n>.json; return (shelves index, figure id -> {text id: verse count})."""
     out.mkdir(parents=True, exist_ok=True)
@@ -102,9 +110,15 @@ def build(nodes: list[dict], out: Path) -> tuple[list[dict], dict]:
         texts.append({"id": pid, "shelf": shelf, "t": pack["title"], "hi": hi, "cover": cover, "node": node, "blurb": blurb, "bhi": BHI.get(pid, ""),
                       "src": pack.get("source", ""), "tr": pack.get("translators", []), "books": books,
                       "verses": sum(n for b in books for _, n in b["c"])})
-    # one small file per figure: where it is named, so Connect can find verses naming two figures at once
-    (out / "who").mkdir(exist_ok=True)
+    # where each figure is named, in WHO_SHARDS files, so Connect can find verses naming two figures at once
+    who = out / "who"
+    who.mkdir(exist_ok=True)
+    for old in who.glob("*.json"):
+        old.unlink()   # generated output only
+    shards: dict[int, dict] = defaultdict(dict)
     for i, by_text in where.items():
-        (out / "who" / f"{i}.json").write_text(json.dumps(by_text, separators=(",", ":")), encoding="utf-8")
+        shards[who_shard(i)][i] = by_text
+    for k, data in shards.items():
+        (who / f"{k}.json").write_text(json.dumps(data, separators=(",", ":")), encoding="utf-8")
     shelves = [{"id": s, "t": t, "hi": h, "texts": [x for x in texts if x["shelf"] == s]} for s, t, h in SHELVES]
     return [s for s in shelves if s["texts"]], {k: dict(v.most_common()) for k, v in named.items()}
