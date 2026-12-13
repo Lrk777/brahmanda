@@ -207,12 +207,16 @@ body.saga-on #fx{z-index:32;pointer-events:none}
 .art{margin:56px 0 14px;position:relative}
 .art img{display:block;width:100%;max-height:360px;object-fit:cover;object-position:50% 20%;border-radius:14px;border:1px solid var(--line);box-shadow:0 18px 40px rgba(0,0,0,.45)}
 .art.cosmic{perspective:900px}
-.art.cosmic .well{position:relative;height:380px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(ellipse at 50% 30%,var(--t2) 0%,var(--t1) 38%,var(--t0) 78%);box-shadow:0 18px 40px rgba(0,0,0,.45),inset 0 0 60px rgba(0,0,0,.5)}
-.art.cosmic .well::before{content:'';position:absolute;inset:-20%;background:repeating-conic-gradient(from 0deg at 50% 30%,rgba(255,236,190,.09) 0 2deg,transparent 2deg 15deg);animation:rays 40s linear infinite}
-.art.cosmic .well::after{content:'';position:absolute;inset:0;background-image:radial-gradient(1px 1px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 20%,#fff,transparent),radial-gradient(1.5px 1.5px at 85% 70%,#fff,transparent),radial-gradient(1px 1px at 35% 80%,#fff,transparent),radial-gradient(1px 1px at 55% 55%,#fff,transparent);opacity:.7}
+.art .well{position:relative;height:380px;border-radius:190px 190px 16px 16px/120px 120px 16px 16px;overflow:hidden;border:1px solid rgba(231,181,74,.55);outline:1px solid rgba(231,181,74,.18);outline-offset:5px;background:radial-gradient(ellipse at 50% 30%,var(--t2) 0%,var(--t1) 38%,var(--t0) 78%);box-shadow:0 18px 40px rgba(0,0,0,.45),inset 0 0 60px rgba(0,0,0,.5)}
+.art .well::before{content:'';position:absolute;inset:-20%;background:repeating-conic-gradient(from 0deg at 50% 30%,rgba(255,236,190,.09) 0 2deg,transparent 2deg 15deg);animation:rays 40s linear infinite}
+.art .well::after{z-index:2;pointer-events:none;content:'';position:absolute;inset:0;background-image:radial-gradient(1px 1px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 20%,#fff,transparent),radial-gradient(1.5px 1.5px at 85% 70%,#fff,transparent),radial-gradient(1px 1px at 35% 80%,#fff,transparent),radial-gradient(1px 1px at 55% 55%,#fff,transparent);opacity:.7}
 .art.cosmic img.main{position:relative;z-index:1;width:100%;height:100%;max-height:none;object-fit:contain;border:0;border-radius:0;box-shadow:none;transition:transform .5s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
 @keyframes rays{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){.art.cosmic .well::before{animation:none}}
+@media (prefers-reduced-motion:reduce){.art .well::before{animation:none}}
+.art .well img.paint{position:relative;z-index:1;width:100%;height:100%;max-height:none;object-fit:cover;object-position:50% 18%;border:0;border-radius:0;box-shadow:none;filter:saturate(1.08) contrast(1.04);-webkit-mask-image:radial-gradient(ellipse 72% 78% at 50% 44%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse 72% 78% at 50% 44%,#000 58%,transparent 100%)}
+.art .well .tint{position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at 50% 30%,transparent 30%,var(--t0) 100%),linear-gradient(var(--t1),var(--t1));mix-blend-mode:soft-light;opacity:.55;pointer-events:none}
+.art .well canvas.seal{position:relative;z-index:1;height:100%}
+.art figcaption{margin-top:12px}
 .art figcaption{font-size:12px;color:var(--mute);margin-top:6px;line-height:1.35}
 .tx{list-style:none;margin:0;padding:0}
 .tx li{padding:12px 0;border-top:1px solid rgba(231,181,74,.12)}
@@ -431,6 +435,52 @@ body.lib-on .alm,body.lib-on .hint{opacity:0;pointer-events:none}
 .hi-busy [data-hi]{animation:hibusy 1.2s ease-in-out infinite alternate}
 @keyframes hibusy{to{opacity:.55}}
 .lxhero h1{line-height:1.18;padding-top:.08em}
+.deep{margin:18px 0 6px;border:1px solid rgba(231,181,74,.32);border-radius:14px;padding:6px 16px 14px;background:linear-gradient(180deg,rgba(231,181,74,.07),rgba(12,10,30,.35))}
+.deep .tabs{display:flex;gap:2px;border-bottom:1px solid rgba(231,181,74,.18);margin:0 -6px 12px}
+.deep .tabs button{flex:1;font:600 11.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:inherit;opacity:.62;background:none;border:0;border-bottom:2px solid transparent;padding:12px 4px 10px;cursor:pointer;transition:opacity .2s,color .2s,border-color .2s}
+.deep .tabs button:hover{opacity:.9}
+.deep .tabs button.on{opacity:1;color:var(--gold);border-bottom-color:var(--gold)}
+.deep .tabs button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.deep p{margin:0 0 10px;line-height:1.62}
+.deep small{display:block;font:500 12px/1.4 var(--sans);color:var(--saff);opacity:.85}
+/* wonders */
+.wtabs{display:flex;gap:4px;flex-wrap:wrap}
+.lxbar>.btn{white-space:nowrap;flex:none}
+@media (max-width:520px){.wtabs button{padding:8px 10px;font-size:11px;letter-spacing:.06em}}
+.wtabs button{font:600 12px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:inherit;opacity:.65;background:none;border:1px solid transparent;border-radius:99px;padding:9px 14px;cursor:pointer;transition:opacity .2s,border-color .2s,color .2s}
+.wtabs button:hover{opacity:.95}
+.wtabs button.on{opacity:1;color:var(--gold);border-color:rgba(231,181,74,.5);background:rgba(231,181,74,.08)}
+.wx .k{color:var(--saff);font:600 12.5px var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.wx h1{font:400 clamp(34px,5vw,64px)/1.05 var(--serif);color:var(--gold);margin:10px 0 14px}
+.avx{max-width:980px;margin:0 auto}
+.avh{text-align:center;padding:5vh 0 4vh}.avh p{max-width:560px;margin:0 auto 10px;opacity:.85;line-height:1.6}.avh small{opacity:.6;font-size:12px}
+.av{position:relative;min-height:88vh;display:grid;align-content:center;gap:10px;padding:6vh 0;border-top:1px solid rgba(231,181,74,.14)}
+.av::before{content:'';position:absolute;inset:8% -10%;background:radial-gradient(closest-side,hsla(var(--h),80%,55%,.18),transparent);pointer-events:none;z-index:-1}
+.av .num{font:400 15px var(--sans);letter-spacing:.3em;color:hsl(var(--h),85%,72%)}
+.av canvas.pn{width:100%;height:clamp(150px,26vh,260px)}
+.avb{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:clamp(18px,4vw,44px);align-items:center}
+.avimg{aspect-ratio:3/4;border-radius:130px 130px 14px 14px/90px 90px 14px 14px;overflow:hidden;border:1px solid rgba(231,181,74,.5);outline:1px solid rgba(231,181,74,.16);outline-offset:5px;box-shadow:0 0 60px hsla(var(--h),80%,55%,.25)}
+.avimg img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.av h2{font:400 clamp(30px,4vw,48px)/1.05 var(--serif);margin:0}.av h2 span{display:block;font-size:.5em;color:var(--gold);margin-top:6px}
+.av .yuga{font:600 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:hsl(var(--h),85%,72%);margin:12px 0}
+.av .epi{font-style:italic;color:var(--gold)}.av p{line-height:1.62;max-width:56ch}
+.avf{text-align:center;opacity:.7;padding:6vh 0}
+@media (max-width:720px){.avb{grid-template-columns:1fr}.avimg{max-width:220px}}
+.kala{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:center;min-height:calc(100vh - 140px)}
+.kring{position:relative;aspect-ratio:1}.kring canvas{width:100%;height:100%}
+.kmid{position:absolute;inset:0;display:grid;place-content:center;text-align:center;pointer-events:none}
+.kmid b{font:400 clamp(22px,3vw,36px)/1 var(--serif);color:#fff;font-variant-numeric:tabular-nums}.kmid span{font:500 11.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;opacity:.7;margin-top:8px}
+.klist{list-style:none;padding:0;margin:20px 0;display:grid;gap:14px}
+.klist li{display:grid;gap:3px;padding-left:18px;position:relative}.klist li::before{content:'';position:absolute;left:0;top:7px;width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}
+.klist b{font:600 14px var(--sans)}.klist span{opacity:.8;font-size:14.5px;line-height:1.5}
+.ksrc{font:500 12px var(--sans);color:var(--saff);opacity:.85}.knote{font-size:13px;opacity:.6}
+@media (max-width:820px){.kala{grid-template-columns:1fr}.kring{max-width:420px;margin:0 auto;width:100%}}
+.kosha{max-width:1100px;margin:0 auto}.kosha header{text-align:center;padding:4vh 0 3vh}
+.kosha input{width:min(420px,100%);margin-top:10px;padding:12px 16px;border-radius:99px;border:1px solid rgba(231,181,74,.4);background:rgba(10,8,28,.6);color:inherit;font:15px var(--sans)}
+.kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.kw{border:1px solid rgba(231,181,74,.22);border-radius:14px;padding:16px 18px;background:linear-gradient(180deg,rgba(231,181,74,.06),rgba(10,8,28,.3));transition:border-color .25s,transform .25s}
+.kw:hover{border-color:rgba(231,181,74,.6);transform:translateY(-2px)}
+.kw .dev{font-size:26px;color:var(--gold)}.kw h3{margin:4px 0 8px;font:600 15px var(--sans)}.kw p{margin:0;font-size:14px;line-height:1.55;opacity:.85}
 </style>
 </head>
 <body class="saga-on">
@@ -446,7 +496,7 @@ body.lib-on .alm,body.lib-on .hint{opacity:0;pointer-events:none}
     <ul class="list" id="qlist" role="listbox" hidden></ul>
   </div>
   <nav class="doors" aria-label="Modes">
-    <a href="#cosmos" data-t="story">Cosmos</a><a href="#explore" data-t="explore">Explore</a><a href="#connect" data-t="connect">Connect</a><a href="#journeys" data-t="journeys">Journeys</a><a href="#library" data-t="library">Library</a><a href="#ask" data-t="ask">Ask</a>
+    <a href="#cosmos" data-t="story">Cosmos</a><a href="#explore" data-t="explore">Explore</a><a href="#connect" data-t="connect">Connect</a><a href="#journeys" data-t="journeys">Journeys</a><a href="#library" data-t="library">Library</a><a href="#wonders" data-t="wonders">Wonders</a><a href="#ask" data-t="ask">Ask</a>
   </nav>
   <div class="tools"><div class="seg" id="viewT" role="group" aria-label="View"><button data-v="cosmos" aria-pressed="true" data-t="cosmos">Cosmos</button><button data-v="chart" aria-pressed="false" data-t="chart">Chart</button></div><button class="ib lang" id="lang" aria-label="हिन्दी में देखें">हिं</button><button class="ib" id="snd" aria-pressed="true" aria-label="Mute sound"></button></div>
 </header>
@@ -596,20 +646,36 @@ const phrase = (e, A, B, q = x => x) => e.rel.includes('~') ? `${A} ${e.rel.spli
 const plain = e => phrase(e, e.a.n, e.b.n);
 function sentence(e, cur){ const A = e.a === cur ? `<b>${esc(e.a.n)}</b>` : nlink(e.a); const B = e.b === cur ? `<b>${esc(e.b.n)}</b>` : nlink(e.b); return phrase(e, A, B, esc); }
 const basisTag = e => e.text ? '<span class="tag t">scripture</span>' : '<span class="tag r">tradition</span>';
+/* every portrait sits in the same arched niche, lit in the figure's own colours */
+const CAT_TONE = {deva:'sun', devi:'lotus', avatara:'vishnu', asura:'kali', rishi:'saffron', acharya:'saffron', raja:'fire', divya:'storm', grantha:'brahma', brahman:'sarasvati'};
+function niche(n, da, cr){
+  const tn = G.deities.tones[da ? da.tone : (CAT_TONE[n.c] || 'storm')];
+  const st = `style="--t0:${tn[0]};--t1:${tn[1]};--t2:${tn[2]}"`;
+  if (da) return `<figure class="art cosmic" ${st}><div class="well" id="dImg">${cosmicFig(n.da, n.n + ': ' + da.title, da.tone)}</div><figcaption>${esc(da.title)} · digital art by ${esc(da.user)} on <a class="lk" href="${esc(da.page)}" target="_blank" rel="noopener">Pixabay</a> · ${esc(da.licence)}</figcaption></figure>`;
+  if (cr) return `<figure class="art" ${st}><div class="well"><img class="paint" src="art/${esc(n.art)}.jpg" alt="${esc(n.n)} in a painting: ${esc(cr.title)}" loading="lazy"><i class="tint"></i></div><figcaption>${esc(cr.title)} · ${esc(cr.artist)}${cr.date ? ', ' + esc(cr.date) : ''} · ${esc(cr.licence)}</figcaption></figure>`;
+  return `<figure class="art" ${st}><div class="well"><canvas class="seal" id="sealC" aria-hidden="true"></canvas></div></figure>`;
+}
+/* deep entries for the central figures: story, meaning, form and worship, each with its source */
+const DEEP_TABS = [['story', 'Story', 'कथा'], ['meaning', 'Meaning', 'अर्थ'], ['form', 'Form', 'स्वरूप'], ['worship', 'Worship', 'उपासना']];
+function deepPane(d, k){ const x = d[k]; return `<p>${esc(lang === 'hi' ? x.hi : x.en)}</p><small>${esc(x.src)}</small>`; }
+function deepHTML(n){
+  const d = G.deep && G.deep[n.id]; if (!d) return '';
+  return `<section class="deep" aria-label="${lang === 'hi' ? 'गहराई से' : 'Go deeper'}"><div class="tabs" role="tablist">${DEEP_TABS.map(([k, en, hi], i) => `<button role="tab" data-tab="${k}" aria-selected="${!i}" class="${i ? '' : 'on'}">${lang === 'hi' ? hi : en}</button>`).join('')}</div><div class="pane" role="tabpanel">${deepPane(d, 'story')}</div></section>`;
+}
 function figureHTML(n){
   const v = G.verses[n.id]; const realm = G.realms.find(r => r.id === n.r);
   const links = [...n.adj].sort((a,b) => other(b,n).k - other(a,n).k);
   const da = n.da && G.deities.images[n.da], cr = !da && n.art && G.credits[n.art];
-  const tn = da && G.deities.tones[da.tone];
   const vx = (n.vx || []).map(a => `<li><div class="tn"><span>${esc(a.text)}</span>${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.label || a.locus)} ↗</a>` : ''}</div>${a.dev ? `<div class="dev">${esc(a.dev)}</div>` : ''}${a.en ? `<p>${esc(a.en)}</p>` : ''}</li>`).join('');
-  return `${da ? `<figure class="art cosmic" style="--t0:${tn[0]};--t1:${tn[1]};--t2:${tn[2]}"><div class="well" id="dImg">${cosmicFig(n.da, n.n + ': ' + da.title, da.tone)}</div><figcaption>${esc(da.title)} · digital art by ${esc(da.user)} on <a class="lk" href="${esc(da.page)}" target="_blank" rel="noopener">Pixabay</a> · ${esc(da.licence)}</figcaption></figure>` : ''}${cr ? `<figure class="art"><img src="art/${esc(n.art)}.jpg" alt="${esc(n.n)} in a painting: ${esc(cr.title)}" loading="lazy"><figcaption>${esc(cr.title)} · ${esc(cr.artist)}${cr.date ? ', ' + esc(cr.date) : ''} · ${esc(cr.licence)}</figcaption></figure>` : da ? '' : '<canvas class="seal" id="sealC" aria-hidden="true"></canvas>'}
+  return `${niche(n, da, cr)}
   <span class="chip"><i style="background:${n.col}"></i>${esc(CAT[n.c][1])} · ${esc(realm ? realm.n : '')}</span>
   <h2>${esc(n.n)}</h2><div class="dev" style="font-size:24px;color:var(--gold)">${esc(n.d)}</div>
   <div class="epi" data-hi="r">${esc(n.e)}</div><p data-hi="r">${esc(n.t)}</p>
+  ${deepHTML(n)}
   ${v ? `<div class="verse"><div class="dev">${esc(v.devanagari)}</div><em>${esc(v.iast)}</em><div data-hi="a">${esc(v.translation)}</div><small>${esc(v.ref)}</small></div>` : ''}
   ${vx ? `<h3>${t('texts')} · ${n.vx.length}</h3><ul class="tx">${vx}</ul>` : ''}
   ${n.nv ? `<h3>${t('namedIn')}</h3><div class="nv">${Object.entries(n.nv).filter(([k]) => TX[k]).map(([k, c]) => `<button data-nv="${k}"><b>${esc(lang === 'hi' ? TX[k].hi : TX[k].t)}</b><span>${c.toLocaleString()} ${t('vv')}</span></button>`).join('')}</div>` : ''}
-  <div class="row"><button class="btn sm" data-act="from">Connect from here</button><button class="btn sm ghost" data-act="ask">Ask about ${esc(n.n)}</button></div>
+  <div class="row"><button class="btn sm" data-act="from">${lang === 'hi' ? 'यहाँ से जोड़ें' : 'Connect from here'}</button><button class="btn sm ghost" data-act="ask">${lang === 'hi' ? `${esc(n.d)} के बारे में पूछें` : `Ask about ${esc(n.n)}`}</button></div>
   <h3>${links.length} ${t(links.length === 1 ? 'cited' : 'citeds')}</h3>
   <ul class="links">${links.map((e, li) => `<li ${li < 24 ? `data-hi="a" data-src="${esc(plain(e))}"` : ''}>${sentence(e, n)}${basisTag(e)}<span class="cite">${esc(e.cite)}</span></li>`).join('')}</ul>`;
 }
@@ -619,6 +685,12 @@ function openFigure(n, fly=true){
   openLeaf(figureHTML(n));
   if ($('#sealC')) liveSeal = seal($('#sealC'), n);
   const di = $('#dImg .cfig'); if (di && !RM) { const w = $('#dImg'); w.onpointermove = e => { const r = w.getBoundingClientRect(), x = (e.clientX - r.left)/r.width*2 - 1, y = (e.clientY - r.top)/r.height*2 - 1; di.style.transform = `rotateY(${x*14}deg) rotateX(${-y*8}deg) scale(1.04)`; }; w.onpointerleave = () => { di.style.transform = ''; }; }
+  const dp = body.querySelector('.deep');
+  if (dp) dp.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => {
+    dp.querySelectorAll('[data-tab]').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-selected', x === b); });
+    const pane = dp.querySelector('.pane'); pane.innerHTML = deepPane(G.deep[n.id], b.dataset.tab);
+    if (!RM) pane.animate([{opacity:0, transform:'translateY(6px)'}, {opacity:1, transform:'none'}], {duration:260, easing:'cubic-bezier(.2,.7,.2,1)'});
+  });
   body.querySelectorAll('[data-nv]').forEach(b => b.onclick = () => { location.hash = 'library'; setTimeout(() => lxNamed(b.dataset.nv, n), 40); });
   body.querySelector('[data-act=from]').onclick = () => { location.hash = 'connect'; setTimeout(() => connectUI(n), 30); };
   body.querySelector('[data-act=ask]').onclick = () => { location.hash = 'ask'; setTimeout(() => askUI(`Who is ${n.n}, and how is ${n.n} connected to the rest of the cosmos?`), 30); };
@@ -660,7 +732,7 @@ function whoHTML(n){
   const realm = G.realms.find(r => r.id === n.r), top = [...n.adj].sort((a, b) => other(b, n).k - other(a, n).k).slice(0, 3);
   return `<div class="whoc" style="--c:${n.col}">${img ? `<img src="${img}" alt="">` : `<span class="wd">${esc([...n.d].slice(0, 2).join(''))}</span>`}
     <div><b>${esc(n.n)}</b> <span class="dev">${esc(n.d)}</span><small>${esc(CAT[n.c][1])}${realm ? ' · ' + esc(realm.n) : ''}</small><em data-hi="r">${esc(n.e)}</em></div></div>
-    <p class="whot" data-hi="r">${esc(shortText(n.t, 280))}</p>
+    <p class="whot" data-hi="r" data-src="${esc(n.t)}">${esc(shortText(n.t, 280))}</p>
     ${top.length ? `<ul class="whol">${top.map(e => `<li data-hi="a" data-src="${esc(plain(e))}">${sentence(e, n)}</li>`).join('')}</ul>` : ''}
     <button class="lk whom" data-go="${esc(n.id)}">Open ${esc(n.n)}'s full card →</button>`;
 }
@@ -783,15 +855,15 @@ function step(i){
   st.ghosts = [];
   focus(prev && st.path ? st.path.nodes : [n], 1300);
   const bar = $('#bar'); bar.classList.add('open');
-  bar.innerHTML = `<div class="meta"><span>${esc(J.j.title)} · stop ${i+1} of ${J.j.steps.length}</span><span class="dots">${J.j.steps.map((_,k) => `<i class="${k<=i?'on':''}"></i>`).join('')}</span></div>
+  bar.innerHTML = `<div class="meta"><span>${esc(L(J.j.title))} · ${lang === 'hi' ? `पड़ाव ${i+1} / ${J.j.steps.length}` : `stop ${i+1} of ${J.j.steps.length}`}</span><span class="dots">${J.j.steps.map((_,k) => `<i class="${k<=i?'on':''}"></i>`).join('')}</span></div>
   <h4>${esc(lang === 'hi' ? n.d : n.n)}<span class="dev">${esc(lang === 'hi' ? n.n : n.d)}</span></h4><p data-hi="r">${esc(s.narration)}</p>
-  <div class="row" style="margin-top:0"><button class="btn sm ghost" id="jp" ${i?'':'disabled'}>Back</button><button class="btn sm" id="jn">${i < J.j.steps.length-1 ? 'Next' : 'Take the quiz'}</button><button class="btn sm ghost" id="jc">Open card</button>${tts ? '<button class="btn sm ghost" id="jl">Listen</button>' : ''}<button class="btn sm ghost" id="jx">End</button></div>`;
+  <div class="row" style="margin-top:0"><button class="btn sm ghost" id="jp" ${i?'':'disabled'}>${lang === 'hi' ? 'पीछे' : 'Back'}</button><button class="btn sm" id="jn">${i < J.j.steps.length-1 ? (lang === 'hi' ? 'आगे' : 'Next') : (lang === 'hi' ? 'प्रश्नोत्तरी' : 'Take the quiz')}</button><button class="btn sm ghost" id="jc">${lang === 'hi' ? 'कार्ड खोलें' : 'Open card'}</button>${tts ? '<button class="btn sm ghost" id="jl">Listen</button>' : ''}<button class="btn sm ghost" id="jx">End</button></div>`;
   hiPass(bar);
   $('#jp').onclick = () => step(i-1);
   $('#jn').onclick = () => i < J.j.steps.length-1 ? step(i+1) : quiz(J.j);
   $('#jc').onclick = () => { openLeaf(figureHTML(n)); if ($('#sealC')) liveSeal = seal($('#sealC'), n); };
   $('#jx').onclick = endJourney;
-  const L = $('#jl'); if (L) L.onclick = () => tts.speak(`${n.n}. ${s.narration}`).catch(() => {});
+  const jl = $('#jl'); if (jl) jl.onclick = () => tts.speak(lang === 'hi' ? `${n.d}। ${L(s.narration)}` : `${n.n}. ${s.narration}`).catch(() => {});
 }
 function endJourney(){ document.body.classList.remove('touring'); $('#bar').classList.remove('open'); st.journey = null; st.path = null; st.sel = null; setFocus(null); home(); location.hash = 'journeys'; }
 let flameRun = null;
@@ -801,7 +873,7 @@ function quiz(j){
   let qi = 0, score = 0;
   function show(){
     const Q = j.quiz[qi]; const order = Q.options.map((_, i) => i); for (let i = order.length - 1; i > 0; i--) { const k = Math.random()*(i+1) | 0; [order[i], order[k]] = [order[k], order[i]]; }
-    $('#quizIn').innerHTML = `<div class="prog">${esc(j.title)} · question ${qi+1} of ${j.quiz.length}</div><h2 class="q" data-hi="r">${esc(Q.q)}</h2><div class="opts">${order.map(i => `<button data-i="${i}" data-hi="r">${esc(Q.options[i])}</button>`).join('')}</div>`; hiPass($('#quizIn'));
+    $('#quizIn').innerHTML = `<div class="prog">${esc(L(j.title))} · ${lang === 'hi' ? `प्रश्न ${qi+1} / ${j.quiz.length}` : `question ${qi+1} of ${j.quiz.length}`}</div><h2 class="q" data-hi="r">${esc(Q.q)}</h2><div class="opts">${order.map(i => `<button data-i="${i}" data-hi="r">${esc(Q.options[i])}</button>`).join('')}</div>`; hiPass($('#quizIn'));
     $('#quizIn').querySelectorAll('button').forEach(b => b.onclick = () => {
       const ok = +b.dataset.i === Q.answer; if (ok) score++; ok ? Sound.bell(660, .1) : Sound.thud();
       $('#quizIn').querySelectorAll('button').forEach(x => { x.disabled = true; if (+x.dataset.i === Q.answer) x.classList.add('ok'); });
@@ -812,8 +884,8 @@ function quiz(j){
   }
   function result(){
     const frac = score / j.quiz.length; const prevBest = store.best[j.id] ?? -1; if (score > prevBest) { store.best[j.id] = score; save(); }
-    const verdict = frac === 1 ? 'Agni-parīkṣā passed. Every answer true as fire.' : frac >= .5 ? 'The fire burns bright. A little more wandering and it will blaze.' : 'Embers glow. Walk the journey again and fan them.';
-    $('#quizIn').innerHTML = `<div class="big num">${score}<span style="font-size:.4em">/${j.quiz.length}</span></div><div class="verdict">${verdict}</div><div class="row" style="justify-content:center"><button class="btn" id="qa">Another journey</button><button class="btn ghost" id="qr">Walk it again</button></div>`;
+    const verdict = lang === 'hi' ? (frac === 1 ? 'अग्नि-परीक्षा पार। हर उत्तर अग्नि-सा सच्चा।' : frac >= .5 ? 'अग्नि प्रज्वलित है। थोड़ा और भ्रमण करें, तो यह धधक उठेगी।' : 'अंगारे सुलग रहे हैं। यात्रा फिर करें और इन्हें हवा दें।') : frac === 1 ? 'Agni-parīkṣā passed. Every answer true as fire.' : frac >= .5 ? 'The fire burns bright. A little more wandering and it will blaze.' : 'Embers glow. Walk the journey again and fan them.';
+    $('#quizIn').innerHTML = `<div class="big num">${score}<span style="font-size:.4em">/${j.quiz.length}</span></div><div class="verdict">${verdict}</div><div class="row" style="justify-content:center"><button class="btn" id="qa">${lang === 'hi' ? 'दूसरी यात्रा' : 'Another journey'}</button><button class="btn ghost" id="qr">${lang === 'hi' ? 'फिर से चलें' : 'Walk it again'}</button></div>`;
     if (flameRun) flameRun.stop(); flameRun = flames($('#flames'), frac);
     $('#qa').onclick = () => { closeQuiz(); endJourney(); };
     $('#qr').onclick = () => { closeQuiz(); st.journey = {j, i:0}; step(0); };
@@ -842,16 +914,19 @@ function flames(canvas, frac){
 }
 
 /*@include js/library.js*/
+/*@include js/wonders.js*/
 
 /* ---------- ask the guide (grounded agent) ---------- */
-const SUGG = ['How is Hanumān connected to Bhīma?', 'Who is Kālī?', 'What links Rāvaṇa and Śiśupāla?', 'Who taught Arjuna?', 'How is Gaṅgā related to Bhīṣma?'];
+const SUGG_EN = ['How is Hanumān connected to Bhīma?', 'Who is Kālī?', 'What links Rāvaṇa and Śiśupāla?', 'Who taught Arjuna?', 'Who killed Rāvaṇa?', 'Where is Gārgī named?'];
+const SUGG_HI = ['हनुमान और भीम कैसे जुड़े हैं?', 'काली कौन हैं?', 'रावण और शिशुपाल में क्या सम्बन्ध है?', 'अर्जुन और द्रोण', 'गंगा और भीष्म'];
+const SUGG = () => lang === 'hi' ? SUGG_HI : SUGG_EN;
 let sample = null, askCtl = null;
 function askUI(prefill){
   st.sel = null; setFocus(null);
   openLeaf(`<h2 style="margin-top:56px">${t('aT')}</h2><p class="empty">${t('aP')}</p>
-  <textarea id="aq" aria-label="Your question" placeholder="How is Hanumān connected to Bhīma?">${prefill ? esc(prefill) : ''}</textarea>
+  <textarea id="aq" aria-label="Your question" placeholder="${lang === 'hi' ? 'हनुमान और भीम कैसे जुड़े हैं?' : 'How is Hanumān connected to Bhīma?'}">${prefill ? esc(prefill) : ''}</textarea>
   <div class="row"><button class="btn" id="ago">${t('ask')}</button></div>
-  <div class="sugg">${SUGG.map(s => `<button>${esc(s)}</button>`).join('')}</div>
+  <div class="sugg">${SUGG().map(s => `<button>${esc(s)}</button>`).join('')}</div>
   <svg class="strings" id="strings" viewBox="0 0 400 70" preserveAspectRatio="none" aria-hidden="true"></svg>
   <div class="ans" id="ans" aria-live="polite"></div>`);
   body.querySelectorAll('.sugg button').forEach(b => b.onclick = () => { $('#aq').value = b.textContent; ask(); });
@@ -876,7 +951,7 @@ const TOOLS = {
 };
 const SYS = `You are the guide of Brahmāṇḍa, a cosmos of Hindu figures. Answer ONLY from tool results. Use tools: search_figures to resolve names to ids, get_figure for details, find_path to connect two figures. Every factual sentence must end with the edge ids it rests on in square brackets, like [e12] or [e12, e40]. If the tools do not support a claim, say it is not in this cosmos. Plain, warm English for all ages, 2–6 short sentences. No markdown headings, no lists.`;
 async function ask(){
-  const q = $('#aq').value.trim(); if (!q) return; const out = $('#ans'); out.innerHTML = '<p class="empty">Listening to the strings…</p>'; strings(true);
+  const q = $('#aq').value.trim(); if (!q) return; const out = $('#ans'); out.innerHTML = `<p class="empty">${lang === 'hi' ? 'तार सुन रहे हैं…' : 'Listening to the strings…'}</p>`; strings(true);
   if (askCtl) askCtl.abort(); askCtl = new AbortController();
   let text = null;
   if (sample) {
@@ -897,8 +972,9 @@ async function ask(){
 function renderAnswer(text, streaming){
   const out = $('#ans'); if (!out) return;
   const paras = String(text).split(/\n{2,}/).map(p => {
+    const intro = p.startsWith('§'); if (intro) p = p.slice(1);
     let ok = true; const html = esc(p).replace(/\[((?:e\d+[,\s]*)+)\]/g, (m, ids) => ids.split(/[,\s]+/).filter(Boolean).map(id => { const e = E[+id.slice(1)]; return e ? `<button class="cc" data-e="${e.i}" title="Show this link on the map">${esc(e.cite.length > 34 ? e.cite.slice(0, 32) + '…' : e.cite)}</button>` : ''; }).join(''));
-    const cited = /\[e\d+/.test(p); const nf = !streaming && !cited && p.length > 40 && !/not in this cosmos|isn't in this cosmos|not in the cosmos/i.test(p);
+    const cited = intro || /\[e\d+/.test(p); const nf = !streaming && !cited && p.length > 40 && !/not in this cosmos|isn't in this cosmos|not in the cosmos|no cited link|इस ब्रह्माण्ड|प्रमाणित कड़ी/i.test(p);
     return `<p>${html}${nf ? ' <span class="nf">(not from a cited link)</span>' : ''}</p>`;
   });
   out.innerHTML = paras.join('');
@@ -907,6 +983,14 @@ function renderAnswer(text, streaming){
 /* whole-word match */
 const words = s => ' ' + s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
 function mentions(q){
+  if (/[\u0900-\u097F]/.test(q)) {   // a question typed in Devanāgarī: match the Devanāgarī names
+    const V = x => x.replace(/\u094D(?=\s|$|[^\u0900-\u097F])/g, ''), qv = V(q);
+    const hits = N.filter(n => n.d && n.d.length > 1 && qv.includes(V(n.d))).map(n => [qv.indexOf(V(n.d)), V(n.d).length, n]);
+    hits.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
+    const out = [], taken = [];
+    for (const [at, len, n] of hits) { if (taken.some(([a, b]) => a <= at && at + len <= b)) continue; taken.push([at, at + len]); out.push(n); }
+    if (out.length) return out;
+  }
   const Q = words(q), hits = [];
   for (const n of N) { let at = -1, len = 0; for (const k of n.m) { const i = Q.indexOf(k); if (i < 0) continue; if (at < 0 || i < at) at = i; len = Math.max(len, k.length); } if (at >= 0) hits.push([at, len, n]); }
   hits.sort((a,b) => a[0]-b[0] || b[1]-a[1]);
@@ -914,13 +998,53 @@ function mentions(q){
   for (const [at, len, n] of hits) { if (taken.some(([a,b]) => a <= at && at+len <= b)) continue; taken.push([at, at+len]); out.push(n); }
   return out;
 }
+/* the offline guide: understands a few kinds of question and answers only from cited links */
+const INTENTS = [
+  {k:/\b(taught|teach|teacher|guru|mentor|learn(?:ed|t)? from)\b/, to:/teach|guru|is the teacher|initiates|gives the mantra|instructs/, from:/disciple of|pupil of|is taught by/},
+  {k:/\b(kill|killed|slay|slew|slain|defeat|defeated|destroy|destroyed|end(?:ed)?)\b/, to:/slays|kills|beheads|burns|destroys|crushes|breaks the thigh|brings down|cuts off|digests|impales/},
+  {k:/\b(father|mother|parent|son|daughter|child|children|born)\b/, to:/father|mother|son of|daughter of|is born|foster/, from:/father|mother|son of|daughter of|foster/},
+  {k:/\b(wife|husband|consort|married|marry|spouse|beloved)\b/, to:/husband|wife|consort|married|marries|beloved|queen of/, from:/husband|wife|consort|married|marries|beloved|queen of/},
+  {k:/\b(brother|sister|sibling|twin)\b/, to:/brother|sister|sibling|twin/, from:/brother|sister|sibling|twin/},
+  {k:/\b(curse|cursed)\b/, to:/curse/, from:/curse/},
+  {k:/\b(weapon|bow|discus|spear|mace|conch|trident|thunderbolt)\b/, to:/gives .*to|is the bow of|is the weapon of|is the discus of|wields|is wielded by|is the mace of|is the conch of/, from:/gives|wielded|bow of|weapon of|discus of|mace of|conch of/},
+  {k:/\b(ride|rides|mount|vehicle|vahana)\b/, to:/rides|carries|is the mount/, from:/rides|carries|is the mount/},
+  {k:/\b(avatar|avatara|incarnation|descent|form)\b/, to:/descends as|is a descent|is a form|is the .*form of|is born again|reborn/, from:/descends as|is a descent|is a form|form of|reborn|counted a descent/}
+];
+let HI_SYNC = null; hiDict().then(d => { HI_SYNC = d; });
+const L = s => (lang === 'hi' && HI_SYNC && HI_SYNC[s]) || s;
+const nm = n => lang === 'hi' ? n.d : n.n;
+const line = e => `${L(plain(e))} [e${e.i}].`;
 function offline(q){
+  const hi = lang === 'hi';
   const found = mentions(q);
-  if (found.length >= 2) { const [a,b] = found; const r = findThread(a, b, true) || findThread(a, b, false); if (!r) return `${a.n} and ${b.n} are not connected in this cosmos.`;
-    return `${a.n} and ${b.n} are ${r.main.edges.length} link${r.main.edges.length>1?'s':''} apart.\n\n` + r.main.edges.map(e => `${plain(e)} [e${e.i}].`).join('\n\n'); }
-  if (found.length === 1) { const n = found[0]; return `${n.n} (${n.d}): ${n.e}. ${n.t}\n\n` + n.adj.slice(0, 4).map(e => `${plain(e)} [e${e.i}].`).join('\n\n'); }
-  return 'I could not find a figure from this cosmos in that question. Try a name like Hanumān, Kālī or Vyāsa.';
+  if (found.length >= 2) {
+    const [a, b] = found; const r = findThread(a, b, true) || findThread(a, b, false);
+    if (!r) return hi ? `इस ब्रह्माण्ड में ${a.d} और ${b.d} जुड़े नहीं हैं।` : `${a.n} and ${b.n} are not connected in this cosmos.`;
+    const k = r.main.edges.length;
+    let out = (hi ? `${a.d} और ${b.d} के बीच ${k} कड़ी${k > 1 ? 'याँ हैं' : ' है'}।` : `${a.n} and ${b.n} are ${k} link${k > 1 ? 's' : ''} apart.`) + '\n\n' + r.main.edges.map(line).join('\n\n');
+    const nb = x => new Map(x.adj.map(e => [other(e, x), e]));
+    const A = nb(a), B = nb(b), both = [...A.keys()].filter(m => B.has(m) && m !== a && m !== b).slice(0, 3);
+    if (both.length && k > 1) out += '\n\n' + (hi ? 'दोनों जुड़े हैं: ' : 'Both are also linked to ') + both.map(m => `${nm(m)} [e${A.get(m).i}, e${B.get(m).i}]`).join(hi ? ', ' : ', ') + '.';
+    return out;
+  }
+  if (found.length === 1) {
+    const n = found[0], Q = words(q);
+    const it = INTENTS.find(x => x.k.test(Q));
+    if (it) {
+      const hits = n.adj.filter(e => e.b === n ? it.to.test(e.rel) : (it.from || it.to).test(e.rel)).slice(0, 6);
+      if (hits.length) return hits.map(line).join('\n\n');
+      return hi ? `${n.d} के बारे में इस प्रश्न के लिए इस ब्रह्माण्ड में कोई प्रमाणित कड़ी नहीं है।` : `There is no cited link in this cosmos that answers that about ${n.n}.`;
+    }
+    if (/\b(text|texts|scripture|book|books|where|appear|appears|named|verse|verses)\b/.test(Q) && n.nv) {
+      const tx = Object.entries(n.nv).filter(([k]) => TX[k]).sort((x, y) => y[1] - x[1]).slice(0, 5);
+      return '§' + (hi ? `${n.d} का नाम ग्रंथालय में आता है: ` : `${n.n} is named in the Library in `) + tx.map(([k, c]) => `${hi ? TX[k].hi : TX[k].t} (${c.toLocaleString()})`).join(', ') + '.\n\n' + n.adj.filter(e => e.text).slice(0, 3).map(line).join('\n\n');
+    }
+    const head = '§' + (hi ? `${n.d} (${n.n}): ${L(n.e)}। ${L(n.t)}` : `${n.n} (${n.d}): ${n.e}. ${n.t}`);
+    return head + '\n\n' + [...n.adj].sort((x, y) => other(y, n).k - other(x, n).k).slice(0, 5).map(line).join('\n\n');
+  }
+  return hi ? 'इस प्रश्न में मुझे इस ब्रह्माण्ड का कोई पात्र नहीं मिला। हनुमान, काली या व्यास जैसा कोई नाम लिखकर देखें।' : 'I could not find a figure from this cosmos in that question. Try a name like Hanumān, Kālī or Vyāsa.';
 }
+
 
 
 /* ---------- router ---------- */
@@ -929,15 +1053,17 @@ function enterNow(){ if (sg.live) closeSaga(); else if (st.intro === 'egg') burs
 function route(){
   closeMoment();
   const h = (location.hash || '#explore').slice(1);
-  const mode = ['cosmos','explore','connect','journeys','library','ask'].includes(h) ? h : 'explore';
+  const mode = ['cosmos','explore','connect','journeys','library','wonders','ask'].includes(h) ? h : 'explore';
   st.mode = mode; markDoors();
   if (mode !== 'library') lxClose();
+  if (mode !== 'wonders') wxClose();
   if (mode === 'cosmos') { if (st.intro !== 'egg') openSaga(); return; }
   if (sg.live && sagaEl.classList.contains('again')) closeSaga();
   if (mode !== 'explore' && st.intro === 'egg') enterNow();
   if (mode === 'connect') { st.path = null; connectUI(); }
   else if (mode === 'journeys') { if (!st.journey) journeysUI(); }
   else if (mode === 'library') libraryUI();
+  else if (mode === 'wonders') wxOpen();
   else if (mode === 'ask') askUI();
   else if (!st.sel) { leaf.classList.remove('open'); }
 }
@@ -949,14 +1075,14 @@ let resizeT = 0; addEventListener('resize', () => { clearTimeout(resizeT); resiz
 
 /* ---------- Hindi / English for the page's own words ---------- */
 const T = {
-  en: {explore:'Explore', connect:'Connect', journeys:'Journeys', library:'Library', ask:'Ask', cosmos:'Sky', chart:'Chart', story:'Cosmos', enter:'Sound the ḍamaru', enterJ:'Begin a journey',
+  en: {explore:'Explore', connect:'Connect', journeys:'Journeys', library:'Library', wonders:'Wonders', ask:'Ask', cosmos:'Sky', chart:'Chart', story:'Cosmos', enter:'Sound the ḍamaru', enterJ:'Begin a journey',
        hint:'Drag to wander, scroll to zoom, tap a star to meet it.', find:'Find a god, sage, hero or demon', beings:'beings', links:'cited links', scripture:'from scripture', houses:'houses', jn:'journeys', texts:'In the Sacred Texts', cited:'cited link', citeds:'cited links', namedIn:'Named in the Sacred Texts', vv:'verses',
        cT:'Connect two figures', cP:'Pick any two. The red cord follows the shortest chain of cited links between them.', cFrom:'From', cTo:'To', cFo:'Through figures only (skip scriptures as stepping stones)', cGo:'Find the thread', cSur:'Surprise me',
        aT:'Ask the cosmos', aP:"The guide answers only from the cited links in this cosmos and shows its sources. If a link isn't here, it says so.",
        mT:'Where their stories meet', mNone:'They share no figure, scripture or text directly; the cord above is the closest thread.', mFig:'Both are linked to', mBook:'Both appear in', mLib:'Named together in the library',
        mNote:'Found by name: a name can also mean someone else, as Rāma can be Paraśurāma or Balarāma, and lakṣmī can simply mean fortune.',
        intro:(f, r) => `A living cosmos of ${f} gods, goddesses, sages, heroes and demons, joined by ${r} links that each name the scripture they come from.`},
-  hi: {explore:'अन्वेषण', connect:'संबंध', journeys:'यात्राएँ', library:'ग्रंथालय', ask:'पूछें', cosmos:'आकाश', chart:'कुंडली', story:'ब्रह्माण्ड', enter:'डमरू बजाएँ', enterJ:'यात्रा आरंभ करें',
+  hi: {explore:'अन्वेषण', connect:'संबंध', journeys:'यात्राएँ', library:'ग्रंथालय', wonders:'अद्भुत', ask:'पूछें', cosmos:'आकाश', chart:'कुंडली', story:'ब्रह्माण्ड', enter:'डमरू बजाएँ', enterJ:'यात्रा आरंभ करें',
        hint:'घूमने के लिए खींचें, पास जाने के लिए स्क्रॉल करें, किसी तारे को छूकर उससे मिलें।', find:'किसी देवता, ऋषि, वीर या असुर को खोजें', beings:'प्राणी', links:'प्रमाणित संबंध', scripture:'शास्त्रों से', houses:'भाव', jn:'यात्राएँ', texts:'पवित्र ग्रंथों में', cited:'प्रमाणित संबंध', citeds:'प्रमाणित संबंध', namedIn:'पवित्र ग्रंथों में नाम', vv:'श्लोक',
        cT:'दो पात्रों को जोड़ें', cP:'कोई भी दो चुनें। लाल डोर उनके बीच प्रमाणित संबंधों की सबसे छोटी कड़ी दिखाती है।', cFrom:'से', cTo:'तक', cFo:'केवल पात्रों के माध्यम से (ग्रंथों को सीढ़ी न बनाएँ)', cGo:'डोर खोजें', cSur:'कुछ भी चुनें',
        aT:'ब्रह्माण्ड से पूछें', aP:'मार्गदर्शक केवल इस ब्रह्माण्ड के प्रमाणित संबंधों से उत्तर देता है और स्रोत बताता है। संबंध न हो तो यही कहता है।',
@@ -991,6 +1117,13 @@ let seen = false; try { seen = sessionStorage.getItem('brahmanda.seen') === '1';
 if (location.hash !== '#cosmos' && (seen || (location.hash && location.hash !== '#explore'))) enterNow();
 route();
 requestAnimationFrame(frame);
+/* read-aloud with the browser's own voices; the page's Claude voice replaces it where available */
+if ('speechSynthesis' in window) tts = {speak: text => new Promise(res => {
+  const u = new SpeechSynthesisUtterance(text), hi = /[\u0900-\u097F]/.test(text);
+  u.lang = hi ? 'hi-IN' : 'en-IN'; u.rate = .92;
+  const v = speechSynthesis.getVoices().find(v => v.lang.startsWith(hi ? 'hi' : 'en-IN')) ; if (v) u.voice = v;
+  u.onend = u.onerror = res; speechSynthesis.cancel(); speechSynthesis.speak(u);
+})};
 if (window.claude && claude.use) {
   claude.use('sample').then(s => { sample = s; }).catch(() => {});
   claude.use('tts').then(t => { tts = t; if (st.journey) step(st.journey.i); }).catch(() => {});

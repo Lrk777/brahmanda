@@ -66,3 +66,12 @@ open dist/index.html
 - The `library` stage splits each text into one file per book (`dist/lib/`, loaded only when opened) and tags every verse with the figures it names, so cards show "named in N verses" and the reader links names back to the cosmos. It also writes `dist/lib/who/<0-15>.json` (where each figure is named, as book/chapter/verse, in 16 shards by id), so Connect can show the verses that name two figures at once without downloading whole texts.
 - The **Cosmos** story (`site/js/saga.js`) is seven scroll scenes: Sadāśiva and the tāṇḍava, the fourteen Māheśvara Sūtras, Brahmā and the Vedas, a day of Brahmā (Gītā 8.17), Viṣṇu the keeper (Gītā 4.7), the Viśvarūpa (Gītā 11.12) and the Trimūrti (Maitrī Upaniṣad 5.2). It eases between scenes, can play itself, and reopens from the Cosmos door.
 - Hindi: the interface, shelves and blurbs are written in Hindi; card text, journeys, quizzes and verse translations are translated on request through the page's Claude access, when the host offers it.
+
+## v4 additions: every feature works offline
+
+- **Hindi without an AI service.** `pipeline/hindi.py` builds `dist/lib/hi.json` from `data/raw/hi/` (figure epithets and descriptions, 546 relation templates with `{a}`/`{b}` slots and an optional text-object form, journey and quiz strings, key-verse translations). The build fails if any string the page can show has no Hindi. The page uses the dictionary first, then the browser's on-device translator, then Claude where available.
+- **Ask offline.** A deterministic answerer resolves names in Latin or Devanāgarī, detects the question type (teacher, slayer, parent, spouse, curse, weapon, avatāra, where-named) and answers only from matching cited edges.
+- **Narration offline** through the Web Speech API when Claude's voice is not available.
+- **Deep entries** (`data/raw/deep.json`): Story, Meaning, Form and Worship tabs, cited, in English and Hindi, for 16 central figures.
+- **Wonders** (`site/js/wonders.js`): the Daśāvatāra scroll with particle-formed names, a live Kāla clock placing today in Brahmā's life (Viṣṇu Purāṇa 1.3, Sūrya Siddhānta 1.13–23), and the 44-term Kośa glossary (`data/raw/kosha.tsv`).
+- **One portrait frame** for cosmic art, paintings and drawn seals, tinted in each deity's colours.

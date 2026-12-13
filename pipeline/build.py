@@ -21,7 +21,7 @@ import time
 from collections import Counter
 from pathlib import Path
 
-from . import extract, layout, library, transform, validate, xref
+from . import extract, hindi, layout, library, transform, validate, xref
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW, SITE, DIST, ART = ROOT / "data" / "raw", ROOT / "site", ROOT / "dist", ROOT / "assets" / "art"
@@ -157,6 +157,24 @@ def main(argv=None) -> int:
     graph = build_graph(src, snap)
     graph["stats"]["visvarupa_relations"] = len(imported)
     graph["shelves"], named = library.build(graph["nodes"], DIST / "lib")
+    gaps = hindi.missing(graph)
+    if gaps:
+        print(f"\nQuality gate FAILED: {len(gaps)} strings have no Hindi, e.g. {gaps[:3]}")
+        return 1
+    graph["stats"]["hindi_strings"] = hindi.build(graph, DIST / "lib")
+    deep = json.loads((ROOT / "data" / "raw" / "deep.json").read_text(encoding="utf-8"))
+    ids = {n["id"] for n in graph["nodes"]}
+    bad = [f"{i}.{t}" for i, tabs in deep.items() for t in ("story", "meaning", "form", "worship")
+           if i not in ids or not all(tabs.get(t, {}).get(k) for k in ("en", "hi", "src"))]
+    if bad:
+        print(f"\nQuality gate FAILED: deep entries incomplete: {bad[:5]}")
+        return 1
+    graph["deep"] = deep
+    kosha = [l.split("\t") for l in (ROOT / "data" / "raw" / "kosha.tsv").read_text(encoding="utf-8").splitlines() if l.strip()]
+    if any(len(r) != 4 or not all(r) for r in kosha):
+        print("\nQuality gate FAILED: a kośa row is incomplete")
+        return 1
+    graph["kosha"] = kosha
     for n in graph["nodes"]:
         if n["id"] in named:
             n["nv"] = named[n["id"]]

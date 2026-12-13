@@ -40,6 +40,10 @@ html,body{margin:0;height:100%;background:#050302;overflow:hidden}
 .leave[hidden]{display:none}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.minute{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-bottom:8px}
+.minute>div{border:1px solid rgba(255,197,107,.35);border-radius:8px;padding:12px 14px}
+.minute b{color:#ffc56b;text-transform:uppercase;letter-spacing:.12em;font-size:12px}
+.minute p{margin:6px 0 0;line-height:1.55}
 </style>
 </head>
 <body>
@@ -62,6 +66,14 @@ function atelier(){
   const cats = Object.entries(ST.by_category).sort((a,b) => b[1]-a[1]);
   $('#scr').innerHTML = `<h1>brahmāṇḍa :: engineering console</h1><p class="dim">build v${esc(G.version)} · ${esc(G.built)} · pipeline ran in ${G.build_ms} ms · ${G.checks.filter(c=>c.passed).length}/${G.checks.length} quality checks passed</p>
   <div class="kpis num"><div><b>${ST.figures}</b>figures</div><div><b>${ST.relations}</b>cited relations</div><div><b>${ST.citation_sources}</b>distinct citations</div><div><b>${Math.round(ST.text_relations/ST.relations*100)}%</b>from named texts</div><div><b>${ST.visvarupa_matched}</b>figures matched in viśvarūpa</div><div><b>${ST.visvarupa_relations}</b>verse-cited ties imported</div><div><b>${ST.library_texts}</b>full texts</div><div><b>${(ST.library_verses||0).toLocaleString()}</b>library verses</div><div><b>${ST.figures_named_in_texts}</b>figures tagged in verses</div><div><b>${ST.paintings}</b>public-domain paintings</div><div><b>${ST.diameter}</b>graph diameter</div><div><b>${ST.mean_path}</b>mean hops</div></div>
+  <h2>00 in one minute</h2>
+  <div class="minute">
+   <div><b>problem</b><p>Hindu stories are spread across epics, Purāṇas and Upaniṣads, and the links between figures (Hanumān and Bhīma are brothers; Jaya and Vijaya return as Rāvaṇa and Śiśupāla) are mostly told from memory, without sources. Most sites that map them cite nothing.</p></div>
+   <div><b>approach</b><p>Treat it as a data product. Curate figures and relations as typed records, ingest a verse corpus over MCP, resolve entities across sources, gate every build on ${G.checks.length} quality checks and ${G.tests || 0} tests, and ship a static site where every edge carries its citation.</p></div>
+   <div><b>numbers</b><p>${ST.figures} figures · ${ST.relations} cited relations · ${(ST.library_verses || 0).toLocaleString('en-US')} verses in ${ST.library_texts || 0} texts · ${(ST.hindi_strings || 0).toLocaleString('en-US')} Hindi strings, 100% coverage enforced at build · ${Math.round(ST.text_relations/ST.relations*100)}% of edges from named texts.</p></div>
+   <div><b>hard decision</b><p>No LLM at runtime is required. The AI guide is a GraphRAG agent when model access exists, but Hindi, Ask and narration all degrade to deterministic layers (a build-time dictionary, an intent-matching graph answerer, the browser's speech engine), so the public GitHub Pages build has every feature and nothing can hallucinate a source.</p></div>
+   <div><b>next</b><p>Move the graph into a queryable store (DuckDB or SQLite-WASM), add embedding search over the verse corpus, and measure the guide with an eval set of questions that have known cited answers.</p></div>
+  </div>
   <h2>01 architecture</h2>
   <svg class="flow" viewBox="0 0 1000 250" role="img" aria-label="Pipeline from sources to app">
    <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#ffc56b"/></marker></defs>
@@ -81,8 +93,12 @@ function atelier(){
   </div>
   <h2>05 dataset</h2>
   <table><tr><th>category</th><th>figures</th></tr>${cats.map(([c,v]) => `<tr><td>${esc(CAT[c][1])}</td><td class="num">${v}</td></tr>`).join('')}<tr><td>relations from named texts / tradition</td><td class="num">${ST.text_relations} / ${ST.tradition_relations}</td></tr><tr><td>sacred texts cross-referenced</td><td class="num">${ST.texts}</td></tr><tr><td>journeys · quiz items · key verses</td><td class="num">${ST.journeys} · ${ST.quiz_items} · ${ST.verses}</td></tr></table>
-  <h2>06 ai guide · graphrag agent</h2>
-  <p>Claude gets four browser-side tools over this graph. Its answer must cite edge ids, and the client checks each id against the graph, renders valid ones as source chips and flags uncited sentences. Without model access it falls back to a deterministic path-and-template answer.</p>
+  <h2>06 ai guide · graphrag agent, with offline fallbacks</h2>
+  <p>Claude gets four browser-side tools over this graph. Its answer must cite edge ids, and the client checks each id against the graph, renders valid ones as source chips and flags uncited sentences. Without model access (GitHub Pages) a deterministic answerer takes over: it resolves names in Latin or Devanāgarī, detects the question type (teacher, slayer, parent, spouse, curse, weapon, avatāra, where-named) and answers only from matching cited edges, in English or Hindi.</p>
+  <table><tr><th>feature</th><th>layer 1</th><th>layer 2</th><th>layer 3</th></tr>
+   <tr><td>hindi</td><td>build-time dictionary, ${(ST.hindi_strings || 0).toLocaleString('en-US')} strings, gate fails on any gap</td><td>browser on-device translator</td><td>claude sample()</td></tr>
+   <tr><td>ask</td><td>claude tool-use agent</td><td>intent + path answerer over cited edges</td><td>—</td></tr>
+   <tr><td>narration</td><td>claude tts</td><td>web speech api (hi-IN / en-IN)</td><td>—</td></tr></table>
   <pre>${TOOLS.map(k => `tool ${k}()`).join('\n')}
 
 system: "answer only from tool results; end each factual sentence with [e###]"

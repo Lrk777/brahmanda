@@ -101,7 +101,7 @@ async function lxRead(id, bi, ci){
   const hiKey = `${id}-${bi}-${ci}`, hiT = LX.hi[hiKey];
   lxPaint(`<article class="reader"><header><div class="pdev">${esc(t.hi)}</div><h1>${esc(hiName(cname))}</h1><div class="epi">${esc(lang === 'hi' ? t.hi : t.t)} · ${esc(hiName(b.n))} · ${ch.v.length} ${esc(lxt('ofv'))}</div>
     ${hasEn ? '' : `<p class="empty">${esc(lxt('noTr'))}</p>`}
-    ${hasEn && sample && lang === 'hi' && !hiT ? `<button class="btn sm" id="lxHi">${esc(lxt('toHi'))}</button>` : ''}</header>
+    ${hasEn && canTranslate() && lang === 'hi' && !hiT ? `<button class="btn sm" id="lxHi">${esc(lxt('toHi'))}</button>` : ''}</header>
     <ol class="vr2">${ch.v.map((v, i) => `<li class="rise"><div class="loc">${esc(v[0])}${v[4] ? ` · ${esc(v[4])}` : ''}</div>${v[1] ? `<div class="dev">${esc(v[1]).replace(/\n/g, '<br>')}</div>` : ''}${v[2] ? `<em>${esc(v[2])}</em>` : ''}${hiT && hiT[i] ? `<p class="hi">${esc(hiT[i])}</p>` : ''}${v[3] ? `<p>${esc(v[3])}</p>` : ''}${v[5] ? `<div class="who">${v[5].filter(x => byId[x]).map(x => `<a data-go="${x}" href="#explore">${esc(lang === 'hi' ? byId[x].d : byId[x].n)}</a>`).join('')}</div>` : ''}</li>`).join('')}</ol>
     ${t.tr.length ? `<p class="cred">${esc(lxt('tr'))}: ${t.tr.map(esc).join(', ')} · ${esc(t.src)}</p>` : `<p class="cred">${esc(lxt('src'))}: ${esc(t.src)}</p>`}${nav}</article>`);
   const people = [...new Set(ch.v.flatMap(v => v[5] || []))].map(x => byId[x]).filter(Boolean);
@@ -130,11 +130,33 @@ async function lxNamed(id, n){
   lxPaint(`<article class="reader"><header><div class="pdev">${esc(n.d)}</div><h1>${esc(n.n)}</h1><div class="epi">${esc(lang === 'hi' ? t.hi : t.t)} · ${(n.nv[id] || 0).toLocaleString()} ${esc(lxt('ofv'))}</div></header>
   <ol class="vr2">${hits.map(([bi, ci, cn, v]) => `<li class="rise"><div class="loc"><button class="lk" data-ch="${bi}.${ci}">${esc(hiName(t.books[bi].n))} · ${esc(hiName(cn))} · ${esc(v[0])}</button></div>${v[1] ? `<div class="dev">${esc(v[1])}</div>` : ''}${v[3] ? `<p>${esc(v[3]).replace(new RegExp(`(${n.n.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[.*+?^${}()|[\]\\]/g, '')})`, 'gi'), '<mark>$1</mark>')}</p>` : ''}</li>`).join('')}</ol></article>`);
 }
-/* on-demand Hindi through the page's Claude access, cached per session */
+/* Hindi, in order: the built-in dictionary (every figure, link, journey, quiz and key verse),
+   then the browser's own on-device translator, then the page's Claude access where it has one */
 const HI_CACHE = new Map();
+let HI_DICT = null, hiDev = null;
+const hiDict = () => HI_DICT || (HI_DICT = fetch('lib/hi.json').then(r => r.ok ? r.json() : {}).catch(() => ({})));
+const hasDevice = () => typeof self !== 'undefined' && 'Translator' in self;
+const canTranslate = () => !!sample || hasDevice();
+async function deviceHi(lines){
+  try {
+    if (!hiDev) hiDev = self.Translator.create({sourceLanguage:'en', targetLanguage:'hi'});
+    const tr = await hiDev; const out = [];
+    for (const l of lines) out.push(l ? await tr.translate(l) : '');
+    return out;
+  } catch (e) { hiDev = null; return null; }
+}
 async function translateHi(lines){
-  if (!sample) return null;
   const key = lines.join('␞'); if (HI_CACHE.has(key)) return HI_CACHE.get(key);
+  const D = await hiDict();
+  const out = lines.map(l => D[l] || D[l.replace(/…$/, '')] || '');
+  const todo = lines.map((l, i) => l && !out[i] ? i : -1).filter(i => i >= 0);
+  if (todo.length) {
+    const rest = hasDevice() ? await deviceHi(todo.map(i => lines[i])) : sample ? await claudeHi(todo.map(i => lines[i])) : null;
+    if (rest) todo.forEach((i, k) => { out[i] = rest[k] || ''; });
+  }
+  HI_CACHE.set(key, out); return out;
+}
+async function claudeHi(lines){
   const out = [];
   for (let i = 0; i < lines.length; i += 25) {
     const part = lines.slice(i, i + 25);
@@ -144,13 +166,13 @@ async function translateHi(lines){
       part.forEach((_, k) => out.push(part[k] ? (got[k+1] || '') : ''));
     } catch (e) { if (e && e.code === 'not_granted') sample = null; return out.length ? out.concat(Array(lines.length - out.length).fill('')) : null; }
   }
-  HI_CACHE.set(key, out); return out;
+  return out;
 }
 function libraryUI(){ st.sel = null; setFocus(null); st.path = null; lxHome(); }
 
 /* Hindi for generated text: [data-hi="r"] is replaced, [data-hi="a"] gets a Hindi line beneath (keeps its links) */
 async function hiPass(root){
-  if (lang !== 'hi' || !sample || !root) return;
+  if (lang !== 'hi' || !root) return;
   const els = [...root.querySelectorAll('[data-hi]')].filter(e => !e.dataset.hidone && (e.dataset.src || e.textContent).trim());
   if (!els.length) return;
   root.classList.add('hi-busy');

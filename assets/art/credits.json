@@ -114,35 +114,35 @@
  "draupadi-sudeshna": {
   "title": "Draupadi and Sudheshna",
   "artist": "Raja Ravi Varma",
-  "date": "1896date QS:P571,+1896-00-00T00:00:00Z/9",
+  "date": "1896",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Draupadi_and_Sudheshna.jpg"
  },
  "kichaka-sairandhri": {
   "title": "Keechaka and Sairandhri",
   "artist": "Raja Ravi Varma",
-  "date": "between 1848 and 1906date QS:P571,+1500-",
+  "date": "between 1848 and 1906",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Keechaka_and_Sairandhri,_Oleograph.jpg"
  },
  "abhimanyu-vadh": {
   "title": "Abhimanyu Vadh",
   "artist": "UnknownUnknown",
-  "date": "19th centurydate QS:P571,+1850-00-00T00:",
+  "date": "19th century",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Abhimanyu_Vadh.jpg"
  },
  "ahalya-rama": {
   "title": "Release of Ahalya",
   "artist": "Raja Ravi Varma",
-  "date": "before 1910date QS:P571,+1910-00-00T00:0",
+  "date": "before 1910",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Rama_releasing_Ahalya_from_curse.jpg"
  },
  "bharat-milap": {
   "title": "Bharat Milap",
   "artist": "Raja Ravi Varma",
-  "date": "before 1910date QS:P571,+1910-00-00T00:0",
+  "date": "before 1910",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Bharat_Milap_(Lithographic_Print).jpg"
  },
@@ -156,7 +156,7 @@
  "gajalakshmi": {
   "title": "Lakshmi Saraswati Sanyog",
   "artist": "Raja Ravi Varma",
-  "date": "1910date QS:P571,+1910-00-00T00:00:00Z/9",
+  "date": "1910",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Gajalakshmi.jpeg"
  },
@@ -170,7 +170,7 @@
  "hansa-damayanti": {
   "title": "Hansa Damayanthi",
   "artist": "Raja Ravi Varma",
-  "date": "circa 1910date QS:P571,+1910-00-00T00:00",
+  "date": "circa 1910",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Hansa_Damayanthi.jpg"
  },
@@ -198,21 +198,21 @@
  "sankaracharya": {
   "title": "Srimad Guru Adi Shankaracharya",
   "artist": "Raja Ravi Varma",
-  "date": "circa 1904date QS:P571,+1904-00-00T00:00",
+  "date": "circa 1904",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Sankaracharya.jpg"
  },
  "dhruva": {
   "title": "Dhruv Narayan",
   "artist": "Raja Ravi Varma",
-  "date": "1890date QS:P571,+1890-00-00T00:00:00Z/9",
+  "date": "1890",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Dhruv_Narayan.jpg"
  },
  "shakuntala": {
   "title": "Shakuntala and Sakhis",
   "artist": "Raja Ravi Varma",
-  "date": "circa 1930date QS:P571,+1930-00-00T00:00",
+  "date": "circa 1930",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Shakuntala_and_Sakhis_(Oleographic_print).jpg"
  },
@@ -233,7 +233,7 @@
  "mahishasuramardini": {
   "title": "Mahishasura-mardini",
   "artist": "Ravi Varma Press",
-  "date": "circa 1910date QS:P,+1910-00-00T00:00:00",
+  "date": "circa 1910",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Mahishasura-mardini.jpg"
  },
@@ -247,7 +247,7 @@
  "mohini-bhasmasura": {
   "title": "Mohini bhasmasura",
   "artist": "Raja Ravi Varma",
-  "date": "between 1948 and 1906date QS:P,+1950-00-",
+  "date": "between 1948 and 1906",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Mohini_bhasmasura.jpg"
  }

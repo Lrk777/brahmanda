@@ -253,3 +253,22 @@ def test_where_index_lets_connect_find_verses_naming_both(tmp_path, monkeypatch)
     who = lambda i: _json.loads((tmp_path / "out" / "who" / f"{library.who_shard(i)}.json").read_text())[i]
     assert who("arjuna") == {"ys": [[0, 0, 0], [0, 0, 1]]} and named["arjuna"]["ys"] == 2
     assert who("hanuman") == {"ys": [[0, 0, 0]]}   # the one verse naming both is book 0, chapter 0, verse 0
+
+
+def test_hindi_covers_every_generated_string():
+    """Hindi must work with no AI service: every card, link, journey, quiz and key verse has a dictionary entry."""
+    import json
+    from pipeline import hindi
+    g = json.loads((Path(__file__).resolve().parents[1] / "dist" / "graph.json").read_text())
+    assert hindi.missing(g) == []
+    d = hindi.dictionary(g)
+    N = g["nodes"]
+    e = next(e for e in g["edges"] if "~" in e[2])
+    hi = d[hindi.phrase(e[2], N[e[0]]["n"], N[e[1]]["n"])]
+    assert N[e[0]]["d"] in hi and N[e[1]]["d"] in hi and "{" not in hi
+
+
+def test_painting_credits_are_clean():
+    """Credits are shown on cards: no raw Wikidata codes like 'date QS:P571'."""
+    text = (Path(__file__).resolve().parents[1] / "assets" / "art" / "credits.json").read_text()
+    assert "QS:" not in text
