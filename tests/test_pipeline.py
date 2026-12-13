@@ -259,7 +259,10 @@ def test_hindi_covers_every_generated_string():
     """Hindi must work with no AI service: every card, link, journey, quiz and key verse has a dictionary entry."""
     import json
     from pipeline import hindi
-    g = json.loads((Path(__file__).resolve().parents[1] / "dist" / "graph.json").read_text())
+    built = Path(__file__).resolve().parents[1] / "dist" / "graph.json"
+    if not built.exists():
+        pytest.skip("runs after a build; the build itself fails on any missing Hindi string")
+    g = json.loads(built.read_text(encoding="utf-8"))
     assert hindi.missing(g) == []
     d = hindi.dictionary(g)
     N = g["nodes"]
